@@ -1,0 +1,12 @@
+* Suggestions for new Features
+* Report a Bug
+* Community Page
+* Version History
+* Supported Editions
+* Shortcuts
+* Filters
+* Card Art
+* Command Line Usage
+* Directory Structure
+* Price and Registration
+* Copyright and License Agreement
