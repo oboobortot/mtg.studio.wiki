@@ -46,3 +46,41 @@
 # Version 3.153 - (September 21, 2021)
 **Changes in card database:**
 * Added Innistrad: Midnight Hunt and Innistrad: Midnight Hunt Commander set cards.
+
+# Version 3.152 - (September 15, 2021)
+**Changes in card database:**
+* Added support for Forgotten Realms Commander set cards.
+
+# Version 3.151 - (Aug 22, 2021)
+**Changes in application:**
+* Replaced the memory manager to avoid some access violations raised by ScaleMM.
+
+**Changes in card database:**
+* Added Adventures in the Forgotten Realms set cards, promos, tokens and Art Series.
+* Added Lunar New Year promo cards from 2018, 2021.
+* Added URL/Convention Promos 2009 promos.
+* Added Legacy Championship promos.
+* Added World Magic Cup Qualifiers promos.
+* Updated Gateway and Wizards Play Network sets will all card printed till now.
+* Removed 29237 Tember City [Gateway 2012] duplicate of 61699 Tember City [Promo Plane]
+* Removed 23580 Horizon Boughs duplicate of 61697 Horizon Boughs [Promo Plane]
+* Removed 23581 Mirrored Depths duplicate of 61698 Mirrored Depths [Promo Plane]
+* Removed 21778 Angel [Extended] (1) token which is not an original card.
+* Removed 21779 Angel [Extended] (2) token which is not an original card.
+* Removed 21780 Assembly-Worker [Extended] token which is not an original card.
+* Removed 21781 Beast [Extended] (1) token which is not an original card.
+* Removed 21782 Beast [Extended] (2) token which is not an original card.
+* Removed 21784 Camarid [Extended] token which is not an original card.
+* Removed 21785 Dragon [Extended] token which is not an original card.
+* Removed 21786 Elemental [Extended] token which is not an original card.
+* Removed 21787 Elephant [Extended] token which is not an original card.
+* Removed 21788 Goblin [Extended] token which is not an original card.
+* Removed 21789 Insect [Extended] token which is not an original card.
+* Removed 21790 Kaldra [Extended] token which is not an original card.
+* Removed 21791 Saproling [Extended] token which is not an original card.
+* Removed 21792 Snake [Extended] token which is not an original card.
+* Removed 21793 Soldier [Extended] token which is not an original card.
+* Removed 21794 Thrull [Extended] token which is not an original card.
+* Removed 21795 Urami [Extended] token which is not an original card.
+* Removed 21796 Voja [Extended] token which is not an original card.
+* Removed 21797 Zombie [Extended] token which is not an original card.
