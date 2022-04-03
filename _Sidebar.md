@@ -9,4 +9,4 @@
 * Command Line Usage
 * Directory Structure
 * Price and Registration
-* Copyright and License Agreement
+* [End User License Agreement](https://github.com/gaddlord/mtg.studio/wiki/End-User-License-Agreement)
