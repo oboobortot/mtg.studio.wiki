@@ -1,7 +1,7 @@
 * Suggestions for new Features
 * Report a Bug
 * Community Page
-* Version History
+* [Version History](https://github.com/gaddlord/mtg.studio/wiki/Version-History)
 * Supported Editions
 * Shortcuts
 * Filters
