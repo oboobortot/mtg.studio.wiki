@@ -54,6 +54,7 @@
 - 16255 - The Champion
 * Added missing Amonkhet\Swamp (1).full.jpg card art
 * Added Borderless, Extended Art, Promos and Showcase Throne of Eldraine cards.
+* Added Borderless, Buy a Box, Extended Art, Godzilla Series Monsters, Showcase and Varition cards in Ikoria: Lair of Behemoths.
 
 **Changes in installation:**
 * Removed Forge and Online Play Table sample decks from installation.
