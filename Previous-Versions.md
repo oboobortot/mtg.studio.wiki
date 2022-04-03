@@ -29,3 +29,20 @@
 * Added Commander Collection: Green set cards.
 * Added cards from Heroes of the Realm 2020 set.
 * Added 5 cards to Wizards Play Network 2021 set.
+
+# Version 3.155 - (November 21, 2021)
+**Changes in card database:**
+* Added cards from Innistrad: Crimson Vow set.
+* Added Innistrad: Crimson Vow tokens.
+* Added Innistrad: Crimson Vow Commander set cards.
+* Added Innistrad: Midnight Hunt tokens.
+* Added Jumpstart: Historic Horizons set cards.
+
+# Version 3.154 - (September 23, 2021)
+** Changes in card database:**
+* Added Love Your LGS 2021 retro frame promos and Japan exclusive riceball promos.
+* Added Innistrad: Midnight Hunt Planeswalker stamped promos and Date-stamped promos.
+
+# Version 3.153 - (September 21, 2021)
+**Changes in card database:**
+* Added Innistrad: Midnight Hunt and Innistrad: Midnight Hunt Commander set cards.
