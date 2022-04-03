@@ -9,6 +9,7 @@
 * Removed support for loading, editing and saving Online Play Table decks since the software is long time abandoned.
 * Removed support for loading, editing and saving Shandalar and Mana Link decks since the software is long time abandoned.
 * Removed support for loading, editing and saving Mana Deck decks since the software is long time abandoned.
+* Help | Version History now points to GitHub instead of forum.
 
 **Changes in card database:**
 * Added Wizards Play Network Promos 2022.
