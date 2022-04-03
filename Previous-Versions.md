@@ -117,3 +117,55 @@
 # Version 3.144 - (May 22, 2021)
 **Changes in card database:**
 * Added Commander 2021 tokens.
+
+# Version 3.143 - (May 19, 2021)
+**Changes in card database:**
+* Added Commander 2021 set cards.
+
+# Version 3.142 - (May 13, 2021)
+**Changes in card database:**
+* Added Strixhaven Mystical Archive set cards.
+
+# Version 3.141 - (May 10, 2021)
+**Changes in card database:**
+* Added 3'000 new definitions of strictly better cards, color shifted and functional reprints.
+
+# Version 3.140 - (April 26, 2921)
+**Changes in card database:**
+* Added cards from Strixhaven: School of Mages set.
+
+# Version 3.139 - (April 20, 2021)
+**Changes in card database:**
+* Added from sets World Championship Decks 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004 sets.
+* Removed card with ID: 51275 Sarkhan, the Dragonspeaker Emblem [Token] being duplicate.
+* Removed card with ID: 51276 Sorin, Solemn Visitor Emblem [Token] being duplicate.
+
+# Version 3.138 - (April 2, 2021)
+**Changes in card database:**
+* Added San Diego Comin-Con cards 2013-2019.
+
+**Fixed bugs:**
+* Added missing League Tokens expansion symbol.
+
+# Version 3.137 - (April 1, 2021)
+**Changes in card database:**
+* Added League tokens from 2012-1017.
+
+# Version 3.136 - (March 31, 2021)
+**Changes in card database:**
+* Added all cards from Magic Premier Shop 2005-2011.
+
+# Version 3.135 - (March 30, 2021)
+**Fixed bugs:**
+* Fixed rendering the mana cost of Expansion/Explosion.
+* Added some more expansion symbols for old exotic sets.
+
+# Version 3.134 - (March 29, 2021)
+**Changes in card database:**
+* Added missing cards from Judge Gift sets from 1998 - 2021.
+
+# Version 3.133 - (March 26, 2021)
+**Changes in card database:**
+* Removed card 34542 Bird from Invasion set being duplicate.
+* Added all Magic Player Rewards cards.
+
