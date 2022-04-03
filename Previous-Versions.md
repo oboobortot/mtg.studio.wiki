@@ -93,3 +93,27 @@
 # Version 3.149 - (July 13, 2021)
 **Changes in card database:**
 * Added MagiFest cards from 2019, 2020.
+
+# Version 3.148 - (July 9, 2021)
+**Changes in card database:**
+* Added Commander 2021 Display Commanders cards.
+* Added Heroes of the Realm (HTR) cards from 2016, 2017, 2018, and 2019.
+
+# Version 3.147 - (July 5, 2021)
+**Changes in card database:**
+* Added Kaldheim Art Series cards.
+
+# Version 3.146 - (June 28, 2021)
+**Changes in card database:**
+* Added Tarkir Dragonfury promos from Dragons of Tarkir set.
+* Added Ponies: The Galloping set cards.
+* Added M20 Promo Packs stamped cards.
+
+# Version 3.145 - (June 26, 2021)
+**Changes in card database:**
+* Added Modern Horizons 2 set cards, tokens, Timeshifts, Art Series.
+* Added Historic Anthology 5 set cards.
+
+# Version 3.144 - (May 22, 2021)
+**Changes in card database:**
+* Added Commander 2021 tokens.
