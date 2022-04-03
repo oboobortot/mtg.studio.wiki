@@ -2,6 +2,7 @@
 * Report a Bug
 * [Community Page](https://www.facebook.com/mtg.mtgstudio)
 * [Version History](https://github.com/gaddlord/mtg.studio/wiki/Version-History)
+* [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
 * Supported Editions
 * Shortcuts
 * Filters
