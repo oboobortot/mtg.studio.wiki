@@ -84,3 +84,12 @@
 * Removed 21795 Urami [Extended] token which is not an original card.
 * Removed 21796 Voja [Extended] token which is not an original card.
 * Removed 21797 Zombie [Extended] token which is not an original card.
+
+# Version 3.150 - (July 18, 2021)
+**Changes in card database:**
+* Added Duels of the Planeswalkers promo cards from 2009, 2010, 2012, 2013, 2014, 2015.
+* Added IDW Comics promos from 2012, 2013, 2014.
+
+# Version 3.149 - (July 13, 2021)
+**Changes in card database:**
+* Added MagiFest cards from 2019, 2020.
