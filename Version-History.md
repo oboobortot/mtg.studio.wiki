@@ -55,6 +55,7 @@
 * Added missing Amonkhet\Swamp (1).full.jpg card art
 * Added Borderless, Extended Art, Promos and Showcase Throne of Eldraine cards.
 * Added Borderless, Buy a Box, Extended Art, Godzilla Series Monsters, Showcase and Variation cards in Ikoria: Lair of Behemoths.
+* Uploaded better Ikoria Lair of Behemoths card art.
 
 **Changes in installation:**
 * Removed Forge and Online Play Table sample decks from installation.
