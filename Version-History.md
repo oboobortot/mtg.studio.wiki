@@ -53,6 +53,7 @@
 - 16254 - The Destined
 - 16255 - The Champion
 * Added missing Amonkhet\Swamp (1).full.jpg card art
+* Added Borderless Throne of Eldraine cards.
 
 **Changes in installation:**
 * Removed Forge and Online Play Table sample decks from installation.
