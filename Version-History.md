@@ -1,3 +1,5 @@
+# Version 3.160 (Pending)
+
 **Changes in application:**
 * Removed support for importing Magic Suitcase inventory since the software is long time abandoned.
 * Removed support for importing Magic Workstation inventory since the software is long time abandoned.
