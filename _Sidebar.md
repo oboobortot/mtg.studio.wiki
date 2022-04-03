@@ -1,6 +1,6 @@
 * Suggestions for new Features
 * Report a Bug
-* Community Page
+* [Community Page](https://www.facebook.com/mtg.mtgstudio)
 * [Version History](https://github.com/gaddlord/mtg.studio/wiki/Version-History)
 * Supported Editions
 * Shortcuts
