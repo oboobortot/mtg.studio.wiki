@@ -6,7 +6,7 @@ By installing, copying, or otherwise using the Software you agree to be bound by
 
 The Software is protected by copyright laws and international copyright treaties, as well as other intellectual property laws and treaties. The Software is licensed, not sold.
 
-**1. GRANT OF LICENSE.** This EULA grants you the following rights: PalmROOT grants to you the right to use copies of the Software only as part of the MTG Studio software that such Software will included, and only in conjunction with valid licensed copies of Microsoft operating system products [e.g., Windows® 95; Windows NT®].
+**1. GRANT OF LICENSE.** This EULA grants you the following rights: PalmROOT grants to you the right to use copies of the Software only as part of the MTG Studio software that such Software will included, and only in conjunction with valid licensed copies of Microsoft operating system products [e.g., Windows® 10].
 
 **2. RESTRICTIONS.** You must maintain all copyright notices on all copies of the Software.- You are not allowed to distribute copies of the Software to third parties. -You may not reverse engineer, decompile, or disassemble the Software, except and only to the extent that such activity is expressly permitted by applicable law notwithstanding this limitation. - You may not rent, lease, or lend the Software. - You may permanently transfer all of your rights under this EULA only in conjunction with a permanent transfer of your copy of the MTG Studio software in which the Software was included.
 
