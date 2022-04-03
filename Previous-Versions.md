@@ -291,3 +291,186 @@ Angel [SC] (809) - removed MPR 2004 Token
 
 **Fixed bugs:**
 Low, Market and High Prices are taken from TCG Player instead of using "smart average" which skews the prices granted there is autographed card.
+
+# Version 3.119 (December 28. 2020)
+**Fixed bugs:**
+* Fixed TCG Player batch price import raising error 'Cannot download file.'
+
+# Version 3.118 (December 27, 2020)
+**Changes in card database:**
+* Added cards from Pro Tour Collector Set.
+
+# Version 3.117 (December 26, 2020)
+**Changes in card database:**
+* Added cards from Hachette UK (PHUK) set.
+
+# Version 3.116 (December 26, 2020)
+**Changes in the card database:**
+* Added cards from Arena Beginner Set.
+* Added cards from Rivals Quick Start set.
+
+**Fixed Bugs:**
+* Fixed eBay card price lookup urls.
+
+# Version 3.115 (December 22, 2020)
+**Fixed bugs:**
+* Fixed "Resource ED_THB not found" error while filtering for editions in Filter dialog.
+
+# Version 3.114 (December 16, 2020)
+**Changes in the application:**
+* Updated TCG Player batch prices import algo.
+
+**Changes in the card database:**
+* Added Kaladesh Remastered set cards.
+* Added Amonkhet Remastered set cards.
+* Added Zendikar Rising Commander set cards.
+* Added Commander Legends Commander Decks, Borderless Planeswalkers, Etched Foil Cards, Extended Art, Buy a Box, Promos, Token cards.
+
+**Fixed bugs:**
+* Choices for Options | Prices are not preserved.
+
+# Version 3.113 (November 17, 2020)
+**Changes in the card database:**
+* Added Commander Legends set cards.
+* Added information about about more than 1000 card cycles (both mana and rarity cycles). The information is visible in Rules panel.
+* More than 100'000 tags assigned to cards to ornament them with abilities, keywords, mechanics, characteristics and terms.
+* Added support for visualize the Lore Pair cards.
+
+# Version 3.112 (September 28, 2020)
+**Changes in the card database:**
+* Added The List set cards.
+* Added Zendikar Rising Commander set cards.
+* Added Zendikar Rising Expeditions set cards.
+* Added Signature Spellbook: Chandra set cards.
+* Added Secret Lair: Ultimate Edition set cards.
+* Added Commander 2020 FAQ card notes.
+* Added FAQ Notes for over 3000 cards.
+
+# Version 3.111 (August 1, 2020)
+**Changes in the card database:**
+* Added Salvat 2011 set cards.
+
+# Version 3.110 (July 27, 2020)
+**Changes in the card database:**
+* Completed Signature Spellbook: Chandra set cards.
+* Update Double Masters with more spoiler cards.
+* Added Core Set 2021 Tokens.
+* Added Love Your Local Game Store promos.
+* Added Salvat 2005 set cards.
+
+# Version 3.109 (July 22, 2020)
+**Changes in the card database:**
+* Added Jumpstart set cards and Front Cards and Arena Exclusive cards.
+
+# Version 3.108 (July 20, 2020)
+**Changes in the card database:**
+* Added Core Set 2021 set cards.
+* Added Double Masters set cards.
+* Added Magic Online Theme Deck set cards.
+* Added Secret Lair Ultimate Edition cards and tokens.
+* Updated Comprehensive Rules.
+* Updated to latest Oracle card rules.
+* Updated to latest Banned & Restricted rules.
+
+# Version 3.107 (June 7, 2020)
+**Changes in the card database:**
+* Added Magic Online Theme Deck cards and tokens.
+
+# Version 3.106 (May 31, 2020)
+**Changes in the card database:**
+* Added Secret Lair Drop set cards and tokens.
+
+# Version 3.105 (May 19, 2020)
+**Changes in the card database:**
+* Added Historic Anthology 1 set cards.
+* Added Historic Anthology 2 set cards.
+* Added Historic Anthology 3 set cards.
+* Added Signature Spellbook: Chandra spoiler cards.
+* Added all 1694 Mystery Booster non playtest cards.
+
+# Version 3.104 (May 6, 2020)
+**Changes in the card database:**
+* Added Defeat a God and Battle the Horde challenger deck set cards.
+* Added Battlebond tokens.
+* Added Explorers of Ixalan token.
+* Added missing Brisela, Voice of Nightmares to From the Vault: Transform set.
+
+# Version 3.103 (April 25, 2020)
+**Changes in the card database:**
+* Added Commander 2015 tokens.
+* Added Battle for Zendikar tokens.
+* Added Magic Origins tokens.
+* Added Modern Masters 2015 Edition tokens.
+* Added Dragons of Tarkir tokens.
+* Added Fate Reforged tokens.
+* Added Java VS Chandra token.
+* Added Elves VS Goblins tokens.
+* Added Garruk VS Liliana tokens.
+* Added Divine VS Demonic tokens.
+* Added Commander 2014 tokens.
+* Added Khans of Tarkir tokens.
+* Added Magic 2015 tokens.
+
+# Version 3.102 (April 20, 2020)
+**Changes in the card database:**
+* Added Ikoria: Lair of Behemoths tokens.
+* Added Commander 2017 tokens.
+* Added Hour of Devastation tokens.
+* Added Archenemy: Nicol Bolas Tokens tokens.
+* Added Commander Anthology tokens.
+* Added Amonkhet tokens.
+* Added Mind VS Might tokens.
+* Added Modern Masters 2017 Edition tokens.
+* Added Aether Revolt tokens.
+* Added Planechase Anthology tokens.
+* Added Commander 2016 tokens.
+* Added Kaladesh tokens.
+* Added Conspiracy: Take the Crown tokens.
+* Added Eldritch Moon tokens.
+* Added Eternal Masters tokens.
+* Added Shadows over Innistrad tokens.
+
+# Version 3.101 (April 19, 2020)
+**Changes in the application:**
+* Added support for additional formats:
+- Commander 1v1
+- Pioneer
+- Freeform
+- Frontier
+- Old School 94
+- Old School 95
+- Old School 96
+- Premodern
+* Formats Vanguard Extended, Vanguard Classic replaced Vanguard Modern, Vanguard Legacy, Vanguard Vintage.
+
+# Version 3.100 (April 17, 2020)
+**Changes in the card database:**
+* Added Ikoria: Lair of Behemoths set cards.
+
+# Version 3.99 (April 14, 2020)
+**Changes in the card database:**
+* Added Commander 2020 set cards.
+* Added all Card of the Day card notes.
+* Added new lexicon definitions for cards.
+* Spell checked all card names, rules and flavor texts.
+* Added tokens from the following sets:
+- Commander 2020
+- Guilds of Ravnica
+- Guilds of Ravnica Guild Kits
+- Ultimate Masters
+- Commander Anthology Volume II
+- Core Set 2019
+- Ravnica Allegiance
+- Ravnica Allegiance Guild Kits
+- War of the Spark
+- Guilds of Ravnica Mythic Edition
+- Ravnica Allegiance Mythic Edition
+- War of the Spark Mythic Edition
+- Commander 2018
+- Dominaria
+- Masters 25
+- Rivals of Ixalan
+- Unstable
+- Iconic Masters
+- Merfolks VS Goblins
+- Ixalan
