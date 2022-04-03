@@ -169,3 +169,125 @@
 * Removed card 34542 Bird from Invasion set being duplicate.
 * Added all Magic Player Rewards cards.
 
+# Version 3.132 - (March 23, 2021)
+**Changes in database:**
+* FNM cards moved to a separate Friday Night Magic set.
+* Added missing FNM 2017/2018 cards.
+* Removed FNM card Artisan of Kozilek [2011 Foil] with ID: 29233 being duplicate.
+* Removed FNM card Jace's Ingenuity [2012 Foil] with ID: 29779 being duplicate.
+
+# Version 3.131 - (March 21, 2021)
+**Changes in card database:**
+* Added Time Spiral Remastered set cards, promos and tokens.
+* Removed duplicate cards:
+Bird (674) - Khans of Tarkir Duplicate Token
+Spirit (7415) - Khans of Tarkir Duplicate Token
+Warrior (1) (8787) - Khans of Tarkir Duplicate Token
+Warrior (2) (8787) - Khans of Tarkir Duplicate Token
+Vampire (10990) - Khans of Tarkir Duplicate Token
+Zombie (9146) - Khans of Tarkir Duplicate Token
+Goblin (3115) - Khans of Tarkir Duplicate Token
+Bear (616) - Khans of Tarkir Duplicate Token
+Angel [SC] (809) - removed MPR 2004 Token
+
+# Version 3.130 - (March 8, 2021)
+**Changes in card database:**
+* Added Historic Anthology 4 set cards.
+* Added Zendikar Rising Minigames cards.
+* Added Zendikar Rising Substitution cards.
+* Added Zendikar Rising Art Series cards.
+
+# Version 3.129 - (March 8, 2021)
+**Changes in card database:**
+* Added Core Set 2020 Promo cards.
+
+# Version 3.128 - (March 7, 2021)
+**Changes in card database:**
+* Added Battle for Zendikar Standard Series, Ixalan Standard Showdown, Core Set 2019 Standard Showdown cards.
+* Added Commander 2011 Launch Party cards.
+* Added Archenemy Promotional Schemas.
+* Added Planechase Promotional Planes.
+* Added Planechase Anthology Planes.
+* Added Ixalan Treasure Chest cards.
+* Added Modern Horizons Art Series cards.
+
+# Version 3.127 - (March 6, 2021)
+**Changes in card database:**
+* Added Theros, Born of the Gods, Journey into Nix Hero's Path cards.
+
+# Version 3.126 - (March 6, 2021)
+**Changes in card database:**
+* Added Magic Origins, Fate Reforged, Magic 2015 Clash Pack cards.
+* Added Ravnica Allegiance, Guilds of Ravnica Weekend cards.
+* Added Coldsnap Theme Decks cards.
+
+# Version 3.125 - (March 5, 2021)
+**Changes in card database:**
+* Added Zendikar Rising Commander tokens.
+* Added Commander 2019, Commander 2018, Commander 2017, Commander 2016, Commander 2015, Commander 2014, Commander 2013, Commander's Arsenal, Commander 2011 oversized cards.
+
+# Version 3.124 (March 4, 2021)
+**Changes in card database:**
+* Added Rinascimento set cards.
+
+# Version 3.123 (March 3, 2021)
+**Changes in card database:**
+* Added Foreign Black Border set cards.
+
+# Version 3.122 (March 1, 2021)
+**Changes in card database:**
+* Added Kaldheim commander set cards and tokens.
+
+# Version 3.121 (February 25, 2021)
+**Changes in card database:**
+* Added Kaldheim set cards, promos and tokens.
+* Added Ravnica Allegiance promos.
+* Added War of the Spark promos.
+* Updated Comprehensive Rules.
+
+# Version 3.120 (February 9, 2021)
+**Changes in card database:**
+* Added 5 Commander 2020 oversized cards, 1 token and 2 punchcards.
+* Added missing promos from
+- Torment
+- Worldwake
+- Rise of Eldrazi
+- Scars of Mirrodin
+- Mirrodin Besieged
+- New Phyrexia
+- Innistrad
+- Dark Ascension
+- Avacyn Restored
+- Magic 2013
+- Return to Ravnica
+- Gatecrash
+- Dragon's Maze
+- Magic 2014
+- Theros
+- Born of the Gods
+- Journey into Nyx
+- Conspiracy
+- Magic 2015
+- Unstable
+- Modern Horizons
+- Battlebond
+- Khans of Tarkir
+- Fate Reforged
+- Dragons of Tarkir
+- Magic Origins
+- Battle for Zendikar
+- Oath of the Gatewatch
+- Shadows over Innistrad
+- Hour of Devastation
+- Eldritch Moon
+- Kaladesh
+- Aether Revolt
+- Amonkhet
+- Ixalan
+- Rivals of Ixalan
+- Dominaria
+- Core Set 2019
+- Guilds of Ravnica
+
+**Fixed bugs:**
+Low, Market and High Prices are taken from TCG Player instead of using "smart average" which skews the prices granted there is autographed card.
