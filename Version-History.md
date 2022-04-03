@@ -52,6 +52,7 @@
 - 15949 - Bow of the Hunter
 - 16254 - The Destined
 - 16255 - The Champion
+* Added missing Amonkhet\Swamp (1).full.jpg card art
 
 **Changes in installation:**
 * Removed Forge and Online Play Table sample decks from installation.
