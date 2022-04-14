@@ -60,99 +60,99 @@
 * Added Theros: Beyond Death Borderless, Showcase, Extended Art and Promo Pack cards.
 * Added all Secret Lair Drop cards and updated their card art to better quality.
 * Added all Secret Lair Drop cards:
-'- ' || Name || ' - ' || FullName
-- Allied - Dan Frazier Allied Signets
-- April Fools - April Fools
-- Arcane - Secret Lair X Arcane
-- Bartel - Special Guest: Jen Bartel
-- Baxa - Artist Series: Thomas M. Baxa
-- Black Magic - Black is Magic
-- Blueprint - Blueprint Cards
-- Brutal - Brutal Basic Lands
-- Chaturvedi - Artist Series: Sidharth Chaturvedi
-- Culture Shocks - Culture Shocks
-- D&D - Saturday Morning D&D
-- Dog - Every Dog Has Its Day
-- Dracula - Welcome to Castle Dracula
-- Dreams - Bitterblossom Dreams
-- Enemy - Dan Frazier Enemy Signets
-- Explosion - Explosion Sounds
-- Extra Life 2020 - Extra Life 2020
-- Extra Life 2021 - Extra Life 2021
-- Faerie - Faerie, Faerie, Faerie Rad
-- Far Out - Far Out, Man
-- Fblthp - Fblthp: Totally Lost
-- Floating - Pictures of the Floating World
-- Gathering - Happy Little Gathering
-- Godzilla Lands - The Godzilla Lands
-- Guys - Just Some Normal Guys
-- Heads-Tails - Heads I Win, Tails You Lose
-- Heart of Steal - Can You Feel with a Heart of Steel
-- Ink - Kamigawa Ink
-- Jukes - Special Guest: Matt Jukes
-- Jumpstart Lands - Foil Jumpstart Lands
-- Kaldheim - Showcase: Kaldheim
-- Kaleidoscope - Kaleidoscope Killers
-- Kitties - OMG Kitties!
-- LI'L Walkers - LI'L Walkers
-- Left - Finally! Left-Handed Magic Cards
-- MSCHF - Secret Lair X MSCHF
-- Manga - Kamigawa Manga
-- Math - Math is for Blockers
-- McKinnon - Artist Series: Seb McKinnon
-- Menagerie - Monstrous Menagerie
-- Midnight - Showcase: Midnight Hunt
-- Mirrodinsanity - Mirrodinsanity
-- Monster Anatomy - Monster Anatomy 101
-- Monster Movie - Monster Moovie Marathon
-- Mother's Day - Mother's Day
-- Mountain, Go - Mountain, Go
-- Neon Dynasty - Showcase: Neon Dynasty
-- New Capenna - Showcase: Streets of New Capenna
-- Ornithology - Ornithological Studies
-- Other - Other Cards
-- Party - Party Hard, Shred Harder
-- Petitioners - Persistent Petitioners
-- Pixel - Pixelnowlands.jpg
-- Poole - Artist Series: Mark Poole
-- Praetors - Phyrexian Praetors
-- Promo - Secret Lair Drop Promos
-- Psychedelic - Psychedelic Show
-- Purrfection - Purrfection
-- RIP - Restless in Peace
-- Read - Read the Fine Print
-- Reader - Voracious Reader
-- Reynolds - Artist Series: Wayne Reynolds
-- Rocks - A Box of Rocks
-- Shades - Shades not Included
-- Shizuki - Introducing: Kaito Shizuki
-- Slime - Prime Slime
-- Squirrels - Hope you Like Squirrels
-- Stained Glass - Stained Glass Planeswalkers
-- Staples - Special Guest: Fiona Staples
-- Stargazing - Theros Stargazing Volume I-V
-- Stranger Things - Stranger Things
-- Street Fighter - Street Fighter
-- Strixheaven - Showcase: Strixheaven
-- Tattoo - Full Sleeves: The Tattoo Pack
-- Teferi - Teferi's Time Trouble
-- Thalia - Thalia: Beyond the Helvault
-- The Path - The Path Not Traveled
-- Thrilling Tales - Thrilling Tales of the Undead
-- Token - Secret Lair Drop Tokens
-- Universes - Universes Within
-- Valentine's Day - Valentine's Day
-- Villeneuve - Artist Series: Magali Villeneuve
-- Visions - Seeing Visions
-- Voss - Artist Series: Johannes Voss
-- Walking Dead - The Walking Dead
-- Woman's Day - International Woman's Day
-- Wonderland - Eldraine Wonderland
-- Yargle Day - Happy Yargle Day!
-- Year of the Rat - Year of the Rat
-- Yoko Shimizu - Special Guest: Yoko Shimizu
-- Zendikar Revisited - Showcase: Zendikar Revisited
-- Zodiac - Zodiac Lands
+    Allied - Dan Frazier Allied Signets
+    April Fools - April Fools
+    Arcane - Secret Lair X Arcane
+    Bartel - Special Guest: Jen Bartel
+    Baxa - Artist Series: Thomas M. Baxa
+    Black Magic - Black is Magic
+    Blueprint - Blueprint Cards
+    Brutal - Brutal Basic Lands
+    Chaturvedi - Artist Series: Sidharth Chaturvedi
+    Culture Shocks - Culture Shocks
+    D&D - Saturday Morning D&D
+    Dog - Every Dog Has Its Day
+    Dracula - Welcome to Castle Dracula
+    Dreams - Bitterblossom Dreams
+    Enemy - Dan Frazier Enemy Signets
+    Explosion - Explosion Sounds
+    Extra Life 2020 - Extra Life 2020
+    Extra Life 2021 - Extra Life 2021
+    Faerie - Faerie, Faerie, Faerie Rad
+    Far Out - Far Out, Man
+    Fblthp - Fblthp: Totally Lost
+    Floating - Pictures of the Floating World
+    Gathering - Happy Little Gathering
+    Godzilla Lands - The Godzilla Lands
+    Guys - Just Some Normal Guys
+    Heads-Tails - Heads I Win, Tails You Lose
+    Heart of Steal - Can You Feel with a Heart of Steel
+    Ink - Kamigawa Ink
+    Jukes - Special Guest: Matt Jukes
+    Jumpstart Lands - Foil Jumpstart Lands
+    Kaldheim - Showcase: Kaldheim
+    Kaleidoscope - Kaleidoscope Killers
+    Kitties - OMG Kitties!
+    LI'L Walkers - LI'L Walkers
+    Left - Finally! Left-Handed Magic Cards
+    MSCHF - Secret Lair X MSCHF
+    Manga - Kamigawa Manga
+    Math - Math is for Blockers
+    McKinnon - Artist Series: Seb McKinnon
+    Menagerie - Monstrous Menagerie
+    Midnight - Showcase: Midnight Hunt
+    Mirrodinsanity - Mirrodinsanity
+    Monster Anatomy - Monster Anatomy 101
+    Monster Movie - Monster Moovie Marathon
+    Mother's Day - Mother's Day
+    Mountain, Go - Mountain, Go
+    Neon Dynasty - Showcase: Neon Dynasty
+    New Capenna - Showcase: Streets of New Capenna
+    Ornithology - Ornithological Studies
+    Other - Other Cards
+    Party - Party Hard, Shred Harder
+    Petitioners - Persistent Petitioners
+    Pixel - Pixelnowlands.jpg
+    Poole - Artist Series: Mark Poole
+    Praetors - Phyrexian Praetors
+    Promo - Secret Lair Drop Promos
+    Psychedelic - Psychedelic Show
+    Purrfection - Purrfection
+    RIP - Restless in Peace
+    Read - Read the Fine Print
+    Reader - Voracious Reader
+    Reynolds - Artist Series: Wayne Reynolds
+    Rocks - A Box of Rocks
+    Shades - Shades not Included
+    Shizuki - Introducing: Kaito Shizuki
+    Slime - Prime Slime
+    Squirrels - Hope you Like Squirrels
+    Stained Glass - Stained Glass Planeswalkers
+    Staples - Special Guest: Fiona Staples
+    Stargazing - Theros Stargazing Volume I-V
+    Stranger Things - Stranger Things
+    Street Fighter - Street Fighter
+    Strixheaven - Showcase: Strixheaven
+    Tattoo - Full Sleeves: The Tattoo Pack
+    Teferi - Teferi's Time Trouble
+    Thalia - Thalia: Beyond the Helvault
+    The Path - The Path Not Traveled
+    Thrilling Tales - Thrilling Tales of the Undead
+    Token - Secret Lair Drop Tokens
+    Universes - Universes Within
+    Valentine's Day - Valentine's Day
+    Villeneuve - Artist Series: Magali Villeneuve
+    Visions - Seeing Visions
+    Voss - Artist Series: Johannes Voss
+    Walking Dead - The Walking Dead
+    Woman's Day - International Woman's Day
+    Wonderland - Eldraine Wonderland
+    Yargle Day - Happy Yargle Day!
+    Year of the Rat - Year of the Rat
+    Yoko Shimizu - Special Guest: Yoko Shimizu
+    Zendikar Revisited - Showcase: Zendikar Revisited
+    Zodiac - Zodiac Lands
+
 
 **Changes in installation:**
 * Removed Forge and Online Play Table sample decks from installation.
