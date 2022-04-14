@@ -60,7 +60,6 @@
 * Added Theros: Beyond Death Borderless, Showcase, Extended Art and Promo Pack cards.
 * Added all Secret Lair Drop cards and updated their card art to better quality.
 * Added all Secret Lair Drop cards:
-'** ' || Name || ' - ' || FullName
 ** Allied - Dan Frazier Allied Signets
 ** April Fools - April Fools
 ** Arcane - Secret Lair X Arcane
