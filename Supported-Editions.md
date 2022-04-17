@@ -1,4 +1,4 @@
-# Supported Editions are:
+# Currently we support:
 
 SNC - Streets of New Capenna (2022-06-01)
  - Alternate Art Borderless Cards
