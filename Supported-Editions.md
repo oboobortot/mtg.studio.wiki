@@ -1329,61 +1329,61 @@ DC - Digital Cards (1992-01-10)
  - Shandalar Tokens
 
 # Promotional Cards:
-12x18 - 12x18 Jumbo Oversized
-2HG - Two-Headed Giant
-APAC - APAC Lands
-Arena - Arena League 1999-2007
-Armada - Armada Comic Book Media Inserts
-BT - Box Topper
-Cardz - The Cardz Magazine Media Inserts
-Champs - Champs 2006
-Coro Coro - Coro Coro Comic Book Media Inserts
-DCI - DCI Legend Membership
-Duelist - The Duelist Magazine Media Inserts
-EURO - European Lands
-Gateway - Gateway 2006
-Gotta - Gotta Magazine Media Inserts
-Grand Prix - Grand Prix
-GURU - Guru Lands
-Harper Prism - Harper Prism Book Promos
-HH - Happy Holidays 2006-2007
-Hobby - Hobby Japan Commemorative Cards
-Japan Jr - Japan Junior Tournament Promos
-Jr APAC Series - Junior APAC Series
-Jr Series - Junior Series
-Jr Super Series - Junior Super Series
-Judge Gift - Judge Gifts 1999, 2004, 2006
-Kartefakt - Kartefakt Magazine Media Inserts
-MGD - Magic Game Day
-MPR - Magic Player Rewards Promos 2001, 2003, 2004, 2005, 2006, 2007
-MPS - Magic Premiere Shop Lands 2006
-MSS - Magic Scholarship Series Promos
-Online Store - Wizards of the Coast Online Store Promos
-Player's Guide - Player's Guide Media Inserts
-Pre dd MMMM yyyy - Prerelease Stamped since 2007
-Pro Tour - Pro Tour 2007
-Redemption - Redemption Program Bonus Cards
-Rel - Release Events Promos
-Resale - Resale Promos
-SM - Summer of Magic Promos 2007
-Top Deck - Top Deck Magazine Media Inserts
-Unique - Unique cards printed only once
-Worlds - Worlds Cards
+* 12x18 - 12x18 Jumbo Oversized
+* 2HG - Two-Headed Giant
+* APAC - APAC Lands
+* Arena - Arena League 1999-2007
+* Armada - Armada Comic Book Media Inserts
+* BT - Box Topper
+* Cardz - The Cardz Magazine Media Inserts
+* Champs - Champs 2006
+* Coro Coro - Coro Coro Comic Book Media Inserts
+* DCI - DCI Legend Membership
+* Duelist - The Duelist Magazine Media Inserts
+* EURO - European Lands
+* Gateway - Gateway 2006
+* Gotta - Gotta Magazine Media Inserts
+* Grand Prix - Grand Prix
+* GURU - Guru Lands
+* Harper Prism - Harper Prism Book Promos
+* HH - Happy Holidays 2006-2007
+* Hobby - Hobby Japan Commemorative Cards
+* Japan Jr - Japan Junior Tournament Promos
+* Jr APAC Series - Junior APAC Series
+* Jr Series - Junior Series
+* Jr Super Series - Junior Super Series
+* Judge Gift - Judge Gifts 1999, 2004, 2006
+* Kartefakt - Kartefakt Magazine Media Inserts
+* MGD - Magic Game Day
+* MPR - Magic Player Rewards Promos 2001, 2003, 2004, 2005, 2006, 2007
+* MPS - Magic Premiere Shop Lands 2006
+* MSS - Magic Scholarship Series Promos
+* Online Store - Wizards of the Coast Online Store Promos
+* Player's Guide - Player's Guide Media Inserts
+* Pre dd MMMM yyyy - Prerelease Stamped since 2007
+* Pro Tour - Pro Tour 2007
+* Redemption - Redemption Program Bonus Cards
+* Rel - Release Events Promos
+* Resale - Resale Promos
+* SM - Summer of Magic Promos 2007
+* Top Deck - Top Deck Magazine Media Inserts
+* Unique - Unique cards printed only once
+* Worlds - Worlds Cards
 
 # Unsupported Editions:
-1999 Duelist Invitational Sealed
-2000 MTG Invitational Sealed
-Dual Lands
-Employee Cards
-Land Pack
-Misprinted - Non-Standard Error Cards
-MTGO Test Cards
-Power Nine Reprint
-Pro Tour New York
-Promo - 4th
-Promo - 6th
-Promo - Urza's Saga
-SEGA - Sega Promotional Cards
-Special Occasion
-Support - Support Cards
-Vanguard 2
+* 1999 Duelist Invitational Sealed
+* 2000 MTG Invitational Sealed
+* Dual Lands
+* Employee Cards
+* Land Pack
+* Misprinted - Non-Standard Error Cards
+* MTGO Test Cards
+* Power Nine Reprint
+* Pro Tour New York
+* Promo - 4th
+* Promo - 6th
+* Promo - Urza's Saga
+* SEGA - Sega Promotional Cards
+* Special Occasion
+* Support - Support Cards
+* Vanguard 2
