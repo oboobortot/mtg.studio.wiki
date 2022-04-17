@@ -11,6 +11,7 @@ SNC - Streets of New Capenna (2022-06-01)
  - Showcase Cards
  - Streets of New Capenna Promos
  - Streets of New Capenna Tokens
+
 NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
@@ -21,13 +22,18 @@ NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
  - Kamigawa: Neon Dynasty Tokens
  - Neon Ink
  - Showcase Cards
+
 NEC - Kamigawa: Neon Dynasty Commander (2022-02-18) (MTGO Support)
  - Kamigawa: Neon Dynasty Commander Tokens
+
 DBL - Innistrad: Double Feature (2022-01-28)
  - Innistrad: Double Feature Promos
+
 CC2 - Commander Collection: Black (2022-01-28)
  - Commander Collection: Black Tokens
+
 A22 - Alchemy: Innistrad (2021-12-09)
+
 VOW - Innistrad: Crimson Vow (2021-11-19) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
@@ -38,9 +44,11 @@ VOW - Innistrad: Crimson Vow (2021-11-19) (MTGO Support)
  - Innistrad: Crimson Vow Promos
  - Innistrad: Crimson Vow Tokens
  - Showcase Cards
+
 VOC - Innistrad: Crimson Vow Commander (2021-11-19) (MTGO Support)
  - Innistrad: Crimson Vow Commander Display Commanders
  - Innistrad: Crimson Vow Commander Tokens
+
 MID - Innistrad: Midnight Hunt (2021-09-24) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
@@ -52,11 +60,14 @@ MID - Innistrad: Midnight Hunt (2021-09-24) (MTGO Support)
  - Lands
  - Showcase Cards
  - Substitute Cards
+
 MIC - Innistrad: Midnight Hunt Commander (2021-09-17) (MTGO Support)
  - Extended Art
  - Innistrad: Midnight Hunt Commander Display Commanders
  - Innistrad: Midnight Hunt Tokens
+
 J21 - Jumpstart: Historic Horizons (2021-08-26)
+
 AFR - Adventures in the Forgotten Realms (2021-07-23) (MTGO Support)
  - Adventures in the Forgotten Realms Art Series
  - Adventures in the Forgotten Realms Minigames
@@ -67,9 +78,11 @@ AFR - Adventures in the Forgotten Realms (2021-07-23) (MTGO Support)
  - Buy a Box
  - Extended Art
  - Showcase Cards
+
 AFC - Adventures in the Forgotten Realms Commander (2021-07-23) (MTGO Support)
  - Adventure in the Forgotten Realms Commander Display Commanders
  - Adventures in the Forgotten Realms Commander Tokens
+
 MH2 - Modern Horizons 2 (2021-06-01) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
@@ -81,7 +94,9 @@ MH2 - Modern Horizons 2 (2021-06-01) (MTGO Support)
  - Old Frame Bonus Cards
  - Showcase Cards
  - Timeshifts
+
 HA5 - Historic Anthology 5 (2021-05-27)
+
 STX - Strixhaven: School of Mages (2021-04-23) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
@@ -89,15 +104,20 @@ STX - Strixhaven: School of Mages (2021-04-23) (MTGO Support)
  - Extended Art
  - Strixhaven: School of Mages Promos
  - Strixhaven: School of Mages Tokens
+
 STA - Strixhaven Mystical Archive (2021-04-23) (MTGO Support)
+
 C21 - Commander 2021 (2021-04-23) (MTGO Support)
  - Commander 2021 Display Commanders
  - Commander 2021 Tokens
+
 TSR - Time Spiral Remastered (2021-03-19) (MTGO Support)
  - Buy a Box
  - Time Spiral Remastered Old-Frame Bonus Sheet
  - Time Spiral Remastered Tokens
+
 HA4 - Historic Anthology 4 (2021-03-11)
+
 KHM - Kaldheim (2021-02-05) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
@@ -108,10 +128,13 @@ KHM - Kaldheim (2021-02-05) (MTGO Support)
  - Kaldheim Tokens
  - Showcase Cards
  - Theme Booster Cards
+
 KHC - Kaldheim Commander (2021-02-05) (MTGO Support)
  - Kaldheim Commander Tokens
+
 KLR - Kaladesh Remastered (2020-11-12)
  - Buy a Box
+
 CMR - Commander Legends (2020-10-01) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
@@ -120,10 +143,14 @@ CMR - Commander Legends (2020-10-01) (MTGO Support)
  - Commander Legends Tokens
  - Etched Foil Cards
  - Extended Art
+
 PLIST - The List (2020-09-26)
+
 ZNC - Zendikar Rising Commander (2020-09-25) (MTGO Support)
  - Zendikar Rising Commander Tokens
+
 ZNE - Zendikar Rising Expeditions (2020-09-25) (MTGO Support)
+
 ZNR - Zendikar Rising (2020-09-02) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
