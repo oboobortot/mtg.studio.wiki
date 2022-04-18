@@ -1,4 +1,4 @@
-# Version 3.161 (pending)
+# Version 3.161 (April 18, 2022)
 
 **Changes in card database:**
 * Added Streets of New Capenna cards:
