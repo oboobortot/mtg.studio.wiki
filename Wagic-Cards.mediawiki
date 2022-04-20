@@ -1,0 +1,423 @@
+MTG Studio supports the latest Wagic the Homebrew cards. More than 24 800 cards from Wagic can be used in MTG Studio to build Wagic decks.
+
+From the whole list just a few are manually imported into MTG Studio or not supported at all (around 30).
+
+== Cards with Card Name mismatch ==
+
+{| class="wikitable sortable" align="center" style="margin: 1em auto 1em auto;"
+|-
+! '''Wagic Set''' !! '''Card''' !! '''Wagic ID''' || class="unsortable" | Comments
+|-
+| 4ED || Will-o'-the-Wisp || 2138 || Card name is Will-O'-The-Wisp.
+|-
+| 9ED || Will-o'-the-Wisp || 83411 || Card name is Will-O'-The-Wisp.
+|-
+| EXO || Mind Over Matter || 6076 || Card name is Mind over Matter (lowercase o). This is a Wagic typo.
+|-
+| FUT || Korlash Heir to Blackblade || 136208 || Card name is Korlash, Heir to Blackblade (comma is missing in Wagic). This is a Wagic typo.
+|-
+| LEA || Will-o'-the-Wisp || 91 || Card name is Will-O-The-Wisp
+|-
+| LEB || Will-o'-the-Wisp || 386 || Card name is Will-O-The-Wisp
+|-
+| LEG || AErathi Berserker || 1557 || Card name is Aerathi Berserker in MTG Studio
+|-
+| M11 || Autumn's veil || 205051 || Card name is Autumn's Veil. This is a Wagic typo.
+|-
+| M11 || Lilia Vess || 205961 || Card name is Liliana Vess. This is a Wagic typo.
+|-
+| M11 || Mitotic Ooze || 205032 || Card name is Ooze from M11 Tokens. YET NOT AVAILABLE IN MTG STUDIO.
+|-
+| ME4 || Junъn Efreet || 202605 || Card name is Junun Efreet in MTG Studio
+|-
+| ME4 || Lim-Dыl's Cohort || 202443 || Card name is Lim-Dul's Cohort in MTG Studio
+|-
+| PD2 || Ball Lighting || 234722 || Card name is Ball Lightning. This is a Wagic typo.
+|-
+| PLC || Oros the Avenger || 136170 || Card name is Oros, the Avenger. This is a Wagic typo.
+|-
+| PLC || Teneb the Harvester || 124075 || Card name is Teneb, the Harvester. This is a Wagic typo.
+|-
+| PLC || Vorosh the Hunter || 124057 || Card name is Vorosh, the Hunter. This is a Wagic typo.
+|-
+| RV || Will-o'-the-Wisp || 1187 || Card name is Will-O-The-Wisp in MTG Studio.
+|-
+| STH || Brush with Death || 5114 || Card name is Brush With Death. This is Wagic typo.
+|}
+
+A request to the Wagic developers has been sent for fixing the typos at http://wololo.net/forum/viewtopic.php?f=4&t=2708.
+
+== Unearthed Cards ==
+
+{| class="wikitable sortable" align="center" style="margin: 1em auto 1em auto;"
+|-
+! '''Wagic Set''' !! '''Card''' !! '''Wagic ID''' || class="unsortable" | Comments
+|-
+| ALA || Corpse Connoisseur Unearthed || 17644811 || There is not such physical card.
+|-
+| ALA || Dregscape Zombie Unearthed || 17483511 || There is not such physical card.
+|-
+| ALA || Fatestitcher Unearthed || 17645611 || There is not such physical card.
+|-
+| ALA || Fire-Field Ogre Unearthed || 17644711 || There is not such physical card.
+|-
+| ALA || Hell's Thunder Unearthed || 17645511 || There is not such physical card.
+|-
+| ALA || Kathari Screecher Unearthed || 17483711 || There is not such physical card.
+|-
+| ALA || Kederekt Leviathan Unearthed || 17488211 || There is not such physical card.
+|-
+| ALA || Scourge Devil Unearthed || 17484511 || There is not such physical card.
+|-
+| ALA || Undead Leotau Unearthed || 17645211 || There is not such physical card.
+|-
+| ALA || Viscera Dragger Unearthed || 175144111 || There is not such physical card.
+|-
+| ALA || Vithian Stinger Unearthed || 174922111 || There is not such physical card.
+|-
+| ARB || Anathemancer Unearthed || 17953811 || There is not such physical card.
+|-
+| ARB || Dragon || 22222220 || There is not such physical card.
+|-
+| ARB || Etherium Abomination Unearthed || 17957311 || There is not such physical card.
+|-
+| ARB || Kathari Bomber Unearthed || 17960211 || There is not such physical card.
+|-
+| BOK || Faithful Squire (Kaiso, Memory of Loyalty) || 74093 || There is not such physical card.
+|-
+| CFX || Brackwater Elemental Unearthed || 18014711 || There is not such physical card.
+|-
+| CFX || Extractor Demon Unearthed || 18908211 || There is not such physical card.
+|-
+| CFX || Grixis Slavedriver Unearthed || 17980411 || There is not such physical card.
+|-
+| CFX || Hellspark Elemental Unearthed || 17479911 || There is not such physical card.
+|-
+| CFX || Scornful AEther-Lich || 186328 || There is not such physical card.
+|-
+| CFX || Shambling Remains Unearthed || 18499111 || There is not such physical card.
+|}
+
+== Flip Cards ==
+
+{| class="wikitable sortable" align="center" style="margin: 1em auto 1em auto;"
+|-
+! '''Wagic Set''' !! '''Card''' !! '''Wagic ID''' || class="unsortable" | Comments
+|-
+| CHK || Akki Lavarunner (Tok-Tok, Volcano Born) || 78694 || Card name is Akki Lavarunner
+|-
+| CHK || Budoka Gardener (Dokai, Weaver of Life) || 78687 || Card name is Budoka Gardener
+|-
+| CHK || Bushi Tenderfoot (Kenzo the Hardhearted) || 78600 || Card name is Bushi Tenderfoot
+|-
+| CHK || Initiate of Blood (Goka the Unjust) || 78688 || Card name is Initiate of Blood
+|-
+| CHK || Jushi Apprentice (Tomoya the Revealer) || 78686 || Card name is Jushi Apprentice
+|-
+| CHK || Kiki's Cloning Object || 5032111 || There is no such printed card
+|-
+| CHK || Kitsune Mystic (Autumn-Tail, Kitsune Sage) || 78695 || Card name is Kitsune Mystic
+|-
+| CHK || Nezumi Graverobber (Nighteyes the Desecrator) || 78678 || Card name is Nezumi Graverobber
+|-
+| CHK || Nezumi Shortfang (Stabwhisker the Odious) || 78679 || Card name is Nezumi Shortfang
+|-
+| CHK || Orochi Eggwatcher (Shidako, Broodmistress) || 78975 || Card name is Orochi Eggwatcher
+|-
+| CHK || Student of Elements (Tobita, Master of Winds) || 78691 || Card name is Student of Elements
+|-
+| SOK || Erayo, Soratami Ascendant (Erayo's Essence) || 87599 || Card name is Erayo, Soratami Ascendant.
+|-
+| SOK || Homura, Human Ascendant (Homura's Essence) || 84716 || Card name is Homura, Human Ascendant.
+|-
+| SOK || Kuon, Ogre Ascendant (Kuon's Essence) || 87596 || Card name is Kuon, Ogre Ascendant.
+|-
+| SOK || Rune-Tail, Kitsune Ascendant (Rune-Tail's Essence) || 87600 || Card name is Rune-Tail, Kitsune Ascendant.
+|-
+| SOK || Sasaya, Orochi Ascendant (Sasaya's Essence) || 87595 || Card name is Sasaya, Orochi Ascendant.
+|}
+
+== Cards missing in MTG Studio ==
+
+THOSE SET CARDS ARE MISSING FROM MTG STUDIO
+
+{| class="wikitable sortable" align="center" style="margin: 1em auto 1em auto;"
+|-
+! '''Wagic Set''' !! '''Card''' !! '''Wagic ID'''
+|-
+| S00 || Armored Pegasus || 25498
+|-
+| S00 || Bog Imp || 25492
+|-
+| S00 || Coercion || 25477
+|-
+| S00 || Counterspell || 25503
+|-
+| S00 || Disenchant || 25500
+|-
+| S00 || Drudge Skeletons || 25507
+|-
+| S00 || Flame Spirit || 25514
+|-
+| S00 || Flight || 25510
+|-
+| S00 || Forest || 25483
+|-
+| S00 || Forest || 25482
+|-
+| S00 || Giant Growth || 25502
+|-
+| S00 || Goblin Hero || 25486
+|-
+| S00 || Hero's Resolve || 25536
+|-
+| S00 || Inspiration || 25526
+|-
+| S00 || Island || 25452
+|-
+| S00 || Island || 25451
+|-
+| S00 || Llanowar Elves || 25508
+|-
+| S00 || Merfolk of the Pearl Trident || 25458
+|-
+| S00 || Mountain || 25481
+|-
+| S00 || Mountain || 25480
+|-
+| S00 || Obsianus Golem || 25528
+|-
+| S00 || Orcish Oriflamme || 25540
+|-
+| S00 || Plains || 25454
+|-
+| S00 || Plains || 25453
+|-
+| S00 || Prodigal Sorcerer || 25506
+|-
+| S00 || Python || 25499
+|-
+| S00 || Rod of Ruin || 25529
+|-
+| S00 || Samite Healer || 25533
+|-
+| S00 || Scathe Zombies || 25487
+|-
+| S00 || Shock || 25501
+|-
+| S00 || Soul Net || 25543
+|-
+| S00 || Spined Wurm || 25496
+|-
+| S00 || Stone Rain || 25497
+|-
+| S00 || Swamp || 25479
+|-
+| S00 || Swamp || 25478
+|-
+| S00 || Terror || 25504
+|-
+| S00 || Venerable Monk || 25515
+|-
+| S00 || Wind Drake || 25448
+|}
+
+== Split Cards ==
+
+{| class="wikitable sortable" align="center" style="margin: 1em auto 1em auto;"
+|-
+! '''Wagic Set''' !! '''Card''' !! '''Wagic ID''' || class="unsortable" | Comments
+|-
+| APC || Fire // Ice (Fire) || 27166 || Card name is Fire/Ice in MTG Studio. There is just one copy of it.
+|-
+| APC || Fire // Ice (Fire) || 27165 || Card name is Fire/Ice in MTG Studio. There is just one copy of it.
+|-
+| APC || Fire // Ice (Ice) || 27166 || Card name is Fire/Ice in MTG Studio. There is just one copy of it.
+|-
+| APC || Fire // Ice (Ice) || 27165 || Card name is Fire/Ice in MTG Studio. There is just one copy of it.
+|-
+| APC || Illusion // Reality (Illusion) || 27164 || Card name is Illusion/Reality. There is just one copy of it.
+|-
+| APC || Illusion // Reality (Illusion) || 27163 || Card name is Illusion/Reality. There is just one copy of it.
+|-
+| APC || Illusion // Reality (Reality) || 27164 || Card name is Illusion/Reality. There is just one copy of it.
+|-
+| APC || Illusion // Reality (Reality) || 27163 || Card name is Illusion/Reality. There is just one copy of it.
+|-
+| APC || Life // Death (Death) || 27162 || Card name is Life/Death. There is just one copy of it.
+|-
+| APC || Life // Death (Death) || 27161 || Card name is Life/Death. There is just one copy of it.
+|-
+| APC || Life // Death (Life) || 27162 || Card name is Life/Death. There is just one copy of it.
+|-
+| APC || Life // Death (Life) || 27161 || Card name is Life/Death. There is just one copy of it.
+|-
+| APC || Night // Day (Day) || 26691 || Card name is Night/Day. There is just one copy of it.
+|-
+| APC || Night // Day (Day) || 26276 || Card name is Night/Day. There is just one copy of it.
+|-
+| APC || Night // Day (Night) || 26691 || Card name is Night/Day. There is just one copy of it.
+|-
+| APC || Night // Day (Night) || 26276 || Card name is Night/Day. There is just one copy of it.
+|-
+| APC || Order // Chaos (Chaos) || 27168 || Card name is Order/Chaos. There is just one copy of it.
+|-
+| APC || Order // Chaos (Chaos) || 27167 || Card name is Order/Chaos. There is just one copy of it.
+|-
+| APC || Order // Chaos (Order) || 27168 || Card name is Order/Chaos. There is just one copy of it.
+|-
+| APC || Order // Chaos (Order) || 27167 || Card name is Order/Chaos. There is just one copy of it.
+|-
+| DIS || Bound // Determined (Bound) || 107373 || Card name is Dound/Determined.
+|-
+| DIS || Bound // Determined (Determined) || 107373 || Card name is Dound/Determined.
+|-
+| DIS || Crime // Punishment (Crime) || 107285 || Card name is Crime/Punishment.
+|-
+| DIS || Crime // Punishment (Punishment) || 107285 || Card name is Crime/Punishment.
+|-
+| DIS || Hide // Seek (Hide) || 107315 || Card name is Hide/Seek.
+|-
+| DIS || Hide // Seek (Seek) || 107315 || Card name is Hide/Seek.
+|-
+| DIS || Hit // Run (Hit) || 107387 || Card name is Hit/Run.
+|-
+| DIS || Hit // Run (Run) || 107387 || Card name is Hit/Run.
+|-
+| DIS || Odds // Ends (Ends) || 107445 || Card name is Odds/Ends.
+|-
+| DIS || Odds // Ends (Odds) || 107445 || Card name is Odds/Ends.
+|-
+| DIS || Pure // Simple (Pure) || 107532 || Card name is Pure/Simple.
+|-
+| DIS || Pure // Simple (Simple) || 107532 || Card name is Pure/Simple.
+|-
+| DIS || Research // Development (Development) || 107375 || Card name is Research/Development.
+|-
+| DIS || Research // Development (Research) || 107375 || Card name is Research/Development.
+|-
+| DIS || Rise // Fall (Fall) || 107423 || Card name is Rise/Fall.
+|-
+| DIS || Rise // Fall (Rise) || 107423 || Card name is Rise/Fall.
+|-
+| DIS || Supply // Demand (Demand) || 107464 || Card name is Supply/Demand.
+|-
+| DIS || Supply // Demand (Supply) || 107464 || Card name is Supply/Demand.
+|-
+| DIS || Trial // Error (Error) || 107259 || Card name is Trial/Error.
+|-
+| DIS || Trial // Error (Trial) || 107259 || Card name is Trial/Error.
+|-
+| HOP || Assault // Battery (Assault) || 205409 || Card name is Assault/Battery.
+|-
+| HOP || Assault // Battery (Battery) || 205409 || Card name is Assault/Battery.
+|-
+| HOP || Order // Chaos (Chaos) || 205384 || Card name is Order/Chaos.
+|-
+| HOP || Order // Chaos (Order) || 205384 || Card name is Order/Chaos.
+|-
+| INV || Assault // Battery (Assault) || 20580 || Card name is Assault/Battery. There is only copy of it.
+|-
+| INV || Assault // Battery (Assault) || 20579 || Card name is Assault/Battery. There is only copy of it.
+|-
+| INV || Assault // Battery (Battery) || 20580 || Card name is Assault/Battery. There is only copy of it.
+|-
+| INV || Assault // Battery (Battery) || 20579 || Card name is Assault/Battery. There is only copy of it.
+|-
+| INV || Pain // Suffering (Pain) || 20578 || Card name is Pain/Suffering. There is only copy of it.
+|-
+| INV || Pain // Suffering (Pain) || 20577 || Card name is Pain/Suffering. There is only copy of it.
+|-
+| INV || Pain // Suffering (Suffering) || 20578 || Card name is Pain/Suffering. There is only copy of it.
+|-
+| INV || Pain // Suffering (Suffering) || 20577 || Card name is Pain/Suffering. There is only copy of it.
+|-
+| INV || Spite // Malice (Malice) || 20576 || Card name is Spite/Malice. There is only copy of it.
+|-
+| INV || Spite // Malice (Malice) || 20575 || Card name is Spite/Malice. There is only copy of it.
+|-
+| INV || Spite // Malice (Spite) || 20576 || Card name is Spite/Malice. There is only copy of it.
+|-
+| INV || Spite // Malice (Spite) || 20575 || Card name is Spite/Malice. There is only copy of it.
+|-
+| INV || Stand // Deliver (Stand) || 20574 || Card name is Stand/Deliver. There is only copy of it.
+|-
+| INV || Stand // Deliver (Stand) || 20573 || Card name is Stand/Deliver. There is only copy of it.
+|-
+| INV || Stand // Deliver (Deliver) || 20574 || Card name is Stand/Deliver. There is only copy of it.
+|-
+| INV || Stand // Deliver (Deliver) || 20573 || Card name is Stand/Deliver. There is only copy of it.
+|-
+| INV || Wax // Wane (Wane) || 20582 || Card name is Wax/Wane. There is only copy of it.
+|-
+| INV || Wax // Wane (Wane) || 20581 || Card name is Wax/Wane. There is only copy of it.
+|-
+| INV || Wax // Wane (Wax) || 20582 || Card name is Wax/Wane. There is only copy of it.
+|-
+| INV || Wax // Wane (Wax) || 20581 || Card name is Wax/Wane. There is only copy of it.
+|-
+| PLC || Boom // Bust (Boom) || 126218 || Card name is Boom/Bust.
+|-
+| PLC || Boom // Bust (Bust) || 126218 || Card name is Boom/Bust.
+|-
+| PLC || Dead // Gone (Dead) || 126419 || Card name is Dead/Gone.
+|-
+| PLC || Dead // Gone (Gone) || 126419 || Card name is Dead/Gone.
+|-
+| PLC || Rough // Tumble (Rough) || 126420 || Card name is Rough/Tumble.
+|-
+| PLC || Rough // Tumble (Tumble) || 126420 || Card name is  Rough/Tumble.
+|-
+| TSB || Assault // Battery (Assault) || 109704 || Card name is Assault/Battery.
+|-
+| TSB || Assault // Battery (Battery) || 109704 || Card name is Assault/Battery.
+|}
+
+== Tokens ==
+
+{| class="wikitable sortable" align="center" style="margin: 1em auto 1em auto;"
+|-
+! '''Wagic Set''' !! '''Card''' !! '''Wagic ID''' || class="unsortable" | Comments
+|-
+| ALL || Graveborn Token Balduvian Dead || 0 || Value is 0 and equal another 2 tokens.
+|-
+| M11 || Ooze Token from Mitotic Ooze || 0 || Value is 0 and equal another 2 tokens.
+|-
+| M11 || Ooze Token from Ooze Token || 0 || Value is 0 and equal another 2 tokens.
+|-
+| STH || Hornet || -5173 || No such card in MTG Studio.
+|-
+| ALL || Splinter Token || -3148 || No such card in MTG Studio.
+|-
+| USG || Knight Token from Waylay || -5833 || No such card in MTG Studio.
+|-
+| ZEN || Elemental Token from Zendikar Shrine || -183403 || Card name is Elemental and available in Tokens set in MTG Studio.
+|-
+| CSP || Wolf Token from Sound the Call || -121156 || No such card in MTG Studio.
+|-
+| DIS || Goblin Token from Rakdos Guildmage || -97108 || Card name is Goblin and available in Tokens set in MTG Studio.
+|-
+| DIS || Sprouting Phytohydra Token from Sprouting Phytohydra || -111220 || No such card in MTG Studio.
+|-
+| FUT || Goldmeadow Harrier Token from Goldmeadow Lookout || -130311 || Card name is Goldmeadow Harrier and available in Tokens set in MTG Studio.
+|-
+| FUT || Llanowar Elves Token from Llanowar Mentor || -126166 || Card name is Llanowar Elves and available in Tokens set in MTG Studio.
+|-
+| FUT || Spark Elemental Token from Sparkspitter || -130341 || Card name is Spark Elemental and available in Tokens set in MTG Studio.
+|-
+| MIR || Wave || -3371 || No such card in MTG Studio.
+|-
+| PLC || Chronozoa (Chronozoa) || -111066 || No such card in MTG Studio.
+|-
+| ROE || Eldrazi Spawn || -193507 || Card is available in Tokens set in MTG Studio. There are 3 copies of the token in MTG Studio.
+|-
+| SOK || Elemental Token from Feral Lightning || -84373 || Card name is Elemental Token and available in Tokens set in MTG Studio.
+|-
+| SOK || Urami || -74492 || Card is available in Tokens set in MTG Studio.
+|-
+| PVC || Hornet || 209163 || This is the Hornet token from PVC.
+|-
+| PVC || Minion || 207998 || This is the Minion token from PVC.
+|-
+| PVC || Saproling || 209162 || This is the Saproling token from PVC.
+|}
