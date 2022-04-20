@@ -1,0 +1,300 @@
+MTG Studio can process Magic Suitcase collection file. Some cards may not be imported due to various Suitcase incapabilities to card naming convention discrepancies:
+
+== Wrong Card Names ==
+Magic Suitcase has several card names not written as they are on a printed copy of a card. MTG Studio is not trying to fix those since
+
+1. we believe cards should be named exactly the way they are printed.
+
+2. because we hope that even not actively officially supported anh more the Magic Suitcase groups at Yahoo! groups will eventually fix their mistakes.
+
+'''AP'''
+
+Angefire Crusader - should be Angelfire Crusader
+
+'''US'''
+
+Ravenous Skrige - should be Ravenous Skirge
+
+Faultline - should be Fault Line
+
+Hidden Guerillas - should be Hidden Guerrillas
+
+'''5E'''
+
+Evil Eye of Orms-By-Gore - should be Evil Eye of Orms-by-Gore
+
+'''LG'''
+
+Evil Eye of Orms-By-Gore - should be Evil Eye of Orms-by-Gore
+
+Seafarers' Quay - should be Seafarer's Quay
+
+'''RV'''
+
+Will-O'-The-Wisp - should be Will-O-The-Wisp
+
+'''UL'''
+
+Will-O'-The-Wisp - should be Will-O-The-Wisp
+
+'''ST'''
+
+Crovax, The Cursed - should be Crovax the Cursed
+
+'''UG'''
+
+B.F.M. 1 (Big Furry Monster) - should be B.F.M. (Big Furry Monster) (1)
+
+B.F.M. 2 (Big Furry Monster) - should be B.F.M. (Big Furry Monster) (2)
+
+Burning Cinder Fury of Crimson Chaos Fir - should be Burning Cinder Fury of Crimson Chaos Fire
+
+The Ultimate Nightmare of Wizards of the - should be The Ultimate Nightmare of Wizards of the Coast(R) Customer Service
+
+'''US'''
+
+Rune of Protection: Artifact - should be Rune of Protection: Artifacts
+
+'''UY'''
+
+Radiant's Judgement - should be Radiant's Judgment
+
+'''P3'''
+
+Sun Ce, Young Conqueror - should be Sun Ce, Young Conquerer
+
+'''NE'''
+
+Skyshroud Poachers - should be Skyshroud Poacher
+
+Viceling - should be Viseling
+
+'''PY'''
+
+Mageta, the Lion - should be Mageta the Lion
+
+Brutal Supression - should be Brutal Suppression
+
+'''IN'''
+
+Rith's Attendent - should be Rith's Attendant
+
+Irrigation Ditch Land - should be Irrigation Ditch
+
+Stalking Assasin - should be Stalking Assassin
+
+Vile Comsumption - should be Vile Consumption
+
+'''AP'''
+
+Goblin Legionnare - should be Goblin Legionnaire
+
+Angefire Crusader - should be Angelfire Crusader
+
+'''UNH'''
+
+Richard Garfield, Ph.D. - should be Richard Garfield, Ph. D.
+
+Our Market Research Shows That Players L - should be Our Market Research Shows That Players Like Really Long Card Names So We Made this Card to Have the Absolute Longest Card Name Ever Elemental
+
+'''UD'''
+
+Ather Sting - should be Aether Sting
+
+== AEther Cards ==
+Magic Suitcase is inconsistent in its usage of the AE (Æ) symbol. Sometimes it appears as Æ, sometimes as AE and even Ae.
+
+MTG Studio choose the approach to display call cards with the Æ symbol using "Ae".
+
+During the Magic Suitcase Import procedure such cards are imported.
+
+'''Cards with Æ'''
+
+Tainted Æther from 7E
+
+Æthertow from SHM
+
+Æther Figment from ZEN
+
+The Æther Flues from HOP
+
+Æther Tradewinds from WWK
+
+Æther Web from TSP
+
+Ætherflame Wall from TSP
+
+Surging Æther from CSP
+
+Æther Membrane from PLC
+
+Frozen Æther from PLB
+
+Æthersnipe from LRW
+
+Yet Another Æther Vortex from UNH
+
+Æther Adept from M11
+
+'''Cards with AE'''
+
+AEther Storm from 5E
+
+AErathi Berserker from LG
+
+AEther Storm from HL
+
+AEther Flash from WL
+
+AEther Tide from EX
+
+AEther Flash from 6E
+
+AEther Barrier from NE
+
+AEther Flash from 7E
+
+AEther Mutation from AP
+
+AEther Burst from OD
+
+AEther Charge from ON
+
+AEther Spellbomb from MD
+
+Tainted AEther from US
+
+== Apostrophe ==
+Magic Suitcase is inconsistent in the way it handles the apostrophe sign.
+
+Sometimes it is written as ' and sometimes as ’.
+
+MTG Studio always uses the ' sign.
+
+Cards in Magic Suitcase collection with ’ sign will be imported as '.
+
+Such cards are:
+
+Oracle’s Attendants from 8E
+
+Zur’s Weirding from 8E
+
+== Magic Player Rewards cards==
+Magic Suitcase has a separate set MPR for Magic Player Rewards cards.
+
+Those are not automatically imported by MTG Studio since we believe they are mostly tokens which should belong to the Tokens (TK) edition.
+
+Such cards are:
+
+Angel
+
+Bear
+
+Bear
+
+Beast
+
+Beast
+
+Bird
+
+Demon
+
+Dragon
+
+Elephant
+
+Elephant
+
+Fireball
+
+Giant Growth
+
+Goblin
+
+Goblin-Soldier
+
+Hinder
+
+Hypnotic Specter
+
+Insect
+
+Mana Leak
+
+Myr
+
+Oxidize
+
+Pentavite
+
+Powder Keg
+
+Psychatog
+
+Putrefy
+
+Pyroclasm
+
+Reciprocate
+
+Rukh
+
+Saproling
+
+Sliver
+
+Soldier
+
+Spirit
+
+Spirit
+
+Squirrel
+
+Terror
+
+Voidmage Prodigy
+
+Wasteland
+
+Wurm
+
+Zombie
+
+== Promotional Cards (PR)==
+Magic Suitcase has a set (PR) for Promotional cards.
+
+MTG Studio has alsmost all promo cards ever printed.
+
+Since some cards are reprinted in various promo occassions like FNM, MRP, Launch Parties, Japan Super Series, etc. it is very common that one card is reprinted many times for different occassions.
+
+In MTG Studio the full card name is
+
+Card name [Subset Release Date Language Foil]
+
+such as the card
+
+Shard Phoenix [Japan Jr 2006 JP Foil]
+
+Card name: Shard Phoenix
+
+Subset: Japan Jr
+
+Release Date: 2006
+
+Language: JP (Japanese)
+
+Foil: Foil
+
+Magic Suitcase does not support sub sets and such level of details for the full names of a card.
+
+Being that way MTG Studio does NOT import such cards and leaves it upto the user to manually insert those cards in their collection picking from the best possible match.
+
+== Oversized Cards 6x9 ==
+The 69 set from Magic Suitcase fails to import in MTG Studio since thecard names differ. In Magic Suitcase the card Abeyance is available as Abeyance [Arena 1999] in MTG Studio.
+You must import those cards manually.
+
+== Magic Player Rewards (MPR) Set ==
+Magic Suitcase has a separate set for Magic Player Reward cards. In MTG Studio those cards are available as a subset of Promotional set.
+You must import those cards manually.
