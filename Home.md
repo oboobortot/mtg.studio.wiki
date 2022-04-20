@@ -1,19 +1,32 @@
 # What is MTG Studio?
 
 MTG Studio is Magic: the Gathering deck and collection editor for Windows.
+
 With MTG Studio you can create magic decks to play with and organize your own paper card collection.
+
 Why MTG Studio?
 
 MTG Studio has most complete Magic database in the world. The database includes over 70'000 cards from all editions ever released.
+
 MTG Studio has the unique feature to open and edit many decks simultaneously.
-There is support for almost any known Magic deck format such as MTG Online II, MTG Online III, Apprentice, Magic Workstation, Online Play Table, Magic Suitcase, MTG Interactive Encyclopedia, MTG Play, OCTGN, Shandalar, Duels of the Planeswalkers, Mana Link, Mana Link 3.0.
+
+There is support for almost any known Magic deck format such as MTG Online II, MTG Online III, Apprentice, Magic Workstation, Online Play Table, Magic 
+Suitcase, MTG Interactive Encyclopedia, MTG Play, OCTGN, Shandalar, Duels of the Planeswalkers, Mana Link, Mana Link 3.0.
+
 You can save hours of tedious card searches while building your deck or collection by using the most advanced multiple-criteria filtering and grouping.
+
 Check your deck legality against more than 40 Magic formats (such as Standard, Extended, Prismatic, etc.).
+
 Fine tune your deck with the Manalyzer, Probability Analysis, Starting Hand tools.
+
 Read comprehensive card mechanics, abilities, Oracle rules, 67 500 card combos an more.
-MTG Studio has won over 130 awards and currently has more than 280 000 users in 167 countries (12 733 cities) across the world.
+
+MTG Studio has won over 130 awards and currently has more than 280 000 users in 186 countries across the world.
+
 For complete list of supported features read the Feature Matrix.
+
 You may also read the comparison between MTG Studio and other Magic software.
+
 More at https://www.mtgstudio.com
 
 [edit]MTG Studio resources
