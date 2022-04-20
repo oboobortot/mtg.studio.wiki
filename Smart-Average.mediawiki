@@ -83,7 +83,7 @@ If we wish to use the following control point:
 The % Deviation is calculated using polynomial "% deviation" = 2.553 * "card count" ^2 - 27.561 * "card count" + 74.9
 
 
-![Polynomial_for_Percent_Deviation](https://user-images.githubusercontent.com/279005/164328080-e9243cf8-a381-4259-b75c-7f23912ba9c2.png)
+[[https://user-images.githubusercontent.com/279005/164328080-e9243cf8-a381-4259-b75c-7f23912ba9c2.png]]
 
 
 == Similarity ==
