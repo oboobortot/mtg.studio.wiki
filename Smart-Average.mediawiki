@@ -2,7 +2,7 @@
 
 '''Solution:''' Eliminate extreme values by providing "Allowed % deviation" coefficient and taking the average of the reduced "in-range" subset of prices.
 
-{| class="wikitable sortable"
+{| class="wikitable"
 ! Param Index || Parameter || Value || Description
 |-
 | P1 || Allowed % deviation || 10 || This is a parameter which can be used to determine the desired precision of the the calculation. The less number of card prices available the higher this % should be. For 1000 Terror cards this can be as low as 1%. For 5 terror prices it should be around 50%.
@@ -13,10 +13,10 @@
 |-
 | P4 || Calculated max price threshold || 5.412 || This is the MAXIMUM price below which the card qualifies for being considered correct in price. ''=P2 + (P2 * P1 / 100)''
 |-
-| P5 || [[http://en.wikipedia.org/wiki/Standard_variance Standard Deviation]] || 7294.41231856017 || Really high due to extreme values like 1.25 and 1000, 31000. Being so we can not use directly average of the whole se tof prices. ''=STDEV(A10:A27)''
+| P5 || [[http://en.wikipedia.org/wiki/Standard_variance Standard Deviation]] || 7294.41231856017 || Really high due to extreme values like 1.25 and 1000, 31000. Being so we can not use directly average of the whole set of prices. ''=STDEV(A10:A27)''
 |}
 
-{| class="wikitable sortable"
+{| class="wikitable"
 ! Index || '''Price in $''' || '''Take into consideration''' ''=IF(AND(A10>$P3,A10<$P4),1,0)'' || '''Prices left after eliminating extreme values''' ''=A1*B1''
 |-
 ! || A || B || C
@@ -57,12 +57,12 @@
 |-
 | 18 || 31000	|| 0	|| 0
 |-
-| || '''FINAL SMART AVG PRICE:'''	|| This is the average price with extreme values eliminated ''=AVERAGEIF(C1:C18, ">0")'' || '''4.91'''
+| . || '''FINAL SMART AVG PRICE:'''	|| This is the average price with extreme values eliminated ''=AVERAGEIF(C1:C18, ">0")'' || '''4.91'''
 |}
 
 If we wish to use the following control point:
 
-{| class="wikitable sortable"
+{| class="wikitable"
 !Number of Cards || % Deviation
 |-
 | 1 || 50
@@ -91,7 +91,7 @@ The % Deviation is calculated using polynomial "% deviation" = 2.553 * "card cou
 Similarity for card condition is calculated using this mapping table:
 
 {| class="wikitable"
-!			|| Unknown	|| Sealed	|| BrandNew	|| Mint	|| NearMint	|| Fine	|| Good	|| Fair	|| Poor	|| Misprint	|| Signed	|| Foreign	|| Graded
+! . || Unknown	|| Sealed	|| BrandNew	|| Mint	|| NearMint	|| Fine	|| Good	|| Fair	|| Poor	|| Misprint	|| Signed	|| Foreign	|| Graded
 |-
 |Unknown	|| 0		|| 0		|| 0		|| 0	|| 0		|| 0	|| 0	|| 0	|| 0	|| 0		|| 0		|| 0		|| 0
 |-
