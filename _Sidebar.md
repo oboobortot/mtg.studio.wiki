@@ -11,3 +11,5 @@
 * Directory Structure
 * Price and Registration
 * [End User License Agreement](https://github.com/gaddlord/mtg.studio/wiki/End-User-License-Agreement)
+* Desktop Version
+    * Drag and Drop
