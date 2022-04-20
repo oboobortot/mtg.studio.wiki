@@ -1,7 +1,7 @@
 * [Suggestions for New Features](https://github.com/gaddlord/mtg.studio/labels/feature)
 * [Report a Bug](https://github.com/gaddlord/mtg.studio/labels/bug)
 * [Community Page](https://www.facebook.com/mtg.mtgstudio)
-* 🤩 [Release Notes](https://github.com/gaddlord/mtg.studio/wiki/Version-History)
+* [Version History](https://github.com/gaddlord/mtg.studio/wiki/Version-History)
 * [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
 * [Supported Editions](https://github.com/gaddlord/mtg.studio/wiki/Supported-Editions)
 * Price and Registration
