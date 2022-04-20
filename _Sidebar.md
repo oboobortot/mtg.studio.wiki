@@ -9,10 +9,33 @@
 * Desktop Version
     * [Shortcuts](https://github.com/gaddlord/mtg.studio/wiki/Shortcuts)
     * Filters
-    * [Deck Statistics](https://github.com/gaddlord/mtg.studio/wiki/Deck-Statistics)
     * Card Art
     * Command Line Usage
     * Directory Structure
     * [Drag and Drop](https://github.com/gaddlord/mtg.studio/wiki/Drag-and-Drop)
 * Desktop Edition Manual
     * Main Windows
+    * Splash Screen
+    * License Agreement
+    * Register
+    * Open Deck
+    * Deck Properties
+    * Deck Legality
+    * [Deck Statistics](https://github.com/gaddlord/mtg.studio/wiki/Deck-Statistics)
+    * Starting Hand
+    * Filters
+    * Sort Columns
+    * Import Wizard
+    * Pick Price
+    * Validate Card Art
+    * Legend
+    * Options
+    * Messages
+    * Unlock
+    * Reports
+        * Deck Registration Sheet
+        * Deck Availability
+        * Missing Set Cards
+        * Combos from Collection
+    * About
+    
