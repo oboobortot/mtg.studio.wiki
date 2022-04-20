@@ -4,12 +4,12 @@
 * [Version History](https://github.com/gaddlord/mtg.studio/wiki/Version-History)
 * [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
 * [Supported Editions](https://github.com/gaddlord/mtg.studio/wiki/Supported-Editions)
-* Shortcuts
-* Filters
-* Card Art
-* Command Line Usage
-* Directory Structure
 * Price and Registration
 * [End User License Agreement](https://github.com/gaddlord/mtg.studio/wiki/End-User-License-Agreement)
 * Desktop Version
+    * Shortcuts
+    * Filters
+    * Card Art
+    * Command Line Usage
+    * Directory Structure
     * Drag and Drop
