@@ -9,6 +9,14 @@
 * Desktop Version Manual
     * Directory Structure
     * Main Windows
+        * Main Menu
+        * Toolbars
+        * Card Preview
+        * Rules Panel
+        * Card Pool
+        * Decks
+        * Collection
+        * Abilities
     * Splash Screen
     * License Agreement
     * Register
