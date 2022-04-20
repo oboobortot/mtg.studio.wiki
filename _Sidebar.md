@@ -42,5 +42,5 @@
     * About
     * [Shortcuts](https://github.com/gaddlord/mtg.studio/wiki/Shortcuts)
     * Card Art
-    * Command Line Usage
+    * [Command Line Usage](https://github.com/gaddlord/mtg.studio/wiki/Command-Line-Usage)
     * [Drag and Drop](https://github.com/gaddlord/mtg.studio/wiki/Drag-and-Drop)
