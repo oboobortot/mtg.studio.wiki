@@ -14,3 +14,5 @@
     * Command Line Usage
     * Directory Structure
     * [Drag and Drop](https://github.com/gaddlord/mtg.studio/wiki/Drag-and-Drop)
+* Desktop Edition Manual
+    * Main Windows
