@@ -6,14 +6,8 @@
 * [Supported Editions](https://github.com/gaddlord/mtg.studio/wiki/Supported-Editions)
 * Price and Registration
 * [End User License Agreement](https://github.com/gaddlord/mtg.studio/wiki/End-User-License-Agreement)
-* Desktop Version
-    * [Shortcuts](https://github.com/gaddlord/mtg.studio/wiki/Shortcuts)
-    * Filters
-    * Card Art
-    * Command Line Usage
+* Desktop Version Manual
     * Directory Structure
-    * [Drag and Drop](https://github.com/gaddlord/mtg.studio/wiki/Drag-and-Drop)
-* Desktop Edition Manual
     * Main Windows
     * Splash Screen
     * License Agreement
@@ -38,4 +32,7 @@
         * Missing Set Cards
         * Combos from Collection
     * About
-    
+    * [Shortcuts](https://github.com/gaddlord/mtg.studio/wiki/Shortcuts)
+    * Card Art
+    * Command Line Usage
+    * [Drag and Drop](https://github.com/gaddlord/mtg.studio/wiki/Drag-and-Drop)
