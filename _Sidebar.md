@@ -9,6 +9,7 @@
 * Desktop Version
     * [Shortcuts](https://github.com/gaddlord/mtg.studio/wiki/Shortcuts)
     * Filters
+    * Deck Statistics
     * Card Art
     * Command Line Usage
     * Directory Structure
