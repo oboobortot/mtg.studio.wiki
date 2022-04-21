@@ -13,17 +13,17 @@ Explanation Required
 # Shortcuts
 Explanation Required
 
-[[https://user-images.githubusercontent.com/279005/164432780-e5eab09e-4c60-440b-92ac-a496a45b2dc2.png]]
+[[https://user-images.githubusercontent.com/279005/164453897-5978f93b-99df-4660-ac2f-87a75be1afa9.png]]
 
 # Passwords
 Explanation Required
 
-[[https://user-images.githubusercontent.com/279005/164432902-879883dd-5b84-488e-a5b9-828bf83142dc.png]]
+[[https://user-images.githubusercontent.com/279005/164455644-808be606-bbd2-43ff-8b54-d6dc2711b9b7.png]]
 
 # Internet Authentication
 Explanation Required
 
-[[https://user-images.githubusercontent.com/279005/164441239-ec22aba4-0767-4d34-afe8-602cafeb7fb3.png]]
+[[https://user-images.githubusercontent.com/279005/164455848-43ce035e-de1b-43ba-9676-49d093976fa6.png]]
 
 # Rules
 Explanation Required
@@ -38,7 +38,7 @@ Explanation Required
 # Grids
 Explanation Required
 
-[[https://user-images.githubusercontent.com/279005/164433026-133a8173-158b-4718-9c94-a6589b60cefd.png]]
+[[https://user-images.githubusercontent.com/279005/164456022-d40f7ccd-79d7-4c1e-bc0e-64368272b511.png]]
 
 # Directories
 Explanation Required
