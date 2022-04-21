@@ -16,7 +16,7 @@
         * [Card Pool](Card-Pool)
         * [Decks](Decks)
         * [Collection](Collection)
-        * [Abilities]
+        * [Abilities](Abilities)
         * [Statusbar](Statusbar)
     * [Splash Screen](Splash-Screen)
     * [License Agreement](License-Agreement)
