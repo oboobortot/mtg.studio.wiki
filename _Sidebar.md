@@ -38,8 +38,10 @@
     * Reports
         * [Deck Registration Sheet](Deck-Registration-Sheet)
         * [Deck Availability](Deck-Availability)
+        * [Deck Combos](Deck-Combos)
         * [Missing Set Cards](Missing-Set-Cards)
         * [Combos from Collection](Combos-from-Collection)
+        * [Card Quantities](Card-Quantities)
     * [About](About)
     * [Shortcuts](Shortcuts)
     * [Card Art](Card-Art)
