@@ -41,3 +41,13 @@ Explanation Required
 Explanation Required
 
 [[https://user-images.githubusercontent.com/279005/164433026-133a8173-158b-4718-9c94-a6589b60cefd.png]]
+
+# Directories
+Explanation Required
+
+[[https://user-images.githubusercontent.com/279005/164444417-3f0785a4-7783-4f11-bd75-b72029ab1f8c.png]]
+
+# Morph
+Explanation Required
+
+[[https://user-images.githubusercontent.com/279005/164444605-e4d645c1-3edb-414f-ab92-984a6dcce5a3.png]]
