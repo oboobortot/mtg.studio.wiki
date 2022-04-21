@@ -27,6 +27,7 @@
     * [Deck Statistics](Deck-Statistics)
     * [Starting Hand](Starting-Hand)
     * [Filters](Filters)
+    * [Advanced Filter](Advanced-Filter)
     * [Sort Columns](Sort-Columns)
     * [Import Wizard](Import-Wizard)
     * [Pick Price](Pick-Price)
