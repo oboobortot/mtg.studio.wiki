@@ -11,11 +11,11 @@
     * [Main Window](Main-Window)
         * [Main Menu](Main-Menu)
         * [Toolbars](Toolbars)
-        * Card Preview
-        * Rules Panel
-        * Card Pool
-        * Decks
-        * Collection
+        * [Card Preview](Card-Preview)
+        * [Rules](Rules)
+        * [Card Pool](Card-Pool)
+        * [Decks](Decks)
+        * [Collection](Collection)
         * Abilities
         * [Statusbar](Statusbar)
     * Splash Screen
