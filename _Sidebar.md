@@ -1,11 +1,11 @@
 * [Suggests a Features](https://github.com/gaddlord/mtg.studio/labels/feature)
 * [Report a Bug](https://github.com/gaddlord/mtg.studio/labels/bug)
 * [Community Page](https://www.facebook.com/mtg.mtgstudio)
-* [Version History](https://github.com/gaddlord/mtg.studio/wiki/Version-History)
-* [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
-* [Supported Editions](https://github.com/gaddlord/mtg.studio/wiki/Supported-Editions)
+* [Version History](Version-History)
+* [Previous Versions](Previous-Versions)
+* [Supported Editions](Supported-Editions)
 * Price and Registration
-* [End User License Agreement](https://github.com/gaddlord/mtg.studio/wiki/End-User-License-Agreement)
+* [End User License Agreement](End-User-License-Agreement)
 * Desktop Version Manual
     * Directory Structure
     * [Main Window](Main-Window)
@@ -23,7 +23,7 @@
     * Open Deck
     * Deck Properties
     * Deck Legality
-    * [Deck Statistics](https://github.com/gaddlord/mtg.studio/wiki/Deck-Statistics)
+    * [Deck Statistics](Deck-Statistics)
     * Starting Hand
     * Filters
     * Sort Columns
@@ -40,7 +40,7 @@
         * Missing Set Cards
         * Combos from Collection
     * About
-    * [Shortcuts](https://github.com/gaddlord/mtg.studio/wiki/Shortcuts)
+    * [Shortcuts](Shortcuts)
     * Card Art
-    * [Command Line Usage](https://github.com/gaddlord/mtg.studio/wiki/Command-Line-Usage)
-    * [Drag and Drop](https://github.com/gaddlord/mtg.studio/wiki/Drag-and-Drop)
+    * [Command Line Usage](Command-Line-Usage)
+    * [Drag and Drop](Drag-and-Drop)
