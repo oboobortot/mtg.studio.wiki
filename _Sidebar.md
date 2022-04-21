@@ -4,6 +4,7 @@
 * [Community Page](https://www.facebook.com/mtg.mtgstudio)
 * [Version History](Version-History)
 * [Previous Versions](Previous-Versions)
+* [FAQ](FAQ)
 * [Supported Editions](Supported-Editions)
 * [End User License Agreement](End-User-License-Agreement)
 * Desktop Version Manual
