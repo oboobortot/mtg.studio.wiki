@@ -9,7 +9,7 @@
 * Desktop Version Manual
     * Directory Structure
     * [Main Window](Main-Window)
-        * Main Menu
+        * [Main Menu](Main-Menu)
         * Toolbars
         * Card Preview
         * Rules Panel
