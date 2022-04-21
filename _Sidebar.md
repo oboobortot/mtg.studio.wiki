@@ -17,6 +17,7 @@
         * Decks
         * Collection
         * Abilities
+        * [Statusbar](Statusbar)
     * Splash Screen
     * License Agreement
     * Register
