@@ -1,0 +1,51 @@
+On the very top of the main window the '''Menu''' is displayed. It gives you access to all MTG Studio features. 
+
+= Menu Groups =
+
+The '''menu''' is organized in the following groups:
+
+* '''File''' - holds menu items to open, save and manage decks.
+
+* '''Cards''' - menu items to manipulate the cards in your decks or collection.
+
+* '''Search''' - search into/filter the cards in your card pool, decks, and collection.
+
+* '''View''' - control the look and feel of the Card Art Preview, of columns in the card pool.
+
+* '''Online''' - external web site links with card prices, rules, and details for the selected card in the grid.
+
+* '''Reports''' - open a report for the deck or collection.
+
+* '''Tools''' - additional tools and program options.
+
+* '''Help''' - various help documentation, information for latest releases, feedback and email support.
+
+[[https://user-images.githubusercontent.com/279005/164396934-bfa654f2-beed-4b57-b586-e9dbafd8925b.png]]
+
+The menu can be dragged and docked to top, bottom, left and right on your screen.
+
+You can right click over the menu and choose ''Customize'' to arrange the menu items and their visibility.
+
+= Quick Search =
+
+Next to the menu is the ''Quick Search''. You can type a full (or partial) card name and press ''Enter'' - the first card with a match in its name will be focused in your card pool.
+
+Pressing ''Enter'' (or Ctrl + Down Arrow) repeatedly will loop through the whole list of matches.
+
+[[https://user-images.githubusercontent.com/279005/164396974-08996468-e4db-42bd-9a8c-9d4b5c7c3ec4.png]]
+
+= Mode Picker =
+
+Mode Picker is one of the easiest way to switch between Deck and Collection editing.
+
+You can also loop through modes using F12.
+
+Quick way to switch between mode is to use
+
+Ctrl + F2 - switch to ''Deck from Pool'' mode
+
+Ctrl + F3 - switch to ''Collection from Pool'' mode
+
+Ctrl + F4 - switch to ''Deck from Collection'' mode
+
+[[https://user-images.githubusercontent.com/279005/164397045-56cf4ed1-51aa-44c7-8061-bff71d17f808.png]]
