@@ -22,22 +22,22 @@ Explanation Required
 
 [[https://user-images.githubusercontent.com/279005/164432902-879883dd-5b84-488e-a5b9-828bf83142dc.png]]
 
+# Internet Authentication
+Explanation Required
+
+[[https://user-images.githubusercontent.com/279005/164441239-ec22aba4-0767-4d34-afe8-602cafeb7fb3.png]]
+
 # Rules
 Explanation Required
 
-[[https://user-images.githubusercontent.com/279005/164432955-68aa7f69-6b59-4280-8327-dae989079817.png)
+[[https://user-images.githubusercontent.com/279005/164442046-a0a30142-fbe8-4941-a5d4-809ee3c802ea.png]]
+
+# Prices
+Explanation Required
+
+[[https://user-images.githubusercontent.com/279005/164442620-37fd54cc-de46-4707-80bc-409dabbdd7a0.png]]
 
 # Grids
 Explanation Required
 
 [[https://user-images.githubusercontent.com/279005/164433026-133a8173-158b-4718-9c94-a6589b60cefd.png]]
-
-# Directories
-Explanation Required
-
-[[https://user-images.githubusercontent.com/279005/164433102-c92e8720-06e1-44aa-bdb3-f6752ade4c07.png]]
-
-# Morph
-Explanation Required
-
-[[https://user-images.githubusercontent.com/279005/164433155-c355e6cc-f77e-493a-afce-0ef1d5574f06.png]]
