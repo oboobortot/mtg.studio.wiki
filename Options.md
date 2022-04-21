@@ -1,16 +1,14 @@
 Explanation Required
 
-[[https://user-images.githubusercontent.com/279005/164432449-5461bc8c-0d61-4d93-9e94-0df5ba106ee2.png]]
-
 # Interface
 Explanation Required
 
-[[https://user-images.githubusercontent.com/279005/164432521-ac5bd281-d506-46a0-9131-0acfcaede367.png]]
+[[https://user-images.githubusercontent.com/279005/164445357-7a546d46-e446-40e6-8343-bb660c766e6c.png]]
 
 # Decks
 Explanation Required
 
-[[https://user-images.githubusercontent.com/279005/164432629-f0cb48f9-65dc-434a-a5b8-fd73b2d88813.png]]
+[[https://user-images.githubusercontent.com/279005/164445605-62d094d6-0da9-43a5-bb79-84ac5ffa350d.png]]
 
 # Shortcuts
 Explanation Required
