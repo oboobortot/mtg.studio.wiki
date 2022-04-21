@@ -10,7 +10,7 @@
     * Directory Structure
     * [Main Window](Main-Window)
         * [Main Menu](Main-Menu)
-        * Toolbars
+        * [Toolbars](Toolbars)
         * Card Preview
         * Rules Panel
         * Card Pool
