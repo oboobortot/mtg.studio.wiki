@@ -8,7 +8,7 @@
 * [End User License Agreement](https://github.com/gaddlord/mtg.studio/wiki/End-User-License-Agreement)
 * Desktop Version Manual
     * Directory Structure
-    * Main Window
+    * [Main Window](Main-Window)
         * Main Menu
         * Toolbars
         * Card Preview
