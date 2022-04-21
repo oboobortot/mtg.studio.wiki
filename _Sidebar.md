@@ -7,7 +7,7 @@
 * Price and Registration
 * [End User License Agreement](End-User-License-Agreement)
 * Desktop Version Manual
-    * Directory Structure
+    * [Directory Structure](Directory-Structure)
     * [Main Window](Main-Window)
         * [Main Menu](Main-Menu)
         * [Toolbars](Toolbars)
