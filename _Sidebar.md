@@ -18,30 +18,30 @@
         * [Collection](Collection)
         * Abilities
         * [Statusbar](Statusbar)
-    * Splash Screen
-    * License Agreement
-    * Register
-    * Open Deck
-    * Deck Properties
-    * Deck Legality
+    * [Splash Screen](Splash-Screen)
+    * [License Agreement](License-Agreement)
+    * [Register](Register)
+    * [Open Deck](Open-Deck)
+    * [Deck Properties](Deck-Properties)
+    * [Deck Legality](Deck-Legality)
     * [Deck Statistics](Deck-Statistics)
-    * Starting Hand
-    * Filters
-    * Sort Columns
-    * Import Wizard
-    * Pick Price
-    * Validate Card Art
-    * Legend
-    * Options
-    * Messages
-    * Unlock
+    * [Starting Hand](Starting-Hand)
+    * [Filters](Filters)
+    * [Sort Columns](Sort-Columns)
+    * [Import Wizard](Import-Wizard)
+    * [Pick Price](Pick-Price)
+    * [Validate Card Art](Validate-Card-Art)
+    * [Legend](Legend)
+    * [Options](Options)
+    * [Messages](Messages)
+    * [Unlock](Unlock)
     * Reports
-        * Deck Registration Sheet
-        * Deck Availability
-        * Missing Set Cards
-        * Combos from Collection
-    * About
+        * [Deck Registration Sheet](Deck-Registration-Sheet)
+        * [Deck Availability](Deck-Availability)
+        * [Missing Set Cards](Missing-Set-Cards)
+        * [Combos from Collection](Combos-from-Collection)
+    * [About](About)
     * [Shortcuts](Shortcuts)
-    * Card Art
+    * [Card Art](Card-Art)
     * [Command Line Usage](Command-Line-Usage)
     * [Drag and Drop](Drag-and-Drop)
