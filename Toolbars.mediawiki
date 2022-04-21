@@ -1,0 +1,3 @@
+By default not all toolbars are enabled. You can see the full list of toolbars by right clicking over the toolbar area or from View | Toolbars menu.
+
+[[https://user-images.githubusercontent.com/279005/164397402-e1b1910a-d94c-4593-84c0-7cc7771e8cd1.png]]
