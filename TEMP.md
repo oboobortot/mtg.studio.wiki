@@ -132,3 +132,66 @@
 
 **Changes in the card database:**
 * Added support for Ravnica Allegiance set cards.
+
+# Version 3.78 (January 19, 2019)
+
+**Changes in the card database:**
+* Added support for Game Night set cards
+
+# Version 3.77 (January 14, 2019)
+
+**Changes in the card database:**
+* Added support for Ultimate Masters set cards.
+
+# Version 3.76 (October 28, 2018)
+
+**Changes in the application:**
+* Added support for Quick Prices (Low, Medium, High and Average Foil player prices) from TCG Player. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4728
+
+# Version 3.75 (October 23, 2018)
+
+**Changes in the card database:**
+* Added support for Mirrodin Pure VS New Phyrexia set cards.
+
+#Version 3.74 (October 20, 2018)
+
+**Changes in the card database:**
+* Added support for Global Series: Jiang Yanggu and Mu Yanling set cards.
+
+# Version 3.73 (October 16, 2018)
+
+**Changes in the card database:**
+* Added support for Guilds of Ravnica Mythic Edition set cards.
+
+# Version 3.72 (October, 15 2018)
+
+**Changes in the card database:**
+* Added support for Commander 2018 set cards.
+
+**Fixed bugs:**
+* Fixed some card rules were not displayed correctly in case they have tap symbol in mechanics.
+
+# Version 3.71 (October 12, 2018)
+
+**Changes in the application:**
+* Removed ABU Games batch prices since they are not supported any more by the card store.
+* Added support for Brawl format in Deck Legality and sowing it in rules panel.
+
+**Changes in the card database:**
+* Added support for Guilds of Ravnica set cards.
+
+**Fixed bugs:**
+* Fixed to display all similar cards rather than just one.
+
+# Changes in the application:
+* Removed ABU Games batch prices since they are not supported any more by the card store.
+* Added support for Brawl format in Deck Legality and sowing it in rules panel.
+
+Changes in the card database:
+* Added support for Guilds of Ravnica set cards.
+
+**Fixed bugs:**
+* Fixed to display all similar cards rather than just one.
+
+**Changes in the card database:**
+* Added support for Core Set 2019 set cards.
