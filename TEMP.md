@@ -13,3 +13,23 @@
 **Changes in the card database:**
 * Added Theros: Beyond Death set cards.
 
+# Version 3.96 (January 18, 2020)
+
+**Changes in the application:**
+* Added support for importing Deckbox.org inventories.
+
+**Changes in the card database:**
+* Time Spiral Timeshifted cards isolated in a separate set of theirs.
+
+# Version 3.95 (December 28, 2019)
+
+**Changes in the card database:**
+* Added Ultimate Masters: Box Toppers set cards.
+
+**Version 3.94 (December 27, 2019)**
+
+Changes in the application:
+* Added artist notes displayable in rules pane.
+
+Changes in the card database:
+* Added Mystery Booster Playtest Cards set cards.
