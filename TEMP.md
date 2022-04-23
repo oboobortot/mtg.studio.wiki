@@ -195,3 +195,104 @@ Changes in the card database:
 
 **Changes in the card database:**
 * Added support for Core Set 2019 set cards.
+
+# Version 3.69 (June 18, 2018)
+
+**Changes in the card database:**
+* Added support for Signature Spellbook: Jace set cards.
+
+# Version 3.68 (June 4, 2018)
+
+**Changes in the application:**
+* Added Mana Production to Statistics. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4552
+* Added Power Analyzer to Statistics. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4551
+
+**Changes in the card database:**
+* Added support for Battlebond set cards.
+* Added support for Elves VS Inventors set cards.
+* Added support for Explorers of Ixalan set cards.
+
+# Version 3.67 (May 15, 2018)
+
+**Changes in the application:**
+* Added faster memory allocation manager.
+
+**Fixed bugs:**
+* Fixed issue with reported missing license.key file in case the collection is upgraded from 32 to version 366.
+* Fixed issue in visualizing tooltips for some mechanics in the rules panel.
+
+# Version 3.66 (May 12, 2018)
+
+**Changes in the application:**
+* Added Price Low and Price High columns to the collection with Buyers and Sellers prices.
+
+**Changes in the card database:**
+* Added support for Dominaria set cards.
+
+**Fixed bugs:**
+* Fixed TCG Player batch import prices.
+
+# Version 3.65 (March 14, 2018)
+
+**Changes in the application:**
+* New Card Quantities report added to track excessive quantities of cards regardless in which edition they were reprinted. [https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4535 Read more]
+
+**Changes in the card database:**
+* Added support for Masters 25 set cards.
+* Added support for Amonkhet Invocations set cards.
+* Added support for Iconic Masters cards in MTG Online.
+
+**Fixed bugs:**
+* Fixed TCG Player prices update was not importing prices.
+* Fixed Update prices to put a proper price even if the remote inventory has 0 quantity.
+
+# Version 3.64 (March 6, 2018)
+
+**Changes in the application:**
+* Sorting cards by Color will follow the W, U, B, R, G, M, C, L order instead of alphabetical one.
+
+**Changes in the card database:**
+* Added support for Iconic Masters set cards.
+
+**Fixed bugs:**
+* Removed unnecessary Rowen from Fallen Empires.
+
+# Version 3.63 (February 18, 2018)
+
+**Changes in the card database:**
+* Added support for Archenemy: Nicol Bolas set cards.
+* Removed Magic Gear "set".
+* Removed Packs & Boxes "set".
+
+# Version 3.62 (February 15, 2018)
+
+**Changes in the card database:**
+* Added support for Merfolk VS Goblins set cards.
+
+# Version 3.61 (February 13, 2018)
+
+**Changes in the card database:**
+* Added support for Commander 2017 set cards.
+
+# Version 3.60 (February 9, 2018)
+
+**Changes in the application:**
+* Enhanced Starting Hand tool with support for Mulligan, Draw, Draw All, Ante Cards, Moving cards between zones and choosing starting hand size and number of shuffles. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4513&p=11431#p11431
+* Support for multiple new filter operators was added to both Filter Row and Advanced Filter. httsp://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4520
+* Support for tokenized editing of AND, OR and NOT filter fields. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4521
+* Added rules tooltips showing description of new 300 keyword actions, keyword abilities, and ability words. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4521&p=11447#p11447
+* Added "Manual Download" option for the auto updater to download and install newer version of MTG Studio manually.
+
+**Changes in the card database:**
+* Added support for Commander Anthology set cards.
+
+**Fixed bugs:**
+* Fixed the batch import of TCG Player prices.
+* Fixed access violation error when typing in the filter bar of the card pool.
+* Implemented sorting of collector numbers which include letters (e.g. 126a/290) to be sorted properly.
+* Fixed bug in calculating Trimmed Mean when the deck does not contain cards.
+
+
+
+
+
