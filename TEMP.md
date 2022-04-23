@@ -292,7 +292,89 @@ Changes in the card database:
 * Implemented sorting of collector numbers which include letters (e.g. 126a/290) to be sorted properly.
 * Fixed bug in calculating Trimmed Mean when the deck does not contain cards.
 
+# Version 3.59 (January 10, 2018)
+
+**Changes in the card database:**
+* Added support for Rivals of Ixalan set cards.
 
 
+# Version 3.58 (January 1, 2018)
 
+**Changes in the card database:**
+* Added support for Welcome Deck 2017 set cards.
 
+# Version 3.57 (December 31, 2017)
+
+**Changes in the card database:**
+* Added support for Unstable set cards.
+
+# Version 3.56 (December 16, 2017)
+
+**Changes in the card database:**
+* Added support for From the Vault: Transform set cards.
+
+# Version 3.55 (December, 5 2017)
+**'''Changed in the interface:'''**
+* Added support for https://en.wikipedia.org/wiki/Truncated_mean (aka Truncated) mean in Advanced Statistics of decks.
+
+**Changes in the card database:**
+* Added support for Ixalan set cards.
+
+# Version 3.54 (July 17, 2017)
+
+**Changes in the card database:**
+* Added support for Hour of Devastation set cards.
+
+# Version 3.53 (May 22, 2017)
+
+**Changes in the card database:**
+* Added support for Amonkhet set cards.
+
+# Version 3.52 (April 23, 2017)
+
+**Changes in the card database**:
+* Added support for Mind VS Might set cards.
+
+**Changes in the card database:**
+* Planned adding support for Mind VS Might set cards.
+
+**Fixed bugs:**
+* Fixed the corruption in the 3.51 installer.
+GET LATEST STABLE https://www.mtgstudio.com
+
+# Version 3.51 (April 18, 2017)
+
+**Changes in the card database:**
+* Added support for Modern Masters 2017 Edition set cards.
+
+**Fixed bugs:**
+* Fixed error in calculating descriptive statistics on a deck with only 1 card without power/toughness. "Access violation at address 0152ED3D in module 'mtgstudio.exe'. Read of address 00000000."
+* Fixed "Resource ED_KLD_C not found."
+* Fixed attempt to save a new deck in Desktop folder resulted in saving the deck in My Documents. Now it should be in Desktop folder.
+* Fixed loading of the card art. Previously not working due to Dropbox not supporting public folders any more.
+* Default alignment for Edition Name column in Decks grid to be left. Default size also changed to 100 pixels.
+* Added leading zeros to collection numbers of the latest editions which have it (e.g. 1/67 is now 001/067 for Elspeth VS Kiora set)
+* Fixed alternative edition abbreviations to contain all values known to be used by various software.
+
+# Version 3.50 (February 15, 2017)
+
+**Changes in the application:**
+* Added descriptive statistics to deck cards. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4424
+
+**''' Changes in card database:'''**
+* Added support for Aether Revolt set cards.
+* Added better card art images for Kaladesh, Eldritch Moon, and Eternal Masters set cards.
+
+**Fixed bugs:**
+* Fixed "Resource ED_MS2 not found." error.
+
+# Version 3.49 (December 5, 2016)
+
+**Changes in the interface:**
+* Added Cards | Copy | Copy Card Name command which adds the first selected card card name in the clipboard.
+* Added Online | Google Images menu allowing you to search for the card art of the selected card in Google Images.
+
+**''' Changes in card database:''**'
+* Added support for Planechase Anthology, Commander 2016 set cards.
+* Updated Banned & Legality rules.
+* Added ability to build decks with Kaladesh, Kaladesh Inventions cards in MTG Online 3 deck format.
