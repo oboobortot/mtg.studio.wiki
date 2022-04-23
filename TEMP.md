@@ -76,3 +76,59 @@
 **Fixed bugs:**
 * Fixed access violation error when filtering by Blocks
 * Fixed M20 cards to show WAR card art.
+
+# Version 3.89 (October 14, 2019)
+
+**Changes in the card database:**
+* Added Throne of Eldraine set cards.
+
+# Version 3.88 (August 19, 2019)
+
+**Changes in the card database:**
+* Added Signature Spellbook: Gideon set cards.
+
+# Version 3.87 (July 21, 2019)
+**Changes in the card database:**
+**Changes in the card database:**
+
+* Added Modern Horizons set cards.
+
+# Version 3.86 (July 15, 2019)
+
+**Changes in the card database:**
+* Added Core Set 2020 set cards.
+
+# Version 3.84 (May, 3 2019)
+
+**Changes in the card database:**
+* Added War of the Spark set cards.
+
+# Version 3.83 (February 27, 2019)
+
+**Fixed bugs:**
+* Fixed Add to Collection feature when in Deck from Collection mode.
+* Reduced memory footprint.
+
+# Version 3.82 (February 18, 2019)
+
+**Changes in the application:**
+* Added Deck Combos report showing which combos you have in the deck and which ones you might have if you add an extra card of the same deck color.
+
+**Fixed bugs:**
+* Fixed Import Prices feature.
+* Removed memory leaks.
+
+# Version 3.81 (January 29, 2019)
+
+**Changes in the card database:**
+* Added support for Guilds of Ravnica Guild Kits set cards.
+
+# Version 3.80 (January 22, 2019)
+
+**Changes in the card database:**
+* Added support for Commander Anthology Volume II set cards.
+
+# Version 3.79 (January 21, 2019)
+
+**Changes in the card database:**
+* Added support for Ravnica Allegiance set cards.
