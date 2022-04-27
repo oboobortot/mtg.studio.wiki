@@ -25,7 +25,7 @@ Fine tune your deck with the Manalyzer, Probability Analysis, Starting Hand tool
 
 Read comprehensive card mechanics, abilities, Oracle rules, 67 500 card combos an more.
 
-MTG Studio has won over 130 awards and currently has more than 280 000 users in 186 countries across the world.
+MTG Studio has won over 130 awards and currently has more than 289 000 users in 186 countries across the world.
 
 For complete list of supported features read the Feature Matrix.
 
