@@ -4,4 +4,8 @@
 # Validation
 [Validate HTML](http://validator.w3.org/check?uri=http%3A%2F%2Fmtg.studio&charset=%28detect+automatically%29&doctype=Inline&outline=1&group=0&No200=1&verbose=1&user-agent=W3C_Validator%2F1.654)
 
+[Spell Check](http://www.w3.org/2002/01/spellchecker?lang=en_US&uri=http%3A%2F%2Fmtgs.tudio)
+
 [Check Links](http://validator.w3.org/checklink?uri=http%3A%2F%2Fmtg.studio&summary=on&hide_type=all&recursive=on&depth=3&check=Check)
+
+[WAVE Accessibility Checks](https://wave.webaim.org/extension)
