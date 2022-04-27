@@ -50,7 +50,14 @@
 
 [Firefox Observatory HTTP/TLS/SSH](https://observatory.mozilla.org/analyze/mtg.studio)
 
+[Malware and Security Scanner](https://sitecheck.sucuri.net/results/mtg.studio)
+
+[Pentest](https://pentest-tools.com/website-vulnerability-scanning/web-server-scanner?run)
+
+[Cyber Security Score](https://www.upguard.com/instant-security-score/report?c=http%3A%2F%2Fmtg.studio)
+
 # Rank Checks
+[Page Rank](https://checkpagerank.net/check-page-rank.php)
 
 # Development Tools
 [Favicon Generator](http://realfavicongenerator.net)
