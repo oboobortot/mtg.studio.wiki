@@ -6,7 +6,7 @@ With MTG Studio you can create magic decks to play with and organize your own pa
 
 [Order](https://order.shareit.com/cart/add?vendorid=200281155&PRODUCT[300954809]=1)
 
-[Download](https://mtgstudio.com/download/stable/mtgstudio.exe)
+[Download](https://www.mtgstudio.com/download/stable/MTG_Studio_3.161.exe)
 
 # Why MTG Studio?
 
