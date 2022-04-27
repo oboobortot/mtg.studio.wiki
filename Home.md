@@ -1,6 +1,6 @@
 # What is MTG Studio?
 
-MTG Studio is Magic: the Gathering deck and collection editor for Windows.
+MTG Studio is Magic: the Gathering deck and collection editor for Windows (and soon Web, MacOS, Android and iOS).
 
 With MTG Studio you can create magic decks to play with and organize your own paper card collection.
 
