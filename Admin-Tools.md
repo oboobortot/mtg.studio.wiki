@@ -31,6 +31,8 @@
 
 [Yandex.ru Web Masters Tools](http://webmaster.yandex.ru)
 
-[Yahoo Directory](http://dir.search.yahoo.com/search?h=c&p=MTG+Studio&ei=utf-8&fr=ush-dir)
+[Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/?q=mtgstudio.com)
+
+[Hype Stats](https://hypestat.com/info/mtg.studio)
 
 # Rank Checks
