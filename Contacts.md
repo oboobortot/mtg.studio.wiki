@@ -3,7 +3,7 @@ MTG Studio has free email support, so please do not hesitate to contact me at su
 
 You can post your suggestions for [enhacements](https://github.com/gaddlord/mtg.studio/labels/enhancement) or [new features](https://github.com/gaddlord/mtg.studio/labels/feature).
 
-You can submit a [bugs](https://github.com/gaddlord/mtg.studio/labels/feature) or report [missing cards](https://github.com/gaddlord/mtg.studio/labels/cards).
+You can submit a [bugs](https://github.com/gaddlord/mtg.studio/labels/bug) or report [missing cards](https://github.com/gaddlord/mtg.studio/labels/cards).
 
 For restoring lost registration key please send your registration name and email address to support@mtg.studio.
 
