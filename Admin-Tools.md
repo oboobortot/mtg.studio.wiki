@@ -17,6 +17,8 @@
 
 [Google Search Console](https://search.google.com/search-console?utm_source=about-page&resource_id=sc-domain:mtg.studio)
 
+[Google Structured Data Testing](https://search.google.com/structured-data/testing-tool)
+
 [Google Trends](https://trends.google.com/trends)
 
 [Google Keyword Planner](https://ads.google.com/home/tools/keyword-planner/)
@@ -24,3 +26,11 @@
 [Google Speed Test](https://pagespeed.web.dev/report?url=http%3A%2F%2Fmtg.studio)
 
 [Bing Webmaster Tools](https://www.bing.com/webmasters?siteUrl=https://mtg.studio/)
+
+[Yandex Microtags Check](http://webmaster.yandex.ru/microtest.xml)
+
+[Yandex.ru Web Masters Tools](http://webmaster.yandex.ru)
+
+[Yahoo Directory](http://dir.search.yahoo.com/search?h=c&p=MTG+Studio&ei=utf-8&fr=ush-dir)
+
+# Rank Checks
