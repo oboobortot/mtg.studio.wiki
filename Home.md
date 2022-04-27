@@ -4,7 +4,7 @@ MTG Studio is Magic: the Gathering deck and collection editor for Windows (and s
 
 With MTG Studio you can create magic decks to play with and organize your own paper card collection.
 
-Why MTG Studio?
+# Why MTG Studio?
 
 MTG Studio has most complete Magic database in the world. The database includes over 70'000 cards from all editions ever released.
 
@@ -29,7 +29,7 @@ You may also read the comparison between MTG Studio and other Magic software.
 
 More at https://www.mtgstudio.com
 
-[edit]MTG Studio resources
+# MTG Studio resources
 MTG Studio Homepage: https://www.mtgstudio.com
 
 Support by email: support@mtgstudio.com
