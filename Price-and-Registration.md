@@ -1,6 +1,6 @@
 # What is included in the MTG Studio price?
 
-The current price of MTG Studio is $29.95. It can be purchased from https://mtgstudio.com/order.aspx
+The current price of MTG Studio is $29.95. It can be purchased securely from [ShareIt](https://order.shareit.com/cart/add?vendorid=200281155&PRODUCT[300954809]=1).
 
 When you purchase MTG Studio you receive the following:
 * Lifetime license for the current MTG Studio version and any future MTG Studio desktop versions, upgrades, and patches
