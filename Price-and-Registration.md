@@ -58,5 +58,3 @@ If you still see "Trial Version (x days lest)" please complete the preceding ste
 
 Payment Methods
 You can pay with your credit card at https://mtgstudio.com/order.aspx. VISA, Master Card, Discover, AMEX, JCB, PayPal, Wire Transfer and Check are supported.
-
-You can order directly from ShareIT at https://order.shareit.com/cart/add?vendorid=200281155&PRODUCT%5B300954809%5D=1
