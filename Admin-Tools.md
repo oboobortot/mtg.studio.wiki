@@ -21,6 +21,6 @@
 
 [Google Keyword Planner](https://ads.google.com/home/tools/keyword-planner/)
 
-[Google Speed Test](https://developers.google.com/speed/pagespeed/insights/?url=mtg.studio&tab=mobile)
+[Google Speed Test](https://pagespeed.web.dev/report?url=http%3A%2F%2Fmtg.studio)
 
 [Bing Webmaster Tools](https://www.bing.com/webmasters?siteUrl=https://mtg.studio/)
