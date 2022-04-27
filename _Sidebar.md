@@ -50,3 +50,4 @@
     * [Command Line Usage](Command-Line-Usage)
     * [Drag and Drop](Drag-and-Drop)
 * [Privacy Policy](Privacy-Policy)
+* [Contacts](Contacts)
