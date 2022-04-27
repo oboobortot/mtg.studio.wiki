@@ -4,7 +4,9 @@ MTG Studio is Magic: the Gathering deck and collection editor for Windows (and s
 
 With MTG Studio you can create magic decks to play with and organize your own paper card collection.
 
-[button url="https://order.shareit.com/cart/add?vendorid=200281155&PRODUCT[300954809]=1"]
+[Order](https://order.shareit.com/cart/add?vendorid=200281155&PRODUCT[300954809]=1)
+
+[Download](https://mtgstudio.com/download/stable/mtgstudio.exe)
 
 # Why MTG Studio?
 
