@@ -10,6 +10,8 @@
 
 [Check Links](http://validator.w3.org/checklink?uri=http%3A%2F%2Fmtg.studio&summary=on&hide_type=all&recursive=on&depth=3&check=Check)
 
+[Sitemap Validator](https://www.xml-sitemaps.com/validate-xml-sitemap.html?op=validate-xml-sitemap&go=1&sitemapurl=https%3A%2F%2Fmtgstudio.com%2Fsitemap.xml&submit=Validate+Sitemap) *
+
 [WAVE Accessibility Checks](https://wave.webaim.org/extension)
 
 # SEO Tools
@@ -31,8 +33,14 @@
 
 [Yandex.ru Web Masters Tools](http://webmaster.yandex.ru)
 
-[Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/?q=mtgstudio.com)
+[Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/?q=mtgstudio.com) *
 
-[Hype Stats](https://hypestat.com/info/mtg.studio)
+[Hype Stats](https://hypestat.com/info/mtgstudio.com) *
+
+[100 SEO Toolbox](https://www.searchenginegenie.com/seo-tools.htm)
 
 # Rank Checks
+
+# Development Tools
+[Favicon Generator](http://realfavicongenerator.net)
+[HTML Colors Palette](http://paletton.com)
