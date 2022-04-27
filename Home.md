@@ -34,10 +34,10 @@ You may also read the comparison between MTG Studio and other Magic software.
 More at https://www.mtgstudio.com
 
 # MTG Studio resources
-MTG Studio Homepage: https://www.mtgstudio.com
+MTG Studio Homepage: http://mtg.studio
 
-Support by email: support@mtgstudio.com
+Support by email: support@mtg.studio
 
-MTG Studio Forum: https://www.mtgstudio.com/forum
+Facebook Community: https://www.facebook.com/mtg.mtgstudio
 
-MTG Studio ATOM Feed: https://www.mtgstudio.com/forum/feed.php
+Discord Channel: https://discord.gg/QvSFfQVztX
