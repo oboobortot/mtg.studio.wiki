@@ -1,10 +1,10 @@
+* [✨Version History](Version-History)
+* [Previous Versions](Previous-Versions)
+* [❓FAQ](FAQ)
 * [💡Suggests a Features](https://github.com/gaddlord/mtg.studio/labels/feature)
 * [🪲Report a Bug](https://github.com/gaddlord/mtg.studio/labels/bug)
 * [💲Price and Registration](Price-and-Registration)
 * [❤️Community Page](https://www.facebook.com/mtg.mtgstudio)
-* [✨Version History](Version-History)
-* [Previous Versions](Previous-Versions)
-* [❓FAQ](FAQ)
 * [Supported Editions](Supported-Editions)
 * [End User License Agreement](End-User-License-Agreement)
 * Desktop Version Manual
