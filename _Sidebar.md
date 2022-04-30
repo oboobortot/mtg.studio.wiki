@@ -2,7 +2,7 @@
 * [Previous Versions](Previous-Versions)
 * [❓FAQ](FAQ)
 * [💡Suggests a Features](https://github.com/gaddlord/mtg.studio/labels/feature)
-* [🪲Report a Bug](https://github.com/gaddlord/mtg.studio/labels/bug)
+* [🐛Report a Bug](https://github.com/gaddlord/mtg.studio/labels/bug)
 * [💲Price and Registration](Price-and-Registration)
 * [❤️Community Page](https://www.facebook.com/mtg.mtgstudio)
 * [Supported Editions](Supported-Editions)
