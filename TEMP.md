@@ -52,7 +52,7 @@
 * Added Ravnica Allegiance Mythic Edition set cards.
 * Added Wars of the Spark Mythic Edition set cards.
 * Updated mythic editions with high-quality card art.
-* Added information about the planes of the cards in an edition. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4797
+* Added information about the planes of the cards in an edition. https://github.com/gaddlord/mtg.studio/discussions/310
 
 # Version 3.91 (November 19, 2019)
 
