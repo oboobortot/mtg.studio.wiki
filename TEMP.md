@@ -340,7 +340,6 @@ Changes in the card database:
 
 **Fixed bugs:**
 * Fixed the corruption in the 3.51 installer.
-GET LATEST STABLE https://www.mtgstudio.com
 
 # Version 3.51 (April 18, 2017)
 
