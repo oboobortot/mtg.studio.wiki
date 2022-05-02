@@ -314,7 +314,7 @@ Changes in the card database:
 * Added support for From the Vault: Transform set cards.
 
 # Version 3.55 (December, 5 2017)
-**'''Changed in the interface:'''**
+**Changed in the interface:**
 * Added support for https://en.wikipedia.org/wiki/Truncated_mean (aka Truncated) mean in Advanced Statistics of decks.
 
 **Changes in the card database:**
@@ -361,7 +361,7 @@ GET LATEST STABLE https://www.mtgstudio.com
 **Changes in the application:**
 * Added descriptive statistics to deck cards. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4424
 
-**''' Changes in card database:'''**
+**Changes in card database:**
 * Added support for Aether Revolt set cards.
 * Added better card art images for Kaladesh, Eldritch Moon, and Eternal Masters set cards.
 
@@ -374,7 +374,7 @@ GET LATEST STABLE https://www.mtgstudio.com
 * Added Cards | Copy | Copy Card Name command which adds the first selected card card name in the clipboard.
 * Added Online | Google Images menu allowing you to search for the card art of the selected card in Google Images.
 
-**''' Changes in card database:''**'
+**Changes in card database:**
 * Added support for Planechase Anthology, Commander 2016 set cards.
 * Updated Banned & Legality rules.
 * Added ability to build decks with Kaladesh, Kaladesh Inventions cards in MTG Online 3 deck format.
