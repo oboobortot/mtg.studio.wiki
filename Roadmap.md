@@ -7,9 +7,13 @@ Our aim is to transform MTG Studio into full blown multiplatform all in one soft
 Our major next milestones are:
 
 1. Migrate all third party MTG Studio tools to GitHub
+
 1.1. Migrate UserVoice suggestions to GitHub issues with "enhancement", "feature" tags - ✔️ DONE
+
 1.2. Migrate MediaWiki wiki pages to GitHub wiki - ✔️ DONE
+
 1.3. Migrate our phpBB forum to GitHub issues with "enhancement", "feature", "bug" - 🚧 work in progress
+
 1.4. Migrate our Azure DevOps suggestions to GitHub to GitHub issues with "enhancement", "feature", "bug" - 🕒 TODO
 
 2. Perform 50 interviews of most active MTG Studio uses to collect feedback on needed features - 🚧 work in progress
