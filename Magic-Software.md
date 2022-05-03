@@ -7,37 +7,37 @@ Apprentice - http://www.magic-league.com/download/apprentice.php (discontinued)
 
 Blue Wizard - http://home.hetnet.nl/~fam-wehrens/bluewizard (discontinued)
 
-BotArena - http://www.deckbotarena.net/BotArena/index.html
+BotArena - http://www.deckbotarena.net/BotArena/index.html (discontinued)
 
-Card Vault - http://www.wolflair.com/index.php?context=card_vault
+Card Vault - http://www.wolflair.com/index.php?context=card_vault (discontinued)
 
-CardBot - http://www.cardbotmtgo.com
+CardBot - http://www.cardbotmtgo.com (discontinued)
 
-CCG Maker - http://www.ccgmaker.com
+CCG Maker - http://www.ccgmaker.com (discontinued)
 
 Chaos - (discontinued)
 
-Collector's Gateway - http://www.akidthaine.com/MTGcg.htm
+Collector's Gateway - http://www.akidthaine.com/MTGcg.htm (discontinued)
 
 Complete Magic Database - http://cmd.reinkvist.dk/download.htm (discontinued)
 
-Daring Apprentice - http://daringapprentice.wikispaces.com
+Daring Apprentice - http://daringapprentice.wikispaces.com (discontinued)
 
-DCI Reporter - http://www.wizards.com/default.asp?x=dc ... portermain
+DCI Reporter - http://www.wizards.com/default.asp?x=dci/sanction/reportermain (discontinued)
 
-DeckBot - http://www.deckbotarena.net/DeckBot
+DeckBot - http://www.deckbotarena.net/DeckBot (discontinued)
 
-Firemox - http://www.firemox.org
+Firemox - http://www.firemox.org (discontinued)
 
 Fun Card Maker - (discontinued)
 
 Generic Collectible Card Game - http://gccg.sourceforge.net
 
-HQ Card Generator - http://www.slightlymagic.net/hqpics/4-mtg/13-hqcg
+HQ Card Generator - http://www.slightlymagic.net/hqpics/4-mtg/13-hqcg (discontinued)
 
-Incantus
+Incantus https://bitbucket.org/incantus/incantus/wiki/ (discontinued)
 
-Ivory Tower
+Ivory Tower (discontinued)
 
 Lord of the Deck - http://www.treefrogcreations.com/lotd (discontinued)
 
