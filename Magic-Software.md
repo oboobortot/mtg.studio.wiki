@@ -58,6 +58,7 @@ Here is an unordered list of what I have found so far.
 * MTG DB - http://www.globware.com/freewareview.php?sid=26 (discontinued)
 * MTG Editor - http://www.mtglair.de/editor.html (discontinued)
 * MTG Play - http://www.nic.fi/~fuerte/mtgplay.htm (discontinued)
+* MTG Reports - https://mtgreports.com (discontinued)
 * MTGO Card Value - http://www.aeea.cn:81/magic/download.html (discontinued)
 * MWS Picture Assistant - http://www.slightlymagic.net/hqpics/4-mtg/11-mwspa (discontinued)
 * OCTGN - http://www.octgn.org (discontinued)
