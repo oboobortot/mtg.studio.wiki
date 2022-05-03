@@ -16,6 +16,7 @@ Here is an unordered list of what I have found so far.
 * MTG Deck Builder - http://www.mtgvault.com
 * MTG Forge - https://www.slightlymagic.net/forum/viewforum.php?f=26
 * MTG Online - https://magic.wizards.com/en/mtgo
+* MyMtgCards.com - mymtgcards.com
 * Nate's Draft Simulator - http://www.n4te.com/dev/games/mtgo/draft
 * Nate's Magic Calculator - http://www.n4te.com/dev/games/mtgo/calc/index.php
 * XMage - https://www.slightlymagic.net/forum/viewforum.php?f=70
