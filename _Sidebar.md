@@ -1,3 +1,4 @@
+* [🛣️Roadmap](Roadmap)
 * [✨Version History](Version-History)
 * [Previous Versions](Previous-Versions)
 * [❓FAQ](FAQ)
