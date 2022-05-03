@@ -5,6 +5,7 @@
 
 **Changes in application:**
 * Migrated all UserVoice feature suggestions to https://github.com/gaddlord/mtg.studio/issues
+* Migrated all MediaWiki pages to GitHub at https://github.com/gaddlord/mtg.studio/wiki
 
 **Changes in card database:**
 * Added Unstable set description.
