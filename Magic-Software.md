@@ -3,7 +3,7 @@ For years I have been collecting concurrent to MTG Studio magic software and I a
 
 Here is an unordered list of what I have found so far.
 
-# Still Active
+# 🌼 Still Active
 * Generic Collectible Card Game - http://gccg.sourceforge.net
 * Magic Collection Manager - http://sourceforge.net/projects/magiccollection
 * Magic Set Editor - http://magicseteditor.sourceforge.net
