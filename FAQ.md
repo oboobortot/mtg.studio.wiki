@@ -55,6 +55,8 @@
 
 [How prices work in MTG Studio?](#q29)
 
+[Which features you don't plan implementing?](#q30)
+
 <a name="q1"/>
 
 # Why can't I add spoilers or single cards myself?
@@ -421,3 +423,11 @@ CONS:
 eBay Prices
 
 MTG Studio can also look into eBay prices. You have to select a card and then use Online | eBay Sales menu.
+
+<a name="q30"/>
+
+# Which features you don't plan implementing?
+The features we don't plan implementing are as follows:
+* Localization of the UI - we used to have it in the past but it is too much of a hassle to maintain up to date with our aggressive release schedules.
+* UI Themes - the UI would come with a single theme
+* Multiplayer - legally (due to WotC patent) we are not allowed to do a multiplayer.
