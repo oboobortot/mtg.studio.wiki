@@ -41,37 +41,37 @@ Ivory Tower (discontinued)
 
 Lord of the Deck - http://www.treefrogcreations.com/lotd (discontinued)
 
-Magic Collection Manager - http://sourceforge.net/projects/magiccollection
+**Magic Collection Manager - http://sourceforge.net/projects/magiccollection**
 
-Magic Convertor - http://wwwu.edu.uni-klu.ac.at/gkohlwei/ ... erter.html
+Magic Convertor - http://wwwu.edu.uni-klu.ac.at/gkohlwei/personal/en/work/magicconverter.html (discontinued)
 
-Magic Drafter
+Magic Drafter - (discontinued)
 
-Magic Interactive Encyclopedia - http://www.amazon.com/Magic-Gathering-I ... B00002EIWU (discontinued)
+Magic Interactive Encyclopedia - http://www.amazon.com/Magic-Gathering-Interactive-Encyclopedia-Pc/dp/B00002EIWU (discontinued)
 
 Magic Library - (discontinued)
 
 Magic Project - (discontinued)
 
-Magic Set Editor - http://magicseteditor.sourceforge.net
+**Magic Set Editor - http://magicseteditor.sourceforge.net**
 
 Magic Spellbook - http://www.magicspellbook.com (discontinued)
 
 Magic Suitcase - http://www.magicsuitcase.org (discontinued)
 
-Magic the Gathering Battlegrounds - http://mtggame.com
+Magic the Gathering Battlegrounds - http://mtggame.com (discontinued)
 
 Magic Workstation - http://www.magicworkstation.com (discontinued)
 
-Magic: The Database Addons - http://alum.wpi.edu/~dan/mtdb.html
+Magic: The Database Addons - http://alum.wpi.edu/~dan/mtdb.html (discontinued)
 
-Magician - http://www.magician.googlepages.com/download.htm
+Magician - http://www.magician.googlepages.com/download.htm (discontinued)
 
-MAGMA Magic Machine - http://www.magmamagicmachine.it
+MAGMA Magic Machine - http://www.magmamagicmachine.it (discontinued)
 
-Manalink 2.0 - http://www.thepiratebay.org/tor/3947065, www.manalink.de/index.php#1 (discontinued)
+Manalink 2.0 - http://www.manalink.de/index.php#1 (discontinued)
 
-Mindless Automation - http://mindless.sourceforge.net
+**Mindless Automation - http://mindless.sourceforge.net**
 
 MTG Card Manager - http://www.topdownloads.net/software/view.php?id=159591
 
