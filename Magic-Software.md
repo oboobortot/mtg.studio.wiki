@@ -4,55 +4,107 @@ For years I have been collecting concurrent to MTG Studio magic software and I a
 Here is an unordered list of what I have found so far.
 
 Apprentice - http://www.magic-league.com/download/apprentice.php (discontinued)
+
 Blue Wizard - http://home.hetnet.nl/~fam-wehrens/bluewizard (discontinued)
+
 BotArena - http://www.deckbotarena.net/BotArena/index.html
+
 Card Vault - http://www.wolflair.com/index.php?context=card_vault
+
 CardBot - http://www.cardbotmtgo.com
+
 CCG Maker - http://www.ccgmaker.com
+
 Chaos - (discontinued)
+
 Collector's Gateway - http://www.akidthaine.com/MTGcg.htm
+
 Complete Magic Database - http://cmd.reinkvist.dk/download.htm (discontinued)
+
 Daring Apprentice - http://daringapprentice.wikispaces.com
+
 DCI Reporter - http://www.wizards.com/default.asp?x=dc ... portermain
+
 DeckBot - http://www.deckbotarena.net/DeckBot
+
 Firemox - http://www.firemox.org
+
 Fun Card Maker - (discontinued)
+
 Generic Collectible Card Game - http://gccg.sourceforge.net
+
 HQ Card Generator - http://www.slightlymagic.net/hqpics/4-mtg/13-hqcg
+
 Incantus
+
 Ivory Tower
+
 Lord of the Deck - http://www.treefrogcreations.com/lotd (discontinued)
+
 Magic Collection Manager - http://sourceforge.net/projects/magiccollection
+
 Magic Convertor - http://wwwu.edu.uni-klu.ac.at/gkohlwei/ ... erter.html
+
 Magic Drafter
+
 Magic Interactive Encyclopedia - http://www.amazon.com/Magic-Gathering-I ... B00002EIWU (discontinued)
+
 Magic Library - (discontinued)
+
 Magic Project - (discontinued)
+
 Magic Set Editor - http://magicseteditor.sourceforge.net
+
 Magic Spellbook - http://www.magicspellbook.com (discontinued)
+
 Magic Suitcase - http://www.magicsuitcase.org (discontinued)
+
 Magic the Gathering Battlegrounds - http://mtggame.com
+
 Magic Workstation - http://www.magicworkstation.com (discontinued)
+
 Magic: The Database Addons - http://alum.wpi.edu/~dan/mtdb.html
+
 Magician - http://www.magician.googlepages.com/download.htm
+
 MAGMA Magic Machine - http://www.magmamagicmachine.it
+
 Manalink 2.0 - http://www.thepiratebay.org/tor/3947065, www.manalink.de/index.php#1 (discontinued)
+
 Mindless Automation - http://mindless.sourceforge.net
+
 MTG Card Manager - http://www.topdownloads.net/software/view.php?id=159591
+
 MTG DB - http://www.globware.com/freewareview.php?sid=26
+
 MTG Deck Builder - http://www.mtgvault.com
+
 MTG Editor - http://www.mtglair.de/editor.html (discontinued)
+
 MTG Forge - http://www.slightlymagic.net/wiki/MTG_Forge
+
 MTG Online - http://www.wizards.com/Magic/TCG/Articl ... agiconline
+
 MTG Play - http://www.nic.fi/~fuerte/mtgplay.htm (discontinued)
+
 MTGO Card Value - http://www.aeea.cn:81/magic/download.html
+
 MWS Picture Assistant - http://www.slightlymagic.net/hqpics/4-mtg/11-mwspa
+
 Nate's Draft Simulator - http://www.n4te.com/dev/games/mtgo/draft
+
 Nate's Magic Calculator - http://www.n4te.com/dev/games/mtgo/calc/index.php
+
 OCTGN - http://www.octgn.org (discontinued)
+
 Open Magic Data - http://sourceforge.net/projects/omd
+
 Palm MWS - http://www.slightlymagic.net/software/pda
+
 Shandalar - (discontinued)
+
 The Magic Analyst - http://www.gmks.com/MAGIC/Analyst.html (discontinued)
+
 Virtual Play Table - http://www.virtualplaytable.com (discontinued)
+
 Wagic the Homebrew - http://wololo.net/wagic
