@@ -41,3 +41,9 @@ We will be able to ship the same experience for all OS and platforms - Web, Wind
 12. Change the one-time lifetime license to a monthly subscription based service. Change the payments provider from Digital River to Stripe - 🕒 TODO
 
 13. Consider deck playtest mode - 🕒 TODO
+
+14. Upload starter videos/tuts available immediately from MTG Studio start screen - 🕒 TODO
+
+15. Many more new features and enhancements.
+
+In case you have ideas please submit at https://github.com/gaddlord/mtg.studio/issues
