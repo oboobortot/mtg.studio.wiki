@@ -9,3 +9,5 @@ Python Desktop version with QT
 
 Android Mobile with Delphi
 
+Flutter version
+
