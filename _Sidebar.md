@@ -49,6 +49,7 @@
     * [Card Art](Card-Art)
     * [Command Line Usage](Command-Line-Usage)
     * [Drag and Drop](Drag-and-Drop)
+* [Magic Software](Magic-Software)
 * [Privacy Policy](Privacy-Policy)
 * [Donate](Donate)
 * [Contacts](Contacts)
