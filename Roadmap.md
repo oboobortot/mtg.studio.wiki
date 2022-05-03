@@ -20,9 +20,9 @@ Our major next milestones are:
 In case you are interested to jump on a short Zoom call with Gad D Lord send an email to gaddlord@mtgstudio.com and we will arrange a suitable slot in your time zone.
 
 3. Migrate mtgstudio.com web site (written in .NET, Php) to Dart and rehost it in AWS as SaaS service - 🚧 work in progress
-We will be able to ship the same experience for all OS and platforms - Web, Windows, Linux, MacOS, iOS and Android.
 
 4. Migrate the existing 32-bit Windows-only desktop application from Delphi/Assembly to Dart with Flutter - 🚧 work in progress
+We will be able to ship the same experience for all OS and platforms - Web, Windows, Linux, MacOS, iOS and Android.
 
 5. Add support for multiple collections - 🕒 TODO
 
