@@ -5,16 +5,21 @@ Here is an unordered list of what I have found so far.
 
 # 🌼 Still Active
 * Generic Collectible Card Game - http://gccg.sourceforge.net
+* Magarena - https://www.slightlymagic.net/forum/viewforum.php?f=82
+* Magic Album - https://www.slightlymagic.net/forum/viewforum.php?f=32
 * Magic Collection Manager - http://sourceforge.net/projects/magiccollection
 * Magic Set Editor - http://magicseteditor.sourceforge.net
+* Manalink 3.0 - https://www.slightlymagic.net/forum/viewforum.php?f=25
 * Mindless Automation - http://mindless.sourceforge.net
 * MTG Arena - https://magic.wizards.com/en/mtgarena?source=MX_Nav2020
 * MTG Companion - https://magic.wizards.com/en/products/companion-app
 * MTG Deck Builder - http://www.mtgvault.com
 * MTG Forge - https://www.slightlymagic.net/forum/viewforum.php?f=26
 * MTG Online - https://magic.wizards.com/en/mtgo
-
-
+* Nate's Draft Simulator - http://www.n4te.com/dev/games/mtgo/draft
+* Nate's Magic Calculator - http://www.n4te.com/dev/games/mtgo/calc/index.php
+* XMage - https://www.slightlymagic.net/forum/viewforum.php?f=70
+* Wagic the Homebrew - http://wololo.net/wagic
 
 # 💀 Discontinued or Abandonware
 * Apprentice - http://www.magic-league.com/download/apprentice.php (discontinued)
@@ -51,28 +56,12 @@ Here is an unordered list of what I have found so far.
 * MTG Card Manager - http://www.topdownloads.net/software/view.php?id=159591 (discontinued)
 * MTG DB - http://www.globware.com/freewareview.php?sid=26 (discontinued)
 * MTG Editor - http://www.mtglair.de/editor.html (discontinued)
-
-
-MTG Play - http://www.nic.fi/~fuerte/mtgplay.htm (discontinued)
-
-MTGO Card Value - http://www.aeea.cn:81/magic/download.html
-
-MWS Picture Assistant - http://www.slightlymagic.net/hqpics/4-mtg/11-mwspa
-
-Nate's Draft Simulator - http://www.n4te.com/dev/games/mtgo/draft
-
-Nate's Magic Calculator - http://www.n4te.com/dev/games/mtgo/calc/index.php
-
-OCTGN - http://www.octgn.org (discontinued)
-
-Open Magic Data - http://sourceforge.net/projects/omd
-
-Palm MWS - http://www.slightlymagic.net/software/pda
-
-Shandalar - (discontinued)
-
-The Magic Analyst - http://www.gmks.com/MAGIC/Analyst.html (discontinued)
-
-Virtual Play Table - http://www.virtualplaytable.com (discontinued)
-
-Wagic the Homebrew - http://wololo.net/wagic
+* MTG Play - http://www.nic.fi/~fuerte/mtgplay.htm (discontinued)
+* MTGO Card Value - http://www.aeea.cn:81/magic/download.html (discontinued)
+* MWS Picture Assistant - http://www.slightlymagic.net/hqpics/4-mtg/11-mwspa (discontinued)
+* OCTGN - http://www.octgn.org (discontinued)
+* Open Magic Data - http://sourceforge.net/projects/omd (abandonware)
+* Palm MWS - http://www.slightlymagic.net/software/pda (discontinued)
+* Shandalar - https://www.slightlymagic.net/forum/viewforum.php?f=76 (discontinued)
+* The Magic Analyst - http://www.gmks.com/MAGIC/Analyst.html (discontinued)
+* Virtual Play Table - http://www.virtualplaytable.com (discontinued)
