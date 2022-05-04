@@ -6,9 +6,13 @@
 **Changes in application:**
 * Migrated all UserVoice feature suggestions to https://github.com/gaddlord/mtg.studio/issues
 * Migrated all MediaWiki pages to GitHub at https://github.com/gaddlord/mtg.studio/wiki
+* Removed support for Cards | Export | Export to Excel (97-2003). This is legacy format and we recommend you use "Export to Excel (2007 and above)" instead.
 
 **Changes in card database:**
 * Added Unstable set description.
 * Fixed the Arabian Nights creatures to have the original type line with 'Summon X' prefix.
+
+**Fixed Bugs:**
+* Fixed error in Cards | Export | Export to Excel 2007+.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
