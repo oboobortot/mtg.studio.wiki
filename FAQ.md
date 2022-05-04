@@ -431,7 +431,7 @@ The features we don't plan implementing are as follows:
 * Localization of the UI - we used to have it in the past but it is too much of a hassle to maintain up to date with our aggressive release schedules.
 * UI Themes - the UI would come with a single theme
 * Multiplayer - legally (due to WotC patent) we are not allowed to do a multiplayer.
- Cropped Card Art - we don't have reliable high quality cropped images for all cards ever printed and with the recent 20+ new full art layouts it becomes even useless feature
+* [Cropped Card Art](Cropped-Card-Art) - we don't have reliable high quality cropped images for all cards ever printed and with the recent 20+ new full art layouts it becomes even useless feature
 * Searching with SQL syntax - SQL attacks can lead to crash of the server. For security reasons we do not plan supporting them. Those attacks are called "SQL Injection".
 * Searching with regular expressions (aka Regex) - regular expressions can be written in such a way so they can crash the server. For security reasons we do not plan supporting them. Those attacks are called "ReDoS attack".
 * [Artist Browser](Artist-Browser) - we used to have a feature allowing to see Artist contact details and cards they have printed. We decided the contacts to be seen in Rules pane and the rest is not needed.
