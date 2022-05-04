@@ -436,3 +436,4 @@ The features we don't plan implementing are as follows:
 * Searching with regular expressions (aka Regex) - regular expressions can be written in such a way so they can crash the server. For security reasons we do not plan supporting them. Those attacks are called "ReDoS attack".
 * [Artist Browser](Artist-Browser) - we used to have a feature allowing to see Artist contact details and cards they have printed. We decided the contacts to be seen in Rules pane and the rest is not needed.
 * [Sealed Deck Generator](Sealed-Deck-Generator) - turned out it is not of high demand and excluded from the product.
+* [Deck Checksums](Deck-Checksums) - since we don't plan multiplayer and since both Apprentice and MWS Play are not abandonware the calculation of deck checksums is not needed any more.
