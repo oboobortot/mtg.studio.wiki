@@ -131,3 +131,8 @@ Most of the columns are sorted in alphabetical order.
 Click on the column header once to sort it in ascending order. Click over the column header once again to sort it in descending order.
 
 By default the columns are sorted by the columns ''Edition Abbreviation'' descending and ''Name'' ascending.
+
+= Different Languages =
+MTG Studio supports all Magic card languages.
+
+[[https://user-images.githubusercontent.com/279005/166839591-82a5b968-8966-4853-9c2e-e686ae34fb4f.png]]
