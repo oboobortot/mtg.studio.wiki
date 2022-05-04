@@ -14,6 +14,9 @@ Multiple rows will be highlighted.
 
 If you wish to remove a card from the selection, hold **Shift** key from the keyboard and click on a card which you would like to exclude from the selection.
 
+While dragging cards are drawn with transparency:
+
+![showdraggedcard_scrnsht](https://user-images.githubusercontent.com/279005/166836570-0b62191b-442d-4173-9ce8-b994e66ce3a5.png)
 
 **Dragging from Cards Grid to Deck:**
 
