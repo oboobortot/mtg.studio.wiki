@@ -434,3 +434,4 @@ The features we don't plan implementing are as follows:
  Cropped Card Art - we don't have reliable high quality cropped images for all cards ever printed and with the recent 20+ new full art layouts it becomes even useless feature
 * Searching with SQL syntax - SQL attacks can lead to crash of the server. For security reasons we do not plan supporting them. Those attacks are called "SQL Injection".
 * Searching with regular expressions (aka Regex) - regular expressions can be written in such a way so they can crash the server. For security reasons we do not plan supporting them. Those attacks are called "ReDoS attack".
+* [Artist Browser](Artist-Browser) - we used to have a feature allowing to see Artist contact details and cards they have printed. We decided the contacts to be seen in Rules pane and the rest is not needed.
