@@ -428,7 +428,7 @@ MTG Studio can also look into eBay prices. You have to select a card and then us
 
 # Which features you don't plan implementing?
 The features we don't plan implementing are as follows:
-* Localization of the UI - we used to have it in the past but it is too much of a hassle to maintain up to date with our aggressive release schedules.
+* [Localization](Localization) of the UI - we used to have it in the past but it is too much of a hassle to maintain up to date with our aggressive release schedules.
 * UI Themes - the UI would come with a single theme
 * Multiplayer - legally (due to WotC patent) we are not allowed to do a multiplayer.
 * [Cropped Card Art](Cropped-Card-Art) - we don't have reliable high quality cropped images for all cards ever printed and with the recent 20+ new full art layouts it becomes even useless feature
