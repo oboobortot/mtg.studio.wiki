@@ -75,3 +75,5 @@ Here is an unordered list of what I have found so far.
 * Magic Traders
 * Troll & Toad https://www.trollandtoad.com
 * Hastur Hobbies
+* Card Hoarder http://www.cardhoarder.com
+* MTGO Traders http://www.mtgotraders.com
