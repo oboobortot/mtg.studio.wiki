@@ -67,3 +67,11 @@ Here is an unordered list of what I have found so far.
 * Shandalar - https://www.slightlymagic.net/forum/viewforum.php?f=76 (discontinued)
 * The Magic Analyst - http://www.gmks.com/MAGIC/Analyst.html (discontinued)
 * Virtual Play Table - http://www.virtualplaytable.com (discontinued)
+
+# 🛒 Online Stores
+* TCG Player
+* Magic Mint Cards
+* ABU Games
+* Magic Traders
+* Troll & Toad ttps://www.trollandtoad.com
+* Hastur Hobbies
