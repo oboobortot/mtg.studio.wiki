@@ -73,5 +73,5 @@ Here is an unordered list of what I have found so far.
 * Magic Mint Cards
 * ABU Games
 * Magic Traders
-* Troll & Toad ttps://www.trollandtoad.com
+* Troll & Toad https://www.trollandtoad.com
 * Hastur Hobbies
