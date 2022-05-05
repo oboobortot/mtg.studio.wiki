@@ -32,7 +32,7 @@
     * [Starting Hand](Starting-Hand)
     * [Import Wizard](Import-Wizard)
 * Cards Menu
-    * Batch Update Selected
+    * [Batch Update Selected](Batch-Update-Selected)
 * Search Menu
     * [Filters](Filters)
     * [Advanced Filter](Advanced-Filter)
