@@ -4,9 +4,11 @@ For years I have been collecting concurrent to MTG Studio magic software and I a
 Here is an unordered list of what I have found so far.
 
 # 🌼 Still Active
+* Cockatrice - https://cockatrice.github.io
 * Generic Collectible Card Game - http://gccg.sourceforge.net
 * Magarena - https://www.slightlymagic.net/forum/viewforum.php?f=82
 * Magic Album - https://www.slightlymagic.net/forum/viewforum.php?f=32
+* Magic Assistant
 * Magic Collection Manager - http://sourceforge.net/projects/magiccollection
 * Magic Set Editor - http://magicseteditor.sourceforge.net
 * Manalink 3.0 - https://www.slightlymagic.net/forum/viewforum.php?f=25
@@ -24,6 +26,7 @@ Here is an unordered list of what I have found so far.
 
 # 💀 Discontinued or Abandonware
 * Apprentice - http://www.magic-league.com/download/apprentice.php (discontinued)
+* Arcanist CCG - http://vhati.spymac.net/ArcanistCCG (discontinued)
 * Blue Wizard - http://home.hetnet.nl/~fam-wehrens/bluewizard (discontinued)
 * BotArena - http://www.deckbotarena.net/BotArena/index.html (discontinued)
 * Card Vault - http://www.wolflair.com/index.php?context=card_vault (discontinued)
@@ -34,6 +37,8 @@ Here is an unordered list of what I have found so far.
 * Complete Magic Database - http://cmd.reinkvist.dk/download.htm (discontinued)
 * Daring Apprentice - http://daringapprentice.wikispaces.com (discontinued)
 * DCI Reporter - http://www.wizards.com/default.asp?x=dci/sanction/reportermain (discontinued)
+* Deck Builder
+* Decked Builder
 * DeckBot - http://www.deckbotarena.net/DeckBot (discontinued)
 * Firemox - http://www.firemox.org (discontinued)
 * Fun Card Maker - (discontinued)
