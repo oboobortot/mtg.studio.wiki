@@ -31,7 +31,7 @@
 
 [Bing Webmaster Tools](https://www.bing.com/webmasters?siteUrl=https://mtg.studio/)
 
-[Microsoft Clarity[(https://clarity.microsoft.com)
+[Microsoft Clarity](https://clarity.microsoft.com)
 
 [Yandex Microtags Check](http://webmaster.yandex.ru/microtest.xml)
 
