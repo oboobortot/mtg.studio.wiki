@@ -69,12 +69,13 @@ Here is an unordered list of what I have found so far.
 * Virtual Play Table - http://www.virtualplaytable.com (discontinued)
 
 # 🛒 Online Stores
-* TCG Player
-* Magic Mint Cards
-* ABU Games
-* Magic Traders
-* Troll & Toad https://www.trollandtoad.com
-* Hastur Hobbies
+* [TCG Player](https://www.tcgplayer.com)
+* [MTG Mint Card](http://www.mtgmintcard.com)
+* [Card Shark](http://www.cardshark.com/)
+* [ABU Games](https://abugames.com)
+* [Miracle Games](https://www.miraclegames.de/Magic)
+* [Troll & Toad](https://www.trollandtoad.com)
+* [Hastur Games](https://www.hasturgames.com)
 * [Card Hoarder](http://www.cardhoarder.com)
 * [MTGO Traders](http://www.mtgotraders.com)
 * [Gamer's Inn](https://www.gamersinn.com)
