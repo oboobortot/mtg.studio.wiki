@@ -75,5 +75,8 @@ Here is an unordered list of what I have found so far.
 * Magic Traders
 * Troll & Toad https://www.trollandtoad.com
 * Hastur Hobbies
-* Card Hoarder http://www.cardhoarder.com
-* MTGO Traders http://www.mtgotraders.com
+* [Card Hoarder](http://www.cardhoarder.com)
+* [MTGO Traders](http://www.mtgotraders.com)
+* [Gamer's Inn](https://www.gamersinn.com)
+* [Hot Sauce Games](https://www.hotsaucegames.com)
+* [adventuresOn](https://adventureson.tcgplayerpro.com)
