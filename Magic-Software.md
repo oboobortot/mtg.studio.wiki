@@ -8,7 +8,7 @@ Here is an unordered list of what I have found so far.
 * Generic Collectible Card Game - http://gccg.sourceforge.net
 * Magarena - https://www.slightlymagic.net/forum/viewforum.php?f=82
 * Magic Album - https://www.slightlymagic.net/forum/viewforum.php?f=32
-* Magic Assistant
+* Magic Assistant - https://sourceforge.net/projects/mtgbrowser/
 * Magic Collection Manager - http://sourceforge.net/projects/magiccollection
 * Magic Set Editor - http://magicseteditor.sourceforge.net
 * Manalink 3.0 - https://www.slightlymagic.net/forum/viewforum.php?f=25
