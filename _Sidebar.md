@@ -17,6 +17,7 @@
     * [Rules](Rules)
     * [Card Pool](Card-Pool)
     * [Drag and Drop](Drag-and-Drop)
+    * [Notes](Notes)
     * [Decks](Decks)
     * [Collection](Collection)
     * [Pick Price](Pick-Price)
