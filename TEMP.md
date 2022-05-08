@@ -544,5 +544,338 @@ Fixed bugs:
 * Fixed Card Pool Filter abilities were not removed https://mtgstudio.com/forum/viewtopic.php?f=2&t=4274
 * Fixed more than 80 memory leaks.
 
+#  Version 3.34 (May 4, 2015)
+
+****Changes in the card database:****
+* Added cards from Tempest Remastered set.
+
+#  Version 3.33 (April 9, 2015)
+
+**Fixed bugs:**
+* Fixed adding cards to deck or collection raises assertion error.
+
+#  Version 3.32 (April 8, 2015)
+
+**Changes in interface:**
+* Added status bar and Windows taskbar progress indicator for lengthy operations.
+
+**Fixed bugs:**
+* Fixed search box causing MTG Studio to halt.
+
+#  Version 3.31 (April 6, 2015)
+
+**Changes in interface:**
+* Made the status bar with the card counts more descriptive.
+
+**Fixed bugs:**
+* Fixed access violation errors while loading card art and prices.
+* Fixed 16 memory leaks.
+* Fixed Tools | Gatherer links to be working with the latest Gatherer website.
+* Fixed saving the Decks selected editions in filter dialog.
+* Fixed a bug when holding down button the application to freeze.
+
+#  Version 3.30 (March 29, 2015)
+
+**Changes in the card database:**
+* Added cards from Dragons of Tarkir set.
+* Updated all Oracle card rules.
+* Updated all edition release dates, design team, development team and added pre-release dates and art directors.
+* Added support for building Wagic the Homebrew decks with the latest sets.
+* Added support for building Forge decks with the latest sets.
+
+**Changes in installation:**
+* Added Commander 2014 decks in MTG Online.txt file format.
+* Decreased installer size by 3.8 MB by removing third party libraries.
+
+**Fixed bugs:**
+* Fixed more than 100 memory leaks.
+
+#  Version 3.29 (March 1, 2015)
+
+**Changes in the card database:**
+* Added Elspeth VS Kiora set cards.
+* Added Fate Reforged tokens.
+* Improved Speed VS Cunning card art.
+* Added ability to build Magic Workstation decks with Fate Reforged and Face the Hydra cards.
+
+**Changes in the interface:**
+* Added support for Similar Cards in rules panel.
+* Added Tools | Backup Collection feature.
+* Finalized the ability to change Font Size.
+
+**Changes in installation:**
+* Added 130 pre-constructed and Word Championship decks in .mwDeck Magic Workstation format.
+
+**Fixed bugs:**
+* Fixed JPEG#53 error when dragging Fate Reforged cards into deck or collection
+
+#  Version 3.28 (January 16, 2015)
+
+**Changes in the card database:**
+* Added cards from Fate Reforged set.
+* Added latest FNM cards.
+* Fixed some Oracle™ rules
+
+**Fixed bugs:**
+* Added missing application icon.
+* Fixed - RTR listed as Standard.
+* Fixed missing application icon.
+
+#  Version 3.27 (January 8, 2015)
+
+**Fixed bugs:**
+* Fixed critical "Access violation,program terminated. LastCP is 'RF'" problem on start. https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4224&p=10691#p10691
+* Fixed critical "This application will terminate. Error: $0000H7" which shows after 5-10 minutes of use. https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4230&p=10688#p10688
+* Fixed critical "Cannot enable jump list feature on the current OS" on start. https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4232
+
+#  Version 3.26 (January 7, 2015)
+
+**Changes in the application:**
+* New online activation and registration methods. Now the application will activate its trial online and would require active Internet connection.
+* MTG Studio can now run from non-Administrator Windows account.
+
+**Changes in the card database:**
+* Added some Face the Hydra cards.
+
+**Changes in the interface:**
+* Made consistent use of the Tahoma font in all MTG Studio windows.
+
+**Changes in installation:**
+* Decreased the executable size by 3 MB.
+
+**Fixed bugs:**
+* Fixed missing card prices.
+* Fixed missing card prices in Buy At and Sell At screens.
+* Disabled File|Minimize and File|Minimize to Tray menus when running on Wine or PlayOnMac under Mac OSX.
+* Fixed - in some particular cases the card images were not loaded due to error 12057.
+* Fixed - be able to use non-latin special characters registration names.
+
+#  Version 3.25 (December 16, 2014)
+
+**Changes in the application:**
+* Implemented a new Preview screen for card images. It has multiple features such as Fit Screen, Random Image, Navigation to First, Middle, Last image, Deletion, and Slideshow. [http://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4209 Read more.]
+
+**Changes in the interface:**
+* Improved the speed of loading MTG Studio, Interactive Encyclopedia and MTG Online deck files.
+* Added proportional resize of the top and bottom grids for the Card Pool, Deck, and Collection.
+
+**Changes in the card database:**
+* Added Commander 2014 set cards.
+* Updated the Banned and Restricted list.
+* Added ability to build MTG Online III decks with cards from Khans of Tarkir, Vintage Masters, From the Vault: Annihilation, Magic 2015.
+* Temporally removed support for TCG Player prices.
+
+**Fixed bugs:**
+* Fixed the rules and flavor text for Khans of Tarkir set cards.
+* Added the missing Abzan, Jeskai, Mardu, Sultai, and Temur watermarks for Khans of Tarkir set cards.
+* Fixed a major bug preventing the creation of MTG Online III decks.
+* Fixed the rules pane to display properly the Phyrexia mana.
+* Fixed column orders in Card Pool which resulted in not being able to build MTGO 3 decks.
+#  Version 3.24 (October 13, 2014)
+
+**Changes in the card database:**
+* Added Khans of Tarkir set cards.
+* Added Vintage Masters set cards.
+* Added Speed VS Cunning set cards.
+* Added Modern Event Deck 2014 set cards.
+* Added From the Vault: Annihilation set cards.
+* Added Face the Hydra set cards.
+* Added Tokens and Overlay cards for Khans of Tarkir, Speed VS Cunning, Magic 2015, Conspiracy, Modern Event Deck 2014, Journey into Nyx, Jace VS Vraska, Born of the Gods, Theros, Heroes VS Monsters, Magic 2014, Modern Masters.
+* Added latest Friday Night Magic, Prerelease, Launch Parties, Magic Game Day, Judge Gift, Grand Prix, Happy Holidays promotional cards.
+
+**Changes in the interface:**
+* Conspiracy and Enchantment Creature card type filters added. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4192.
+* Filter row now forces the filter results to be updated every 1 second as you type. https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4197.
+* Long operations progress is now displayed in the Windows taskbar as well.as in MTG Studio status bar. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4198.
+* Windows taskbar has 3 new buttons Save All, Deck Legality and Deck Statistics. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4198.
+* Added support for rarity of type Bonus.
+
+**Fixed bugs:**
+* Fixed Combos From Collection report to display combos for which all cards are present in the collection (not just one of the combo cards. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4157.
+* Filter row is now editable. https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4197.
+* Search for Sorceries now returns Sorcery/Sorcery and Sorcery - Arcane.
+
+#  Version 3.23 (July 23, 2014)
+
+**Changes in the application:**
+* Added new Auto Update feature.
+
+**Changes in the card database:**
+* Added Magic 2015 set cards.
+* Added latest Banned&Restricted cards changes
+
+**Fixed bugs:**
+* Updated the legality for Conspiracy cards.
+* Fixed Auto Update feature not working with HTTPS protocol.
+
+#  Version 3.22 (July 12, 2014)
+
+**Changes in the card database:**
+* Added Conspiracy set cards.
+* Added support for building MTG Online III decks with Journey into Nyx cards.
+* Improved Born of the Gods card image quality.
+* Added support for building MTG Online 3 decks with cards from the Journey into Nyx set.
+* Added 2200 card draft notes.
+
+**Fixed bugs:**
+* Updated the legality for Journey into Nyx cards.
+
+#  Version 3.21 (May 2, 2014)
+
+**Changes in the application:**
+* Added integration with http://boardgames.stackexchange.com allowing to ask question related to the selected card rules.
+* Added ability to mark cards in the card pool as Favorite and be able to filter by that column. [http://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4144 Read more]
+* Added Cards | Export to Excel (2007 and above) allowing to save the card pool, deck, or collection in the XSLX Excel file format supported since Office 2007. [http://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4145 Read more]
+
+**Changes in the interface:**
+* New blazing fast sorting of columns. On dual core 2.93GHz sorting 30 000 cards by their rules takes less than a second.
+
+**Changes in the card database:**
+* Added cards from Journey into Nyx set.
+* Added 17 new card price stores.
+
+**Changes in installation:**
+* Added Pint to Start and Pin to Taskbar options for Windows 7 and Windows 8.
+* Improved compression of the installer.
+
+#  Version 3.19 (January 30, 2014)
+
+**Changes in the card database:**
+* Added Born of the Gods set cards.
+* Added support for building/reading MTG Online III decks with cards from Theros set.
+
+**Changes in installation:**
+* Added Theros, Planeswalker, and Commander (2013 Edition) MTG Online decks.
+
+#  Version 3.18 (December 6, 2013)
+
+**Changes in the card database:**
+* Added Commander (2013 Edition) set cards.
+
+**Changes in the interface:**
+* Added Deck Archetype to deck properties page for MTG Studio *.deck file format
+
+**Fixed bugs:**
+* Collector numbers such as "11 DCI" and "2/9 P10" now should be sorted by its first part prior to the first space character.
+* Fixed pluralization of creature types.
+* Fixed proper font to be used for mana symbol visualization in the rules tooltip.
+
+# Version 3.17 (September 22, 2013)
+
+**Changes in the card database:**
+* Added Theros set cards.
+
+# Version 3.16 (September 12, 2013)
+
+**Changes in the card database:**
+* Added Heroes VS Monsters set cards.
+* Added 100 new combos.
+* Added support for prices from 31 new stores.
+
+**Fixed bugs:**
+* Fixed date for the Deck Registration Report was not preserved.
+* Allow setting the deck Qty to zero and saving and restoring the deck.
+
+# Version 3.15 (August 25, 2013)
+
+**Changes in the application:**
+* Added Cards | Batch Update Selected menu which allows you to quickly updated thousands of selected cards in your collection. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4102.
+* Added Reports | Edition Availability report. https://mtgstudio.com/forum/viewtopic.php?f=2&t=4107.
+* MTG Studio was tested on Windows 8.1. https://mtgstudio.com/forum/viewtopic.php?f=2&t=4098.
+* Now the hourglass cursor is displayed on all lengthy operations.
+* Added 92 new card price stores.
+* When building a report, or closing multiple decks the progress will be displayed in the status bar.
+
+**Changes in the card database:**
+* Added From the Vault: Twenty set cards.
+* Added latest Tokens from DGM, GTC, DDK, League.
+* Added latest Friday Night Magic, Prerelease, Launch Parties, Magic Game Day, Gateway, Resale, Judge Gift, Happy Holidays cards.
+* Added support for building/reading MTG Online III decks with cards from M14.
+* Added 150 new combos.
+
+**Changes in installation:**
+* Added latest Heroes VS Monsters, Magic 2014, Planechase 2014, Dragon's Maze, Freeplay Current Core Set MTG Online 3 decks.
+
+**Fixed bugs:**
+* Fixed Magic 2014 card legality.
+* Added missing buttons for Preview, Open in Explorer, and Delete in the validate card art results table.
+* Fixed the Buy button links when buying a card from tcgplayer.com store.
+* Optimized Combos from Collection report to not raise Out of Memory error.
+* Fixed Combos from Collection report to show the third card if such is present.
+* Returned feature to display the default card back if the card art is not found.
+* Returned feature to display the Where is the Card Art? label if the card art is not found.
+* Fixed main form size to be properly persisted if the application is maximized.
+
+# Version 3.14 (July 16, 2013)
+
+**Changes in the application:**
+* Added support for 19 000+ card prices in our batch import from TCG Player. Use Import | Prices wizard to get the latest prices. [http://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4094 Read more]
+
+**Changes in the card database:**
+* Added cards from the Magic 2014 set.
+
+**Changes in the interface:**
+* Added Search | Reset All Filters menu.
+
+#  Version 3.13 (June 27, 2013)
+
+**Changes in the card database:**
+* Added cards from Modern Masters set.
+* Added support for the latest's sets of Wagic the Homebrew v0.19.0 r4789
+* Added 40 new price stores.
+
+**Fixed bugs:**
+* Fixed resource IDB_DXPSGROUPICON_SHOW not found.
+* Improved logging when application configuration cannot be saved.
+* Fixed some prices cannot be persisted due to missing vendor specified.
+
+#  Version 3.6 (Nov 27, 2012)
+
+**Changes in the card database:**
+* Added cards from Commander's Arsenal set.
+
+**Changes in interface:**
+* Look and Feel adjustments to use the native Windows theme.
+
+**Changes in installation:**
+* Added better quality card images for Return to Ravnica, Magic 2013, Planechase 2012, Avaclyn Restored, Premium Deck Series: Graveborn, Ajani VS Nicol Bolas.
+
+**Fixed bugs:**
+* Fixed prices to use the full list of prices from all stores for a given set.
+
+#  Version 3.5 (Nov 6, 2012)
+
+**Fixed bugs:**
+* Critical fix of the File|Open menu resulting in external exceptions, access violation or usage of privileged instructions.
+
+#  Version 3.4 (Nov 5, 2012)
+
+**Changes in the application:**
+* Added support for Forge 1.3.0 decks
+* Added back support for ABU Games batch card prices
+
+**Changes in the card database:**
+* Added Magic 2013, Izzet VS Golgari, Return to Ravnica, and League tokens.
+
+**Changes in installation:**
+* Added some combos from various sources
+* Added 400+ Forge decks
+
+**Fixed bugs:**
+* Fixed the TCG Player online price to be displayed (not being displayed since their recent changes.)
+
+#  Version 3.3 (Oct 28, 2012)
+
+**Changes in the application:**
+* Added automatic update
+* Extended mtgstudio.collection file to have schema version and warn on version mismatch
+
+**Changes in the interface:**
+* Persist main windows position
+
+**Fixed bugs:**
+* Fixed First and Last to work
+* Fixed "Resource ed_DDJ%20_c not found"
+
 
 
