@@ -30,20 +30,22 @@ We will be able to ship the same experience for all OS and platforms - Web, Wind
 
 7. Completely rework Prices to allow most up to date and accurate prices - 🕒 TODO
 
-8. Allow sharing of decks online and browse other players' decks - 🕒 TODO
+8. Collection Report with Prices - 🕒 TODO
 
-9. Add online marketplace for free card trades at no extra charges - 🕒 TODO
+9. Allow sharing of decks online and browse other players' decks - 🕒 TODO
 
-10. Market price alerts based on thresholds - 🕒 TODO
+10. Add online marketplace for free card trades at no extra charges - 🕒 TODO
 
-11. Add Audit Log for performed deck and collection operations - 🕒 TODO
+11. Market price alerts based on thresholds - 🕒 TODO
 
-12. Change the one-time lifetime license to a monthly subscription based service. Change the payments provider from Digital River to Stripe - 🕒 TODO
+12. Add Audit Log for performed deck and collection operations - 🕒 TODO
 
-13. Consider deck playtest mode - 🕒 TODO
+13. Change the one-time lifetime license to a monthly subscription based service. Change the payments provider from Digital River to Stripe - 🕒 TODO
 
-14. Upload starter videos/tuts available immediately from MTG Studio start screen - 🕒 TODO
+14. Consider deck playtest mode - 🕒 TODO
 
-15. Many more new features and enhancements.
+15. Upload starter videos/tuts available immediately from MTG Studio start screen - 🕒 TODO
+
+16. Many more new features and enhancements.
 
 In case you have ideas please submit at https://github.com/gaddlord/mtg.studio/issues
