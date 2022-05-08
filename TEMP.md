@@ -377,3 +377,172 @@ Changes in the card database:
 * Added support for Planechase Anthology, Commander 2016 set cards.
 * Updated Banned & Legality rules.
 * Added ability to build decks with Kaladesh, Kaladesh Inventions cards in MTG Online 3 deck format.
+
+# Version 3.48 (November 18, 2016)
+
+
+* Removed support for the .tinydeck deck format since it has not been used by any user the last 18 months
+* Card art is now streamed through mtgstudio.com in order to bypass corporate firewalls disallowing dropbox usage.
+
+**Changes in the interface:**
+* Added Options | Internet Authentication screen allowing to provide basic authentication Internet credentials and pass through corporate web gateways such as McAfee Web Gateway.
+* Added ability to sort the editions by release date in the Filter dialog by adding the expansion symbol column. [http://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4408 Read more]
+* Added support for Special rarity cards filtering (such as Kaladesh Invitations).
+
+**Changes in the card database:**
+* Added Kaladesh Inventions set cards.
+* Added ability to build decks with From the Vault: Lore cards in MTG Online 3 deck format.
+* Updated legality to reflect the Kaladesh roll-in and Magic Origins roll-out in Standard.
+* Add cards with color L (Land), A (Artifact) and C (Character) would be listed as N (Colorless).
+* Added better card art images for Ugin's Fate set cards.
+
+**Fixed bugs:**
+* Fixed "Access violation at address XXXXXX in module 'mtgstudio.exe'. Read of address 00000000. at TXMLDocument.SetPrologValue"
+
+# Version 3.47 (October 3, 2016)
+
+**Changes in the application:**
+* Added "TCG Player Aggregated" price provider which returns Low, Average, High, Foil Average card prices from TCG Player.
+
+**Changes in the interface:**
+* Improved Shadows over Innistrad, Oath of Gatewatch, Zendikar Expeditions, Battle for Zendikar, Modern Masters 2015 Edition, From the Vault: Angels, From the Vault: Twenty card art quality.
+
+**Changes in the card database:**
+* Added Kaladesh set cards.
+* Added Nissa VS Ob Nixilis set cards.
+* Added Conspiracy: Take the Crown set cards.
+* Added From the Vault: Lore set cards.
+* Added ability to build decks with Welcome Deck 2016, Eternal Masters cards in MTG Online 3 deck format.
+* Updated the Oracle rules.
+* Added draft notes for additional 2250 cards.
+* Added support for 23 additional Wagic the Homebrew set cards.
+
+**Fixed bugs:**
+* Fixed "Access violation at address XXXXXX in module 'mtgstudio.exe'. Read of address 00000000. at TdmDecker.UpdatePrices$3$ActRec.$2$Body$8$ActRec.$2$0$"
+* Fixed cards having an ability to be color coded based on card color or rarity.
+* Fixed Statistics | Rarity tab was giving an error.
+* Fixed the set breakdowns by color and rarity to be accurate.
+* Fixed the Buy button for TCG Player cards to redirect correctly.
+
+# Version 3.46 (July 20, 2016)
+
+**Changes in the card database:**
+* Added support for cards from Eldritch Moon set.
+
+# Version 3.45 (June 20, 2016)
+
+**Changes in the interface:**
+* Added integrated Comprehensive rules available as tooltips in Rules panel. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4385
+* Help | Game Rules will display the Magic comprehensive rules in a printable form and would not require Internet in order to work. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4386
+
+**Changes in the card database:**
+* Added support for Eternal Masters set cards.
+* Added latest Happy Holidays, Grand Prix, Resale, Judge Gift promotional cards.
+
+# Version 3.44 (April 25, 2016)
+
+**Changes in the card database:**
+* Added support for Welcome Deck 2016 cards.
+
+#Version 3.43 (April 20, 2016)
+
+**Changes in the card database:**
+* Added support for Shadows over Innistrad cards.
+
+# Version 3.42 (February 29, 2016)
+
+**Changes in the interface:**
+* Improved Register window.
+* Added new screen for switching on/off price providers from Tools | Options | General | Prices. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4361.
+* Added refresh button in bottom corner of Prices panel.
+* Startup screen how can be dragged around the screen.
+
+**Changes in the card database:**
+* Added cards from Blessed VS Cursed set.
+* Added Magic 2011, Commander 2013, Khans of Tarkir, Magic 2015 card release notes.
+
+# Version 3.41 (February 10, 2016)
+
+**Changes in the interface:**
+* Added Colorless mana to Manalyzer, Mana Breakdown, and Mana Slots in deck statistics.
+* Added Colorless mana to File|Open deck preview.
+
+**Changes in the card database:**
+* Added support for Commander 2015 set cards.
+* Added missing Magic Origins cards with collector number between 273-288.
+* Magic 2015 is not legal in Standard any more. Update legality.
+* Added ability to build decks with Oath of Gatewatch cards in MTG Online 3 deck format.
+* Updated hundreds of Oracle&trade; rules due to switch from generic to colorless mana.
+* Added draft card notes for 2500+ cards.
+
+**Fixed bugs:**
+* Fixed "No such table CollectionCards." error.
+* Fixed "Resource XXX not found." errors.
+
+# Version 3.40 (January 18, 2016)
+
+
+Changes in the application:
+* Added support for colorless mana.
+
+Changes in the card database:
+* Added cards from Oath of Gatewatch set.
+* Added cards from Deck Duels: Anthology set. 
+
+
+# Version 3.39 (Janurary 1, 2016)
+Postby gaddlord » 20 Dec 2020, 22:21
+
+Changes in the card database:
+* Added cards from Zendikar VS Eldrazi set.
+
+# Version 3.38 (October 22, 2015)
+
+Changes in the card database:
+* Added cards from Ugin's Fate set.
+
+# Version 3.37 (October 20, 2015)
+
+Changes in the card database:
+* Added cards from Zendikar Expedition set.
+
+# Version 3.36 (October 18, 2015)
+
+Changes in the interface:
+* Added Expansion Symbols column to Card Pool, Decks, and Collection. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4297.
+
+Changes in the card database:
+* Added support for Battle for Zendikar set cards.
+* Added support for From the Vault: Angels set cards.
+* Added card specific FAQ for Fate Reforged and Dragons of Tarkir set cards.
+* Added support for building decks with the latest Forge supported sets.
+
+Fixed bugs:
+* Fixed issue generating $C000005 error.
+
+
+# Version 3.35 (August 14, 2015)
+
+
+Changes in the application:
+* Added support for building MTG Online 3 decks with Modern Masters 2015, Tempest Remastered, Dragons of Tarkir set cards.
+* Added prevention of running MTG Studio twice.
+* MTG Studio passed Windows 10 compatibility test
+
+Changes in the interface:
+* Sorting is now case insensitive.
+* Made the Shift+Del key combination in Preview delete physically from disk instead of sending to Recycle Bin.
+
+Changes in the card database:
+* Added cards from Magic Origins set.
+* Added cards from Modern Masters (2015) set.
+* Added support for building MTG Online 3 decks with Modern Masters 2015, Tempest Remastered, Dragons of Tarkir set cards.
+* Updated the latest Oracle rules.
+
+Fixed bugs:
+* Fixed search in the card grids to be `infix` (contains) instead of `prefix` (start with). https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4273
+* Fixed Card Pool Filter abilities were not removed https://mtgstudio.com/forum/viewtopic.php?f=2&t=4274
+* Fixed more than 80 memory leaks.
+
+
+
