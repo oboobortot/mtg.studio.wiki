@@ -719,8 +719,8 @@ Low, Market and High Prices are taken from TCG Player instead of using "smart av
 # Version 3.90 (November 17, 2019)
 
 **Changes in the application:**
-* Added Excel-alike Conditional Formatting of cards in card pool, deck and collection. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4790
-* Added Export to PDF of the card pool, decks, and collection. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4791
+* Added Excel-alike Conditional Formatting of cards in card pool, deck and collection.
+* Added Export to PDF of the card pool, decks, and collection.
 
 **Changes in the card database**:
 * Added support for looking up card prices for more some more sets (like Colletor's Edition).
@@ -799,7 +799,7 @@ Low, Market and High Prices are taken from TCG Player instead of using "smart av
 # Version 3.76 (October 28, 2018)
 
 **Changes in the application:**
-* Added support for Quick Prices (Low, Medium, High and Average Foil player prices) from TCG Player. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4728
+* Added support for Quick Prices (Low, Medium, High and Average Foil player prices) from TCG Player.
 
 # Version 3.75 (October 23, 2018)
 
@@ -857,8 +857,8 @@ Changes in the card database:
 # Version 3.68 (June 4, 2018)
 
 **Changes in the application:**
-* Added Mana Production to Statistics. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4552
-* Added Power Analyzer to Statistics. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4551
+* Added Mana Production to Statistics.
+* Added Power Analyzer to Statistics.
 
 **Changes in the card database:**
 * Added support for Battlebond set cards.
@@ -888,7 +888,7 @@ Changes in the card database:
 # Version 3.65 (March 14, 2018)
 
 **Changes in the application:**
-* New Card Quantities report added to track excessive quantities of cards regardless in which edition they were reprinted. [https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4535 Read more]
+* New Card Quantities report added to track excessive quantities of cards regardless in which edition they were reprinted.
 
 **Changes in the card database:**
 * Added support for Masters 25 set cards.
@@ -930,10 +930,10 @@ Changes in the card database:
 # Version 3.60 (February 9, 2018)
 
 **Changes in the application:**
-* Enhanced Starting Hand tool with support for Mulligan, Draw, Draw All, Ante Cards, Moving cards between zones and choosing starting hand size and number of shuffles. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4513&p=11431#p11431
-* Support for multiple new filter operators was added to both Filter Row and Advanced Filter. httsp://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4520
-* Support for tokenized editing of AND, OR and NOT filter fields. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4521
-* Added rules tooltips showing description of new 300 keyword actions, keyword abilities, and ability words. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4521&p=11447#p11447
+* Enhanced Starting Hand tool with support for Mulligan, Draw, Draw All, Ante Cards, Moving cards between zones and choosing starting hand size and number of shuffles.
+* Support for multiple new filter operators was added to both Filter Row and Advanced Filter.
+* Support for tokenized editing of AND, OR and NOT filter fields.
+* Added rules tooltips showing description of new 300 keyword actions, keyword abilities, and ability words.
 * Added "Manual Download" option for the auto updater to download and install newer version of MTG Studio manually.
 
 **Changes in the card database:**
@@ -1011,7 +1011,7 @@ Changes in the card database:
 # Version 3.50 (February 15, 2017)
 
 **Changes in the application:**
-* Added descriptive statistics to deck cards. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4424
+* Added descriptive statistics to deck cards.
 
 **Changes in card database:**
 * Added support for Aether Revolt set cards.
@@ -1039,7 +1039,7 @@ Changes in the card database:
 
 **Changes in the interface:**
 * Added Options | Internet Authentication screen allowing to provide basic authentication Internet credentials and pass through corporate web gateways such as McAfee Web Gateway.
-* Added ability to sort the editions by release date in the Filter dialog by adding the expansion symbol column. [http://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4408 Read more]
+* Added ability to sort the editions by release date in the Filter dialog by adding the expansion symbol column.
 * Added support for Special rarity cards filtering (such as Kaladesh Invitations).
 
 **Changes in the card database:**
@@ -1085,8 +1085,8 @@ Changes in the card database:
 # Version 3.45 (June 20, 2016)
 
 **Changes in the interface:**
-* Added integrated Comprehensive rules available as tooltips in Rules panel. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4385
-* Help | Game Rules will display the Magic comprehensive rules in a printable form and would not require Internet in order to work. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4386
+* Added integrated Comprehensive rules available as tooltips in Rules panel.
+* Help | Game Rules will display the Magic comprehensive rules in a printable form and would not require Internet in order to work.
 
 **Changes in the card database:**
 * Added support for Eternal Masters set cards.
@@ -1106,7 +1106,7 @@ Changes in the card database:
 
 **Changes in the interface:**
 * Improved Register window.
-* Added new screen for switching on/off price providers from Tools | Options | General | Prices. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4361.
+* Added new screen for switching on/off price providers from Tools | Options | General | Prices.
 * Added refresh button in bottom corner of Prices panel.
 * Startup screen how can be dragged around the screen.
 
@@ -1162,7 +1162,7 @@ Changes in the card database:
 # Version 3.36 (October 18, 2015)
 
 Changes in the interface:
-* Added Expansion Symbols column to Card Pool, Decks, and Collection. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4297.
+* Added Expansion Symbols column to Card Pool, Decks, and Collection.
 
 Changes in the card database:
 * Added support for Battle for Zendikar set cards.
@@ -1193,8 +1193,8 @@ Changes in the card database:
 * Updated the latest Oracle rules.
 
 Fixed bugs:
-* Fixed search in the card grids to be `infix` (contains) instead of `prefix` (start with). https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4273
-* Fixed Card Pool Filter abilities were not removed https://mtgstudio.com/forum/viewtopic.php?f=2&t=4274
+* Fixed search in the card grids to be `infix` (contains) instead of `prefix` (start with).
+* Fixed Card Pool Filter abilities were not removed.
 * Fixed more than 80 memory leaks.
 
 #  Version 3.34 (May 4, 2015)
@@ -1277,9 +1277,9 @@ Fixed bugs:
 #  Version 3.27 (January 8, 2015)
 
 **Fixed bugs:**
-* Fixed critical "Access violation,program terminated. LastCP is 'RF'" problem on start. https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4224&p=10691#p10691
-* Fixed critical "This application will terminate. Error: $0000H7" which shows after 5-10 minutes of use. https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4230&p=10688#p10688
-* Fixed critical "Cannot enable jump list feature on the current OS" on start. https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4232
+* Fixed critical "Access violation,program terminated. LastCP is 'RF'" problem on start.
+* Fixed critical "This application will terminate. Error: $0000H7" which shows after 5-10 minutes of use.
+* Fixed critical "Cannot enable jump list feature on the current OS" on start.
 
 #  Version 3.26 (January 7, 2015)
 
@@ -1306,7 +1306,7 @@ Fixed bugs:
 #  Version 3.25 (December 16, 2014)
 
 **Changes in the application:**
-* Implemented a new Preview screen for card images. It has multiple features such as Fit Screen, Random Image, Navigation to First, Middle, Last image, Deletion, and Slideshow. [http://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4209 Read more.]
+* Implemented a new Preview screen for card images. It has multiple features such as Fit Screen, Random Image, Navigation to First, Middle, Last image, Deletion, and Slideshow.
 
 **Changes in the interface:**
 * Improved the speed of loading MTG Studio, Interactive Encyclopedia and MTG Online deck files.
@@ -1337,15 +1337,15 @@ Fixed bugs:
 * Added latest Friday Night Magic, Prerelease, Launch Parties, Magic Game Day, Judge Gift, Grand Prix, Happy Holidays promotional cards.
 
 **Changes in the interface:**
-* Conspiracy and Enchantment Creature card type filters added. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4192.
-* Filter row now forces the filter results to be updated every 1 second as you type. https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4197.
-* Long operations progress is now displayed in the Windows taskbar as well.as in MTG Studio status bar. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4198.
-* Windows taskbar has 3 new buttons Save All, Deck Legality and Deck Statistics. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4198.
+* Conspiracy and Enchantment Creature card type filters added.
+* Filter row now forces the filter results to be updated every 1 second as you type.
+* Long operations progress is now displayed in the Windows taskbar as well.as in MTG Studio status bar.
+* Windows taskbar has 3 new buttons Save All, Deck Legality and Deck Statistics.
 * Added support for rarity of type Bonus.
 
 **Fixed bugs:**
-* Fixed Combos From Collection report to display combos for which all cards are present in the collection (not just one of the combo cards. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4157.
-* Filter row is now editable. https://www.mtgstudio.com/forum/viewtopic.php?f=3&t=4197.
+* Fixed Combos From Collection report to display combos for which all cards are present in the collection (not just one of the combo cards.
+* Filter row is now editable.
 * Search for Sorceries now returns Sorcery/Sorcery and Sorcery - Arcane.
 
 #  Version 3.23 (July 23, 2014)
@@ -1377,8 +1377,8 @@ Fixed bugs:
 
 **Changes in the application:**
 * Added integration with http://boardgames.stackexchange.com allowing to ask question related to the selected card rules.
-* Added ability to mark cards in the card pool as Favorite and be able to filter by that column. [http://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4144 Read more]
-* Added Cards | Export to Excel (2007 and above) allowing to save the card pool, deck, or collection in the XSLX Excel file format supported since Office 2007. [http://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4145 Read more]
+* Added ability to mark cards in the card pool as Favorite and be able to filter by that column.
+* Added Cards | Export to Excel (2007 and above) allowing to save the card pool, deck, or collection in the XSLX Excel file format supported since Office 2007.
 
 **Changes in the interface:**
 * New blazing fast sorting of columns. On dual core 2.93GHz sorting 30 000 cards by their rules takes less than a second.
@@ -1432,9 +1432,9 @@ Fixed bugs:
 # Version 3.15 (August 25, 2013)
 
 **Changes in the application:**
-* Added Cards | Batch Update Selected menu which allows you to quickly updated thousands of selected cards in your collection. https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4102.
-* Added Reports | Edition Availability report. https://mtgstudio.com/forum/viewtopic.php?f=2&t=4107.
-* MTG Studio was tested on Windows 8.1. https://mtgstudio.com/forum/viewtopic.php?f=2&t=4098.
+* Added Cards | Batch Update Selected menu which allows you to quickly updated thousands of selected cards in your collection.
+* Added Reports | Edition Availability report.
+* MTG Studio was tested on Windows 8.1.
 * Now the hourglass cursor is displayed on all lengthy operations.
 * Added 92 new card price stores.
 * When building a report, or closing multiple decks the progress will be displayed in the status bar.
@@ -1462,7 +1462,7 @@ Fixed bugs:
 # Version 3.14 (July 16, 2013)
 
 **Changes in the application:**
-* Added support for 19 000+ card prices in our batch import from TCG Player. Use Import | Prices wizard to get the latest prices. [http://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4094 Read more]
+* Added support for 19 000+ card prices in our batch import from TCG Player. Use Import | Prices wizard to get the latest prices.
 
 **Changes in the card database:**
 * Added cards from the Magic 2014 set.
