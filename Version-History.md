@@ -8,6 +8,7 @@
 * Migrated all MediaWiki pages to GitHub at https://github.com/gaddlord/mtg.studio/wiki
 * Removed support for Cards | Export | Export to Excel (97-2003). This is legacy format and we recommend you use "Export to Excel (2007 and above)" instead.
 * Switched Card Art Viewer export to Excel to be in the XSLX format.
+* Added ability to filter by "Added" column in Advanced Filter.
 
 **Changes in card database:**
 * Added Unstable set description.
