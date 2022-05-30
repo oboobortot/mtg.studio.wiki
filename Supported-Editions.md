@@ -1,6 +1,8 @@
 # Currently we support:
 
-SNC - Streets of New Capenna (2022-06-01)
+FinalName
+
+SNC - Streets of New Capenna (2022-04-29)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
  - Boxtoppers
@@ -11,6 +13,13 @@ SNC - Streets of New Capenna (2022-06-01)
  - Showcase Cards
  - Streets of New Capenna Promos
  - Streets of New Capenna Tokens
+
+NCC - Streets of New Capenna Commander (2022-04-29)
+ - Display Commanders
+ - Extended Art
+ - Reprints
+ - Streets of New Capenna Commander Promo Cards
+ - Streets of New Capenna Commander Tokens
 
 NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
  - Alternate Art Borderless Cards
@@ -296,7 +305,6 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Read the Fine Print
  - Restless in Peace
  - Saturday Morning D&D
- - Secret Lair Drop Promos
  - Secret Lair Drop Tokens
  - Secret Lair X Arcane
  - Secret Lair X MSCHF
@@ -1231,11 +1239,9 @@ PR - Promotional (1996-01-01) (MTGO Support)
  - Coro Coro Comic Book Media Inserts
  - DCI Legend Membership
  - European Lands
- - Gateway
  - Gotta Magazine Media Inserts
  - Grand Prix Cards
  - GURU Lands
- - Happy Holidays
  - Harper Prism Book Promos
  - Hobby Japan Commemorative Cards
  - Japan Junior Tournament Promos
