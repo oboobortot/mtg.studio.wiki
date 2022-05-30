@@ -11,6 +11,7 @@
 * Added ability to filter by "Added" column in Advanced Filter.
 
 **Changes in card database:**
+* Added Streets of New Capenna Commander set cards, tokens and promos.
 * Added Unstable set description.
 * Fixed the Arabian Nights creatures to have the original type line with 'Summon X' prefix.
 
