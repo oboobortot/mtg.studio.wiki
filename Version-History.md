@@ -1,4 +1,7 @@
-# Version 3.162 (pending)
+# Version 3.163 (pending)
+**Changes in card database:**
+* Added Commander Legends: Battle for Baldur's Gate set cards.
+
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
 * Completely rewritten web site
