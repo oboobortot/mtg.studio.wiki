@@ -1,6 +1,15 @@
 # Currently we support:
 
-FinalName
+CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
+ - Alternate Art Borderless Cards
+ - Borderless Planeswalkers
+ - Buy a Box
+ - Commander Decks
+ - Commander Legends: Battle for Baldur's Gate Promos
+ - Etched Foil-Only Cards
+ - Extended Art
+ - Other Cards
+ - Showcase Cards
 
 SNC - Streets of New Capenna (2022-04-29)
  - Alternate Art Borderless Cards
@@ -14,7 +23,7 @@ SNC - Streets of New Capenna (2022-04-29)
  - Streets of New Capenna Promos
  - Streets of New Capenna Tokens
 
-NCC - Streets of New Capenna Commander (2022-04-29)
+NCC - Streets of New Capenna Commander (2022-04-29) (MTGO Support)
  - Display Commanders
  - Extended Art
  - Reprints
@@ -1222,7 +1231,7 @@ PTC - Pro Tour Collector Set (1996-05-01)
  - Leon Lindback
  - Mark Justice
  - Michael Loconto
- - Other
+ - Other Cards
  - Preston Poulter
  - Shawn "Hammer" Regnier
 
