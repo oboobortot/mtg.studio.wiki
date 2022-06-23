@@ -1,6 +1,7 @@
 # Version 3.164 (pending)
 **Changes in card database:**
 * Added Commander Legends: Battle for Baldur's Gate tokens.
+* Added Streets of New Capenna tokens.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
