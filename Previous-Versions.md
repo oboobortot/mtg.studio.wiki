@@ -1,3 +1,7 @@
+# Version 3.163 (June 23, 2022)
+**Changes in card database:**
+* Added Commander Legends: Battle for Baldur's Gate set cards.
+
 # Version 3.162 (May 31, 2022)
 
 **Changes in application:**
