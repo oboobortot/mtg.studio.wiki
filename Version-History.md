@@ -1,6 +1,6 @@
 # Version 3.164 (pending)
 **Changes in card database:**
-* Added Commander Legends: Battle for Baldur's Gate promos and tokens.
+* Added Commander Legends: Battle for Baldur's Gate tokens.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
