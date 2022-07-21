@@ -1,11 +1,14 @@
 # Currently we support:
 
+2X2 - Double Masters 2022 (2022-07-08)
+
 CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
  - Buy a Box
  - Commander Decks
  - Commander Legends: Battle for Baldur's Gate Promos
+ - Commander Legends: Battle for Baldur's Gate Tokens
  - Etched Foil-Only Cards
  - Extended Art
  - Other Cards
