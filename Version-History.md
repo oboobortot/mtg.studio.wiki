@@ -1,4 +1,4 @@
-# Version 3.164 (pending)
+# Version 3.165 (pending)
 
 **Fixed bugs:**
 * Fixed https://github.com/gaddlord/mtg.studio/issues/381
