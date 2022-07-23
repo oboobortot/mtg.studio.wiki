@@ -2,6 +2,7 @@
 
 **Fixed bugs:**
 * Fixed https://github.com/gaddlord/mtg.studio/issues/381
+* Fixed https://github.com/gaddlord/mtg.studio/issues/385
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
