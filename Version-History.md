@@ -1,11 +1,11 @@
 # Version 3.164 (pending)
-**Changes in card database:**
-* Added Double Masters 2022 set cards.
-* Added Commander Legends: Battle for Baldur's Gate tokens.
-* Added Streets of New Capenna tokens.
+
+**Fixed bugs:**
+* Fixed https://github.com/gaddlord/mtg.studio/issues/381
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
 * Completely rewritten web site
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
+
