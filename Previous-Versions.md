@@ -1,3 +1,9 @@
+# Version 3.164 (July 23, 2022)
+**Changes in card database:**
+* Added Double Masters 2022 set cards.
+* Added Commander Legends: Battle for Baldur's Gate tokens.
+* Added Streets of New Capenna tokens.
+
 # Version 3.163 (June 23, 2022)
 **Changes in card database:**
 * Added Commander Legends: Battle for Baldur's Gate set cards.
