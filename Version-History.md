@@ -1,7 +1,7 @@
 # Version 3.166 (pending)
 
 **Changes in card database:**
-* Added Double Masters 2022 tokens, Borderless Planeswalkers, Alternate Art Borderless cards, Etched Foil-Only cards.
+* Added Double Masters 2022 tokens, Borderless Planeswalkers, Alternate Art Borderless cards, Etched Foil-Only cards, Textured Foil cards and Promos.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
