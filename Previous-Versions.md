@@ -1,3 +1,11 @@
+# Version 3.165 (July 24, 2022)
+
+**Fixed bugs:**
+* Fixed [Excel export, file extension misspelled](https://github.com/gaddlord/mtg.studio/issues/381)
+* Fixed [Swamp [Jumpstart Lands] (1) and (5) are the same](https://github.com/gaddlord/mtg.studio/issues/382)
+* Fixed [Missing SLD cards](https://github.com/gaddlord/mtg.studio/issues/384)
+* Fixed [SLD Jumpstart Lands Collector No is invalid](https://github.com/gaddlord/mtg.studio/issues/385)
+
 # Version 3.164 (July 23, 2022)
 **Changes in card database:**
 * Added Double Masters 2022 set cards.
