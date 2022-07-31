@@ -7,6 +7,20 @@
 * Added 2 Love Your LGS 2021 cards and the Love Your LGS 2022 card.
 
 **WIP**
+* Add Arena sets: 
+** Chromatic Cube
+** Live the Dream
+** Tinkerer's Cube
+** MTG Arena Cube
+** Grixis Cube
+** Pro Tour Cube
+** Vintage Cube
+** Uncommon Cube
+** Modern Cube
+** Legacy Cube
+** Twisted Color Pie
+** Treasure Chest
+** Legendary Cube Prize Pack
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
 * Completely rewritten web site
 
