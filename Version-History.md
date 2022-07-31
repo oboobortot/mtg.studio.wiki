@@ -8,8 +8,8 @@
 
 **WIP**
 * Add Arena sets: 
-** Chromatic Cube
-** Live the Dream
+  ** Chromatic Cube
+  ** Live the Dream
 ** Tinkerer's Cube
 ** MTG Arena Cube
 ** Grixis Cube
