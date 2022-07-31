@@ -4,6 +4,7 @@
 * Added Double Masters 2022 tokens, Borderless Planeswalkers, Alternate Art Borderless cards, Etched Foil-Only cards, Textured Foil cards and Promos.
 * Added Alchemy Horizons: Baldur's Gate set cards.
 * Added [10 missing lands](https://github.com/gaddlord/mtg.studio/issues/389) from Modern Horizons 2. Added 2 Alchemy cards.
+* Added 2 Love Your LGS 2021 cards and the Love Your LGS 2022 card.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
