@@ -5,6 +5,8 @@
 * Added Alchemy Horizons: Baldur's Gate set cards.
 * Added [10 missing lands](https://github.com/gaddlord/mtg.studio/issues/389) from Modern Horizons 2. Added 2 Alchemy cards.
 * Added 2 Love Your LGS 2021 cards and the Love Your LGS 2022 card.
+* Added Treasure Chest set cards.
+* Added Legendary Cube Prize Pack set cards.
 
 **WIP**
 * Add Arena sets: 
@@ -19,8 +21,7 @@
     * Modern Cube
     * Legacy Cube
     * Twisted Color Pie
-    * Treasure Chest
-    * Legendary Cube Prize Pack
+
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
 * Completely rewritten web site
 
