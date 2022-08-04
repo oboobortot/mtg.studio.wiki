@@ -1,6 +1,14 @@
 # Currently we support:
 
-2X2 - Double Masters 2022 (2022-07-08)
+2X2 - Double Masters 2022 (2022-07-08) (MTGO Support)
+ - Alternate Art Borderless Cards
+ - Borderless Planeswalkers
+ - Double Masters 2022 Promos
+ - Double Masters 2022 Tokens
+ - Etched Foil-Only Cards
+ - Textured Foil Cards
+
+HBG - Alchemy Horizons: Baldur's Gate (2022-07-07)
 
 CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Alternate Art Borderless Cards
@@ -19,7 +27,7 @@ SNC - Streets of New Capenna (2022-04-29)
  - Borderless Planeswalkers
  - Boxtoppers
  - Buy a Box
- - Etched Foil Cards
+ - Etched Foil-Only Cards
  - Extended Art
  - Gilded Foil Cards
  - Showcase Cards
@@ -30,14 +38,14 @@ NCC - Streets of New Capenna Commander (2022-04-29) (MTGO Support)
  - Display Commanders
  - Extended Art
  - Reprints
- - Streets of New Capenna Commander Promo Cards
+ - Streets of New Capenna Commander Promos
  - Streets of New Capenna Commander Tokens
 
 NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
  - Buy a Box
- - Etched Foil Cards
+ - Etched Foil-Only Cards
  - Extended Art
  - Kamigawa: Neon Dynasty Promos
  - Kamigawa: Neon Dynasty Tokens
@@ -105,6 +113,7 @@ AFC - Adventures in the Forgotten Realms Commander (2021-07-23) (MTGO Support)
  - Adventures in the Forgotten Realms Commander Tokens
 
 MH2 - Modern Horizons 2 (2021-06-01) (MTGO Support)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
  - Buy a Box
@@ -162,7 +171,7 @@ CMR - Commander Legends (2020-10-01) (MTGO Support)
  - Commander Decks
  - Commander Legends Promos
  - Commander Legends Tokens
- - Etched Foil Cards
+ - Etched Foil-Only Cards
  - Extended Art
 
 PLIST - The List (2020-09-26)
@@ -216,9 +225,11 @@ JMP - Jumpstart (2020-07-17) (MTGO Support)
 SS3 - Signature Spellbook: Chandra (2020-06-26)
 
 LGS - Love Your LGS (2020-06-05)
- - Extended Art
+ - Godzilla Series Monsers 2020 Promos
  - Japan-Exclusive Riceball Promos 2021
- - Love Your LGS Promos
+ - Love Your LGS 2020 Promos
+ - Love Your LGS 2022 Promos
+ - Other 2021 Promos
  - Retro Frame Promos 2021
 
 SLU - Secret Lair: Ultimate Edition (2020-05-29) (MTGO Support)
@@ -544,6 +555,8 @@ C16 - Commander 2016 (2016-11-11) (MTGO Support)
  - Commander 2016 Oversized Cards
  - Commander 2016 Tokens
 
+PZ2 - Treasure Chest (2016-10-16)
+
 MS2 - Kaladesh Inventions (2016-10-01) (MTGO Support)
  - Aether Revolt Inventions
 
@@ -579,6 +592,8 @@ DDQ - Blessed VS Cursed (2016-02-26)
 OGW - Oath of the Gatewatch (2016-01-22) (MTGO Support)
  - Oath of the Gatewatch Promos
  - Oath of the Gatewatch Tokens
+
+PZ1 - Legendary Cube Prize Pack (2015-11-18) (MTGO Support)
 
 C15 - Commander 2015 (2015-11-13) (MTGO Support)
  - Commander 2015 Oversized Cards
