@@ -1,3 +1,13 @@
+# Version 3.166 (August 9, 2022)
+
+**Changes in card database:**
+* Added Double Masters 2022 tokens, Borderless Planeswalkers, Alternate Art Borderless cards, Etched Foil-Only cards, Textured Foil cards and Promos.
+* Added Alchemy Horizons: Baldur's Gate set cards.
+* Added [10 missing lands](https://github.com/gaddlord/mtg.studio/issues/389) from Modern Horizons 2. Added 2 Alchemy cards.
+* Added 2 Love Your LGS 2021 cards and the Love Your LGS 2022 card.
+* Added Treasure Chest set cards.
+* Added Legendary Cube Prize Pack set cards.
+
 # Version 3.165 (July 24, 2022)
 
 **Fixed bugs:**
