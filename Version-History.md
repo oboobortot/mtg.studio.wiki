@@ -9,19 +9,6 @@
 * Added Legendary Cube Prize Pack set cards.
 
 **WIP**
-* Add Arena sets: 
-    * Chromatic Cube
-    * Live the Dream
-    * Tinkerer's Cube
-    * MTG Arena Cube
-    * Grixis Cube
-    * Pro Tour Cube
-    * Vintage Cube
-    * Uncommon Cube
-    * Modern Cube
-    * Legacy Cube
-    * Twisted Color Pie
-
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
 * Completely rewritten web site
 
