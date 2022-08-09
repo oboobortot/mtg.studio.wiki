@@ -1,5 +1,9 @@
 # Version 3.167 (pending)
 
+**Changes in database:**
+* Added Battle for Baldur's Gate Art Series cards.
+* Added more Love Your LGS 2022 cards.
+
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
 * Completely rewritten web site
