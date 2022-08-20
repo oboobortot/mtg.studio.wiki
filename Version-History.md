@@ -3,6 +3,7 @@
 **Changes in database:**
 * Added Battle for Baldur's Gate Art Series cards.
 * Added more Love Your LGS 2022 cards.
+* Added Streets of New Capenna Southeast Asia tokens.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
