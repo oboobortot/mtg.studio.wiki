@@ -6,6 +6,7 @@
 * Added Streets of New Capenna Southeast Asia tokens.
 * Added Dismember (in Phyrexian) to Wizards Play Network 2022 promos.
 * Removed orphan card Wolf [FNM] (Card ID: 29761).
+* Removed "Tokens" set since all cards have been moved under its corresponding sets.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
