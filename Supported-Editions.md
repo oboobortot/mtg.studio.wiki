@@ -1,5 +1,16 @@
 # Currently we support:
 
+DMU - Dominaria United (2022-09-09) (MTGO Support)
+ - Alternate Art Borderless Cards
+ - Borderless Planeswalkers
+ - Buy a Box
+ - Dominaria United Promos
+ - Dominaria United Tokens
+ - Extended Art
+ - Jumpstart Cards
+ - Showcase Cards
+ - Textured Foil Cards
+
 2X2 - Double Masters 2022 (2022-07-08) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
@@ -12,6 +23,7 @@ HBG - Alchemy Horizons: Baldur's Gate (2022-07-07)
 
 CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Alternate Art Borderless Cards
+ - Battle for Baldur's Gate Art Series
  - Borderless Planeswalkers
  - Buy a Box
  - Commander Decks
@@ -32,6 +44,7 @@ SNC - Streets of New Capenna (2022-04-29)
  - Gilded Foil Cards
  - Showcase Cards
  - Streets of New Capenna Promos
+ - Streets of New Capenna Southeast Asia Tokens
  - Streets of New Capenna Tokens
 
 NCC - Streets of New Capenna Commander (2022-04-29) (MTGO Support)
@@ -1052,10 +1065,6 @@ AP - Apocalypse (2001-06-04) (MTGO Support)
 PS - Planeshift (2001-01-05) (MTGO Support)
  - Planeshift Promos
 
-TK - Tokens (2001-01-01) (MTGO Support)
- - FNM Tokens
- - In Boosters
-
 MPR - Magic Player Rewards (2001-01-01)
  - Magic Player Rewards 2001
  - Magic Player Rewards 2002
@@ -1314,6 +1323,7 @@ AS - Astral (1994-12-12)
 FE - Fallen Empires (1994-11-01) (MTGO Support)
 
 DK - The Dark (1994-08-01) (MTGO Support)
+ - In Boosters
  - The Dark Card Variation
 
 SM - Summer Magic (1994-06-01)
@@ -1360,6 +1370,7 @@ DC - Digital Cards (1992-01-10)
  - MTG Online Vanguard Tokens
  - Shandalar Astral
  - Shandalar Tokens
+
 
 # Promotional Cards:
 * 12x18 - 12x18 Jumbo Oversized
