@@ -1,6 +1,7 @@
 # Version 3.167 (pending)
 
 **Changes in database:**
+* Added Dominaria Unites set cards.
 * Added Battle for Baldur's Gate Art Series cards.
 * Added more Love Your LGS 2022 cards.
 * Added Streets of New Capenna Southeast Asia tokens.
