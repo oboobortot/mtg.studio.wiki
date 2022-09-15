@@ -1360,4 +1360,4 @@ Fixed bugs:
 * Fixed - in some particular cases the card images were not loaded due to error 12057.
 * Fixed - be able to use non-latin special characters registration names.
 
-[Previous-Version-2003-2015](Previous-Version-2003-2015).
+[Previous Version 2003-2014](Previous-Version-2003-2014).
