@@ -1,5 +1,13 @@
 # Currently we support:
 
+40K - Warhammer 40,000 (2022-10-07)
+ - Etched Foil Display Commanders
+ - Foil Commanders
+ - Reprints
+ - Surge Foil Commanders
+ - Surge Foil Display Commanders
+ - Warhammer 40,000 Tokens
+
 DMU - Dominaria United (2022-09-09) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
