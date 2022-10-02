@@ -1,3 +1,10 @@
+# Version 3.168 (October 2, 2022)
+
+**Changes in database:**
+
+* Added Warhammer 40,000 set cards and tokens.
+* Added support for 20 Forge editions.
+
 # Version 3.167 (September 14, 2022)
 
 **Changes in database:**
