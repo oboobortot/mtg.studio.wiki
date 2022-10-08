@@ -1,3 +1,9 @@
+# Version 3.169 (October 9, 2022)
+
+**Changes in database:**
+
+* Added Unfinity set cards and tokens.
+
 # Version 3.168 (October 2, 2022)
 
 **Changes in database:**
