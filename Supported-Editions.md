@@ -99,6 +99,14 @@ VOC - Innistrad: Crimson Vow Commander (2021-11-19) (MTGO Support)
  - Innistrad: Crimson Vow Commander Display Commanders
  - Innistrad: Crimson Vow Commander Tokens
 
+UNF - Unfinity (2021-10-07)
+ - Alternate Art Borderless Cards
+ - Borderless Planeswalkers
+ - Galaxy Foils
+ - Showcase Cards
+ - Unfinity Promos
+ - Unfinity Tokens
+
 MID - Innistrad: Midnight Hunt (2021-09-24) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
