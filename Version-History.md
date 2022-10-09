@@ -1,7 +1,7 @@
 # Version 3.170 (pending)
 
 **Changes in database:**
-* Adding more cards.
+* Added Dominaria United Commander set cards and tokens.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
