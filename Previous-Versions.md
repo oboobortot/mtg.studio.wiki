@@ -1,3 +1,9 @@
+# Version 3.170 (October 10, 2022)
+
+**Changes in database:**
+* Added Dominaria United Commander set cards and tokens.
+* Added Dominaria United tokens.
+
 # Version 3.169 (October 9, 2022)
 
 **Changes in database:**
