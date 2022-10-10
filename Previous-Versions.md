@@ -1,3 +1,8 @@
+# Version 3.171 (October 11, 2022)
+
+**Changes in database:**
+* Added 30th Anniversary Edition set cards.
+
 # Version 3.170 (October 10, 2022)
 
 **Changes in database:**
