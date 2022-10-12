@@ -1,7 +1,7 @@
 # Version 3.172 (pending)
 
 **Changes in database:**
-* Added more set cards.
+* Added 30th Anniversary Edition tokens.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
