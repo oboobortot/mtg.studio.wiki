@@ -2,6 +2,7 @@
 
 **Changes in database:**
 * Added 30th Anniversary Edition tokens.
+* Added Historic Anthology 6 set cards.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
