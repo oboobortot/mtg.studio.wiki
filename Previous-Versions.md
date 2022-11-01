@@ -1,3 +1,13 @@
+# Version 3.172 (November 2, 2022)
+
+**Changes in database:**
+* Added 30th Anniversary Edition tokens.
+* Added Historic Anthology 6 set cards.
+* Added Unfinity Sticker Sheets cards.
+* Added Store Championships 2022 set cards.
+* Added Regional Championship Qualifiers 2022 and 2023 cards.
+* Added Magic Online Promos 2003-2022 cards.
+
 # Version 3.171 (October 11, 2022)
 
 **Changes in database:**
