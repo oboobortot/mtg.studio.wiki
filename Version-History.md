@@ -6,7 +6,7 @@
 * Added Unfinity Sticker Sheets cards.
 * Added Store Championships 2022 set cards.
 * Added Regional Championship Qualifiers 2022 and 2023 cards.
-* Added Magic Online Promos 2003-2021 cards.
+* Added Magic Online Promos 2003-2022 cards.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
