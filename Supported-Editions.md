@@ -1,6 +1,7 @@
 # Currently we support:
 
 30A - 30th Anniversary Edition (2022-11-28)
+ - 30th Anniversary Edition Tokens
 
 40K - Warhammer 40,000 (2022-10-07)
  - Etched Foil Display Commanders
@@ -9,6 +10,11 @@
  - Surge Foil Commanders
  - Surge Foil Display Commanders
  - Warhammer 40,000 Tokens
+
+PRCQ - Regional Championship Qualifiers (2022-10-01)
+ - Alternate Art Borderless Cards 2022
+ - Alternate Art Borderless Cards 2023
+ - Borderless Planeswalkers 2022
 
 DMU - Dominaria United (2022-09-09) (MTGO Support)
  - Alternate Art Borderless Cards
@@ -28,6 +34,10 @@ DMC - Dominaria United Commander (2022-09-09) (MTGO Support)
  - Legends Retold
  - Reprints
  - Set Booster Cards
+
+HA6 - Historic Anthology 6 (2022-07-28)
+
+SCH - Store Championships (2022-07-09)
 
 2X2 - Double Masters 2022 (2022-07-08) (MTGO Support)
  - Alternate Art Borderless Cards
@@ -115,6 +125,7 @@ UNF - Unfinity (2021-10-07)
  - Galaxy Foils
  - Showcase Cards
  - Unfinity Promos
+ - Unfinity Sticker Sheets
  - Unfinity Tokens
 
 MID - Innistrad: Midnight Hunt (2021-09-24) (MTGO Support)
@@ -1066,6 +1077,27 @@ WC02 - World Championship Decks 2002 (2002-08-14)
  - Raphael Levy
  - Sim Han How
 
+PRM - Magic Online Promos (2002-06-24) (MTGO Support)
+ - MTG Online Promos 2003
+ - MTG Online Promos 2004
+ - MTG Online Promos 2005
+ - MTG Online Promos 2006
+ - MTG Online Promos 2008
+ - MTG Online Promos 2009
+ - MTG Online Promos 2010
+ - MTG Online Promos 2011
+ - MTG Online Promos 2012
+ - MTG Online Promos 2013
+ - MTG Online Promos 2014
+ - MTG Online Promos 2015
+ - MTG Online Promos 2016
+ - MTG Online Promos 2017
+ - MTG Online Promos 2018
+ - MTG Online Promos 2019
+ - MTG Online Promos 2020
+ - MTG Online Promos 2021
+ - MTG Online Promos 2022
+
 JU - Judgment (2002-05-27) (MTGO Support)
  - Judgment Promos
 
@@ -1290,7 +1322,7 @@ PTC - Pro Tour Collector Set (1996-05-01)
 
 INT - Introductory (1996-01-02)
 
-PR - Promotional (1996-01-01) (MTGO Support)
+PR - Promotional (1996-01-01)
  - 12x18 Jumbo Oversized
  - 15-th Anniversary
  - APAC Lands
