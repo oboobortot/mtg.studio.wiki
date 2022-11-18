@@ -443,7 +443,7 @@ The features we don't plan implementing are as follows:
 <a name="q31"/>
 
 # How to migrate to another machine?
-Make sure you backup your mtgstudo.collection file. Information on where it is located can be found at https://github.com/gaddlord/mtg.studio/wiki/Directory-Structure
+Make sure you backup your mtgstudo.collection file. Information on where it is located can be found at [Directory Structure]
 
 1. Install MTG Studio on your new machine and start MTG Studio
 2. Register your copy with the registration name/key you have
