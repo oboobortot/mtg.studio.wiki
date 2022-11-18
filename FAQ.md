@@ -57,7 +57,7 @@
 
 [Which features you don't plan implementing?](#q30)
 
-[How to migrate to another machine?] (#q31)
+[How to migrate to another machine?](#q31)
 
 <a name="q1"/>
 
