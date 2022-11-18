@@ -57,6 +57,8 @@
 
 [Which features you don't plan implementing?](#q30)
 
+[How to migrate to another machine?] (#q31)
+
 <a name="q1"/>
 
 # Why can't I add spoilers or single cards myself?
@@ -437,3 +439,16 @@ The features we don't plan implementing are as follows:
 * [Artist Browser](Artist-Browser) - we used to have a feature allowing to see Artist contact details and cards they have printed. We decided the contacts to be seen in Rules pane and the rest is not needed.
 * [Sealed Deck Generator](Sealed-Deck-Generator) - turned out it is not of high demand and excluded from the product.
 * [Deck Checksums](Deck-Checksums) - since we don't plan multiplayer and since both Apprentice and MWS Play are not abandonware the calculation of deck checksums is not needed any more.
+
+<a name="q31"/>
+
+# How to migrate to another machine?
+Make sure you backup your mtgstudo.collection file. Information on where it is located can be found at https://github.com/gaddlord/mtg.studio/wiki/Directory-Structure
+
+1. Install MTG Studio on your new machine and start MTG Studio
+2. Register your copy with the registration name/key you have
+3. Close MTG Studio
+3. Copy the mtgstudio.collection file from the old machine into the new one
+4. Start MTG Studio
+
+Make sure that you also backup your decks if any.
