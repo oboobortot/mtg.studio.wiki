@@ -50,7 +50,7 @@ Here is an unordered list of what I have found so far.
 * Magic Drafter - (discontinued)
 * Magic Interactive Encyclopedia - http://www.amazon.com/Magic-Gathering-Interactive-Encyclopedia-Pc/dp/B00002EIWU (discontinued)
 * Magic Library - (discontinued)
-* Magic Project - (discontinued)
+* Magic Project - http://sourceforge.net/projects/magic-project (discontinued)
 * Magic Spellbook - http://www.magicspellbook.com (discontinued)
 * Magic Suitcase - http://www.magicsuitcase.org (discontinued)
 * Magic the Gathering Battlegrounds - http://mtggame.com (discontinued)
