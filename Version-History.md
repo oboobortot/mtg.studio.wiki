@@ -1,8 +1,9 @@
 # Version 3.173 (pending)
 
 **Changes in database:**
-Removed card Blaze [PT SC] (Card ID: 15191) and Blaze [PT SC Foil] (Card ID: 15192). Use Blaze [PT SC] (1) and Blaze [PT SC] (2) instead.
-Added more cards.
+* Removed card Blaze [PT SC] (Card ID: 15191) and Blaze [PT SC Foil] (Card ID: 15192). Use Blaze [PT SC] (1) and Blaze [PT SC] (2) instead.
+* Added missing COK Spirit token.
+* Added more cards.
 
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
