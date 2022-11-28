@@ -35,4 +35,29 @@ In version 4 the collection is stored online and available from any device.
 
 ## Card Art
 Version 3 - allows you to fetch cards from various online places or use cached images on disk.
-Version 4 - fetches all card art images from Internet. No Validate Card Art is present. 
+Version 4 - fetches all card art images from Internet. No Validate Card Art is present.
+
+Sneak Preview of Version 4
+Unauthenticated screen:
+![image](https://user-images.githubusercontent.com/279005/204386260-205db34a-bcf9-425e-8879-4d8e6ffd0c7b.png)
+
+Navigation menu on the left working on all devices:
+![image](https://user-images.githubusercontent.com/279005/204386486-c32e768c-88e8-463b-93ac-a8756d9ea471.png)
+
+New simplified collection building experience:
+![image](https://user-images.githubusercontent.com/279005/204386690-302b9448-400d-4aaf-a4d3-a00185ca1558.png)
+
+Clean Look and Feel
+![image](https://user-images.githubusercontent.com/279005/204386832-7ae01309-5894-4c8f-b038-28b98ebb0b55.png)
+
+and tons of new features planned:
+- support for multiple collection
+- ability to  tracked used cards from collection across multiple decks
+- audit log of all activities
+- ability to exchange cards free of any charge with other players
+- alerts for marten moves on watched cards
+- tradelists - both public and friends only
+- wishlist in collection and deck
+- speed entry of cards to collection
+- add whole set to collection
+- thumbnail view of cards  
