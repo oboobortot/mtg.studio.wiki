@@ -1,12 +1,81 @@
 MTG Studio has been around since 2003 and is still alive and kicking.
 
-We are on the roadmap of biggest MTG Studio transformation.
+We are on the roadmap of biggest MTG Studio transformation - MTG Studio version 4.
 
 Our aim is to transform MTG Studio into full blown multiplatform all in one software.
 
-Our major next milestones are:
+What is different in MTG Studio version 4.x?
 
-1. Migrate all third party MTG Studio tools to GitHub
+Version 4 is a complete rewrite and here is how it compares:
+
+## Supported Devices
+Version 3 - Windows PC/laptop
+Version 4 - Any PC/laptop, mobile phone, tablet, web browser capable device such as smart TV.
+
+## Installation Size
+Version 3 - 49 MB, Version 4 - 15 MB
+Version 3 comes with a few hundred premade decks. We decided to not ship those any more since they are mostly obsolete.
+
+## Operating System
+Version 3 - 32-bit, Version 4 - 64-bit
+Version 3 - runs only on Windows, Version 4 - runs on Windows, Linux, Mac, Android, iOS, in Firefox, Chrome, Opera and Edge
+
+## CPU/GPU
+Version 3 - uses only CPU, Version 4 - runs mostly on GPU both occupying on average 6-8%
+
+## Memory Consumption
+Version 3 - 273 MB, Version 4 - 480 MB
+
+## Time to Start
+Version 3 - 23 seconds, Version 4 - less than half a second (measured on Dell Precision 9440 i7)
+
+## Themes
+Version 3 - no support for themes, Version 4 - comes with both Day and Night themes
+
+## UX
+Version 3 - uses "old school" Windows 2000 theme with menus, toolbars and grids. Version 4 - uses modern adaptive design build with Material Design.
+
+## Collection
+In version 3 the collection file is stored as a local file on disk (mtgstudio.collection).
+In version 4 the collection is stored online and available from any device.
+
+## Card Art
+Version 3 - allows you to fetch cards from various online places or use cached images on disk.
+Version 4 - fetches all card art images from Internet. No Validate Card Art is present.
+
+Sneak Preview of Version 4
+Unauthenticated screen:
+![image](https://user-images.githubusercontent.com/279005/204386260-205db34a-bcf9-425e-8879-4d8e6ffd0c7b.png)
+
+Navigation menu on the left working on all devices:
+![image](https://user-images.githubusercontent.com/279005/204386486-c32e768c-88e8-463b-93ac-a8756d9ea471.png)
+
+New simplified collection building experience:
+![image](https://user-images.githubusercontent.com/279005/204386690-302b9448-400d-4aaf-a4d3-a00185ca1558.png)
+
+Clean Look and Feel
+![image](https://user-images.githubusercontent.com/279005/204386832-7ae01309-5894-4c8f-b038-28b98ebb0b55.png)
+
+and tons of new features planned:
+- support for multiple collection
+- ability to  tracked used cards from collection across multiple decks
+- audit log of all activities
+- ability to exchange cards free of any charge with other players
+- alerts for marten moves on watched cards
+- tradelists - both public and friends only
+- wishlist in collection and deck
+- speed entry of cards to collection
+- add whole set to collection
+- thumbnail view of cards
+- allow sharing of decks online and browse other players' decks
+- new videos/tuts available immediately from MTG Studio start screen
+- change the one-time lifetime license to a monthly subscription based service. Change the payments provider from Digital River to Stripe
+- completely rework Prices to allow most up to date and accurate prices
+- Collection Report with card prices
+- automatically calculated deck price
+
+
+## Migrate all third party MTG Studio tools to GitHub
 
     1.1. Migrate UserVoice suggestions to GitHub issues with [enhancement](https://github.com/gaddlord/mtg.studio/labels/enhancement), [feature](https://github.com/gaddlord/mtg.studio/labels/feature) tags - ✔️ DONE
 
@@ -24,28 +93,5 @@ In case you are interested to jump on a short Zoom call with Gad D Lord send an 
 4. Migrate the existing 32-bit Windows-only desktop application from Delphi/Assembly to Dart with Flutter - 🚧 work in progress
 We will be able to ship the same experience for all OS and platforms - Web, Windows, Linux, MacOS, iOS and Android.
 
-5. Add support for multiple collections - 🕒 TODO
-
-6. Allow tracking of collection cards used in decks - 🕒 TODO
-
-7. Completely rework Prices to allow most up to date and accurate prices - 🕒 TODO
-
-8. Collection Report with Prices - 🕒 TODO
-
-9. Allow sharing of decks online and browse other players' decks - 🕒 TODO
-
-10. Add online marketplace for free card trades at no extra charges - 🕒 TODO
-
-11. Market price alerts based on thresholds - 🕒 TODO
-
-12. Add Audit Log for performed deck and collection operations - 🕒 TODO
-
-13. Change the one-time lifetime license to a monthly subscription based service. Change the payments provider from Digital River to Stripe - 🕒 TODO
-
-14. Consider deck playtest mode - 🕒 TODO
-
-15. Upload starter videos/tuts available immediately from MTG Studio start screen - 🕒 TODO
-
-16. Many more new features and enhancements.
 
 In case you have ideas please submit at https://github.com/gaddlord/mtg.studio/issues
