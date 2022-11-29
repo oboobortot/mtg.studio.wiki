@@ -18,7 +18,7 @@ Version 3 comes with a few hundred premade decks. We decided to not ship those a
 
 ## Operating System
 Version 3 - 32-bit, Version 4 - 64-bit
-Version 3 - runs only on Windows, Version 4 - runs on Windows, Linux, ![image](https://user-images.githubusercontent.com/279005/204485170-a906d198-d904-4fd2-a4b1-5a944d1e5aa6.png) Mac, Android, iOS, in Firefox, Chrome, Opera and Edge
+Version 3 - runs only on Windows, Version 4 - runs on Windows, Linux, Mac, Android, iOS, in Firefox, Chrome, Opera and Edge
 
 ## CPU/GPU
 Version 3 - uses only CPU, Version 4 - runs mostly on GPU both occupying on average 6-8%
