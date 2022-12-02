@@ -93,5 +93,16 @@ In case you are interested to jump on a short Zoom call with Gad D Lord send an 
 4. Migrate the existing 32-bit Windows-only desktop application from Delphi/Assembly to Dart with Flutter - 🚧 work in progress
 We will be able to ship the same experience for all OS and platforms - Web, Windows, Linux, MacOS, iOS and Android.
 
+## Features working differently
+1. Incremental search in grids "by typing part of card name" - won't be available since the Search experience will be completely changed
+2. Filters / Advanced Filters / Quick Search / Search will be combined in a single screen
+3. Filter bar - won't be available
+4. Simultaneous editing of multiple decks - we would have a drop down to select the deck instead.
+5. Decks saved on disk - instead the decks will be saved in the cloud and accessible from any device. You would be still able to import/export decks.
+6. Collection saved on disk, backup collection - the collection will be stored in the cloud. You can still import/export collections.
+7. Card art from disk - call card art will be available from the cloud and won't be cached locally.
+8. Card Pool, Collection - instead of those being 2 separate things we would have a single grid with ability to switch on/off Card Pool | Collection mode.
+9. Splash screen - there won't be a splash screen since the v4 loads in record time (below a second)
+
 
 In case you have ideas please submit at https://github.com/gaddlord/mtg.studio/issues
