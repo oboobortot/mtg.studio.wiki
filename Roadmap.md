@@ -10,6 +10,7 @@ Version 4 is a complete rewrite and here is how it compares:
 
 ## Supported Devices
 Version 3 - Windows PC/laptop
+
 Version 4 - Any PC/laptop, mobile phone, tablet, web browser capable device such as smart TV.
 
 ## Installation Size
