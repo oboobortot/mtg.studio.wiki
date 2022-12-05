@@ -3,6 +3,24 @@
 30A - 30th Anniversary Edition (2022-11-28)
  - 30th Anniversary Edition Tokens
 
+BRO - The Brothers' War (2022-11-18) (MTGO Support)
+ - Alternate Art Borderess Cards
+ - Borderlees Planeswalkers
+ - Buy a Box
+ - Extended Art
+ - Jumpstart Cards
+ - The Brothers' War Promos
+ - The Brothers' War Tokens
+
+BRC - The Brothers' War Commander (2022-11-18)
+ - The Brothers' War Commander Tokens
+
+BRR - The Brothers' War Retro Artifacts (2022-11-18)
+
+BOT - Transformers (2022-11-18)
+ - Shattered Glass Cards
+ - Transformers Tokens
+
 40K - Warhammer 40,000 (2022-10-07)
  - Etched Foil Display Commanders
  - Foil Commanders
@@ -579,7 +597,7 @@ E01 - Archenemy: Nicol Bolas (2017-06-16)
 CMA - Commander Anthology (2017-06-09)
  - Commander Anthology Tokens
 
-MPS - Amonkhet Invocations (2017-04-29) (MTGO Support)
+MP2 - Amonkhet Invocations (2017-04-29) (MTGO Support)
 
 AKH - Amonkhet (2017-04-28) (MTGO Support)
  - Amonkhet Promos
@@ -607,7 +625,7 @@ C16 - Commander 2016 (2016-11-11) (MTGO Support)
 
 PZ2 - Treasure Chest (2016-10-16)
 
-MS2 - Kaladesh Inventions (2016-10-01) (MTGO Support)
+MPS - Kaladesh Inventions (2016-10-01) (MTGO Support)
  - Aether Revolt Inventions
 
 KLD - Kaladesh (2016-09-30) (MTGO Support)
@@ -680,6 +698,7 @@ DTK - Dragons of Tarkir (2015-03-27) (MTGO Support)
  - Tarkir Dragonfury Promos
 
 EVK - Elspeth VS Kiora (2015-02-27)
+ - Elspeth VS Kiora Tokens
 
 FRF - Fate Reforged (2015-01-23) (MTGO Support)
  - Fate Reforged Clash Pack
@@ -1035,6 +1054,7 @@ UH - Unhinged (2004-11-19)
 
 COK - Champions of Kamigawa (2004-10-01) (MTGO Support)
  - Champions of Kamigawa Promos
+ - Champions of Kamigawa Tokens
 
 WC04 - World Championship Decks 2004 (2004-09-01)
  - Aeo Paquette
@@ -1326,7 +1346,14 @@ PR - Promotional (1996-01-01)
  - 12x18 Jumbo Oversized
  - 15-th Anniversary
  - APAC Lands
- - Arena League
+ - Arena League 1996
+ - Arena League 1999
+ - Arena League 2000
+ - Arena League 2001
+ - Arena League 2003
+ - Arena League 2004
+ - Arena League 2005
+ - Arena League 2006
  - Armada Comic Book Media Inserts
  - Box Topper
  - Champs
