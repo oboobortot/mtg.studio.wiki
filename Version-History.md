@@ -3,6 +3,9 @@
 **Changes in database:**
 * Added more cards.
 
+** Fixed bugs:**
+* Fixed correctly assigning MTGA and Duels as Print Type in Cards | Batch Update menu.
+
 **WIP**
 * Migrating all Forum feature suggestions, bugs, and improvement ideas to https://github.com/gaddlord/mtg.studio/issues
 * Completely rewritten web site
