@@ -16,7 +16,7 @@ The policy which we use when selling MTG Studio copies is called "Pay once - own
 
 In case MTG Studio has an web and/or mobile version in the future other policies might apply.
 
-[This policy was last changed Jun 2007] - please note that we haven't changed the price of the product for more than 13 years
+[This policy was last changed Jun 2007] - please note that we haven't changed the price of the product for more than 15 years
 
 In case of question please write to support@mtgstudio.com
 
