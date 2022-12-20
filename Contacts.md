@@ -1,5 +1,5 @@
 # Customer Care
-MTG Studio has free email support, so please do not hesitate to contact me at support@mtg.studio.
+MTG Studio has free email support, so please do not hesitate to contact me at gad@mtg.studio.
 
 You can post your suggestions for [enhacements](https://github.com/gaddlord/mtg.studio/labels/enhancement) or [new features](https://github.com/gaddlord/mtg.studio/labels/feature).
 
