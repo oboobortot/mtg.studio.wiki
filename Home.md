@@ -31,13 +31,13 @@ For complete list of supported features read the Feature Matrix.
 
 You may also read the comparison between MTG Studio and other Magic software.
 
-More at https://www.mtgstudio.com
+More at https://mtg.studio
 
 # MTG Studio resources
-MTG Studio Homepage: http://mtg.studio
+MTG Studio Homepage: https://mtg.studio
 
-Support by email: support@mtg.studio
-
-Facebook Community: https://www.facebook.com/mtg.mtgstudio
+Support by email: gad@mtg.studio
 
 Discord Channel: https://discord.gg/QvSFfQVztX
+
+Facebook Community: https://www.facebook.com/mtg.mtgstudio
