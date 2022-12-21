@@ -6,8 +6,8 @@ When you purchase MTG Studio you receive the following:
 * Lifetime license for the current MTG Studio version and any future MTG Studio desktop versions, upgrades, and patches
 * License for free upgrade of any new Magic expansion set (new editions and their expansions)
 * License for any new MTG Studio desktop enhancements (such as the forthcoming Multiplayer version)
-* Support by email (support@mtgstudio.com)
-* Your MTG Studio forum account is marked with "Registered User". (Just send an email to support@mtgstudio.com providing your MTG Studio registration name and forum name)
+* Support by email (gad@mtg.studio)
+* Your MTG Studio forum account is marked with "Registered User". (Just send an email to gad@mtg.studio providing your MTG Studio registration name and forum name)
 * Ability to request product enhancements treated with greater priority
 * Ability to demand a personal quick-fix (send by email) if you find a critical bug or malfunctioning of the product
 * if the MTG Studio price change in the future (currently sold at $29.95), there would NOT be any additional charges for already registered desktop users.
@@ -18,7 +18,7 @@ In case MTG Studio has an web and/or mobile version in the future other policies
 
 [This policy was last changed Jun 2007] - please note that we haven't changed the price of the product for more than 15 years
 
-In case of question please write to support@mtgstudio.com
+In case of question please write to gad@mtg.studio
 
 # Limitations of the Unregistered Version
 * The unregistered (aka trial) copy of MTG Studio is fully-functional. It contains all dialogs, cards, sets, etc. as the registered version.
@@ -32,12 +32,12 @@ Your registration is valid for all MTG Studio versions with 0.x.x, 1.x.x, 2.x.x,
 # How to Buy?
 You can buy your copy of MTG Studio via Digital River Share IT e-commerce provider using your credit card, PayPal, wire transfer or check. The registration fee is $29.95 only; volume discounts are available.
 
-On the Internet, go to our Web page at: https://www.mtgstudio.com/order.aspx
+On the Internet, go to our Web page at: https://mtg.studio
 
 Remarks:
 * Make sure you give us the correct e-mail address when filling the order form; if you make a mistake when typing it, we'll be unable to send you a registration code.
 * On payment approval, we'll send you the registration key which will remove the trial period.
-* If you do not receive the registration key by e-mail within 24 hours after you place the order, please send an e-mail to support@mtgstudio.com
+* If you do not receive the registration key by e-mail within 24 hours after you place the order, please send an e-mail to gad@mtg.studio
 
 After you receive the registration key via email do the following:
 
@@ -57,4 +57,4 @@ If the registration was successful on the splash screen you will see your "Regis
 If you still see "Trial Version (x days lest)" please complete the preceding steps again.
 
 Payment Methods
-You can pay with your credit card at https://mtgstudio.com/order.aspx. VISA, Master Card, Discover, AMEX, JCB, PayPal, Wire Transfer and Check are supported.
+You can pay with your credit card at https://mtg.studio/order. VISA, Master Card, Discover, AMEX, JCB, PayPal, Wire Transfer and Check are supported.
