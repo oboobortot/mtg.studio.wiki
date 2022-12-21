@@ -129,7 +129,7 @@ There are many reasons for not doing this:
 
 There is a Portable installation of MTG Studio which requires no installation and can be copied over an USB/Flash drive or used from a shared location service such as Dropbox.
 
-Download and unzip MTG Studio portable from https://www.mtgstudio.com/download.aspx
+Download and unzip MTG Studio portable from https://mtg.studio
 
 The collection file is stored as mtgstudio.collection in your MTG Studio application folder and will be carried over the USB or Dropbox account.
 
@@ -183,7 +183,7 @@ Check your collection integrity from Tools|Check Collection Integrity menu (avai
 Stop MTG Studio if running
 Move your mtgstudio.collection file from your configuration folder to drive c:\.
 
-Details on where your configuration folder is are available at https://www.mtgstudio.com/forum/viewtopic.php?f=20&t=5043
+Details on where your configuration folder is are available at https://github.com/gaddlord/mtg.studio/wiki/Directory-Structure
 
 Delete the mtgstudio.collection file from your configuration folder
 start MTG Studio
@@ -193,7 +193,7 @@ From File|Import|Collection|Previous MTG Studio Collection import your c:\mtgstu
 
 # Can you build a MTG Online/Arena bot for me?
 
-No. I had such ideas in the past which perished. A good explanation why is available at http://mtgstudio.com/forum/viewtopic.php?t=1064&highlight=bot
+No. I had such ideas in the past which perished.
 
 <a name="q13"/>
 
@@ -209,7 +209,7 @@ Currently Gad is the only developer and prefers working in a "lone wolf" mode.
 
 You input is quite welcome for feature suggestions, bug reports, moderation of the forum or card pool verification.
 
-Shoot an email to support@mtgstudio.com and we can discuss.
+Shoot an email to gad@mtg.studio and we can discuss.
 
 <a name="q14"/>
 
@@ -273,7 +273,7 @@ No. The card pool database of MTG Studio is copyright protected and it is not al
 # Why my Firewall says that MTG Studio is trying to send data?
 
 MTG Studio has three inbuilt and automated features:
-- it attempts to connect to mtgstudio.com server to check for newer version of the software
+- it attempts to connect to mtg.studio server to check for newer version of the software
 - it send analytics data for the which menus are most commonly used
 - it attempts to automatically download the card art from server
 
@@ -298,7 +298,7 @@ The full list of cards with extraordinary mana cost is:
 
 I decided to develop only Windows version of the product. MTG Studio runs smoothly under Parallels, Virtual Box, and VM Ware on other platforms. If you are interested in a multiplatform solution check out makedeck.com
 
-We also had success running MTG Studio on Mac using CrossOver emulation. Read more at https://www.mtgstudio.com/forum/viewtopic.php?f=2&t=4043.
+We also had success running MTG Studio on Mac using CrossOver emulation.
 
 In case you believe such support is needed please vote at:
 
@@ -313,7 +313,7 @@ It is reported that MTG Studio does not run under Wine due to some internal Wine
 
 It is reported that MTG Studio runs on Madrake, gOS, Ubuntu without any issues. MTG Studio runs fine under Parallels and Virtual Box as well.
 
-You can read more at here: https://mtgstudio.com/download.aspx
+You can read more at here: https://mtg.studio
 
 <a name="q23"/>
 
@@ -333,7 +333,7 @@ Just type what you are seeking for in the focused Grid (click on the cards grid 
 
 # If I buy MTG Studio, is this a one-time purchase, or will I have to re-buy
 
-Read our Price and Registration Policy at https://www.mtgstudio.com/forum/viewtopic.php?f=20&t=5024
+Read our Price and Registration Policy at https://github.com/gaddlord/mtg.studio/wiki/Price-and-Registration
 
 <a name="q26"/>
 
@@ -378,7 +378,7 @@ To configure DEP settings
 
 # I have lost my registration key. Now what?
 
-Send an email to support@mtgstudio.com. Provide details on whose account the key was issued and which email address you provided during the purchasing process.
+Send an email to gad@mtg.studio. Provide details on whose account the key was issued and which email address you provided during the purchasing process.
 
 It is best if you share your real name, email address, country, city, portal code, address, approximate date of purchase. This way we can track down your order quicker.
 
