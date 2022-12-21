@@ -101,7 +101,7 @@ Version 4 - fetches all card art images from Internet. No Validate Card Art is p
     1.4. Migrate our Azure DevOps suggestions to GitHub to GitHub issues with [enhancement](https://github.com/gaddlord/mtg.studio/labels/enhancement), [feature](https://github.com/gaddlord/mtg.studio/labels/feature), [bug](https://github.com/gaddlord/mtg.studio/labels/bug) - 🕒 TODO
 
 2. Perform 50 interviews of most active MTG Studio uses to collect feedback on needed features - 🚧 work in progress
-In case you are interested to jump on a short Zoom call with Gad D Lord send an email to gaddlord@mtgstudio.com and we will arrange a suitable slot in your time zone.
+In case you are interested to jump on a short Zoom call with Gad D Lord send an email to gad@mtg.studio and we will arrange a suitable slot in your time zone.
 
 3. Migrate the existing 32-bit Windows-only desktop application from Delphi/Assembly to Dart with Flutter - 🚧 work in progress
 We will be able to ship the same experience for all OS and platforms - Web, Windows, Linux, MacOS, iOS and Android.
