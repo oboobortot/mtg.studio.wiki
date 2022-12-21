@@ -3,7 +3,7 @@
 **Changes in database:**
 * Added more cards.
 
-** Fixed bugs:**
+**Fixed bugs:**
 * Fixed correctly assigning MTGA and Duels as Print Type in Cards | Batch Update menu.
 
 **WIP**
