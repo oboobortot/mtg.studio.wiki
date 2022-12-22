@@ -1,7 +1,7 @@
 # Version 3.174 (pending)
 
 **Changes in database:**
-* Added more cards.
+* Added Game Night: Free-for-All set cards and tokens.
 
 **Fixed bugs:**
 * Fixed correctly assigning MTGA and Duels as Print Type in Cards | Batch Update menu.
