@@ -1,3 +1,11 @@
+# Version 3.175 (December 23, 2022)
+
+**Changes in database:**
+* Added Game Night: Free-for-All set cards and tokens.
+
+**Fixed bugs:**
+* Fixed correctly assigning MTGA and Duels as Print Type in Cards | Batch Update menu.
+
 # Version 3.173 (December 6, 2022)
 
 **Changes in database:**
