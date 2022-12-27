@@ -1,5 +1,9 @@
 # Currently we support:
 
+J22 - Jumpstart 2022 (2022-12-02)
+ - Jumpstart 2022 Front Cards
+ - Jumpstart 2022 Promos
+
 30A - 30th Anniversary Edition (2022-11-28)
  - 30th Anniversary Edition Tokens
 
