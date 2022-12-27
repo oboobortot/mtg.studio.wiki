@@ -1,4 +1,9 @@
-# Version 3.175 (December 23, 2022)
+# Version 3.175 (December 28, 2022)
+
+**Changes in database:**
+* Add Jumpstart 2022 set cards and front cards.
+
+# Version 3.174 (December 23, 2022)
 
 **Changes in database:**
 * Added Game Night: Free-for-All set cards and tokens.
