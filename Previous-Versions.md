@@ -1,4 +1,4 @@
-# Version 3.177 (December 29, 2022)
+# Version 3.176 (December 29, 2022)
 
 **Changes in application:**
 * Refactored File | Import | TCG Prices and File | Update Prices to now take a few seconds (used to be hours before).
