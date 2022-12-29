@@ -1,5 +1,8 @@
 # Version 3.176 (pending)
 
+**Changes in application:**
+* Refactored File | Import | TCG Prices and File | Update Prices to now take a few seconds (used to be hours before).
+
 **Changes in database:**
 * Add more cards.
 
