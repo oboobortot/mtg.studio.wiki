@@ -9,6 +9,7 @@
 
 **Fixed bugs:**
 * Fixed [#475](../issues/475) - error shown when File | Update prices is selected before importing prices from File | Import | Prices first.
+* Removed some duplicate keyword abilities
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
 
