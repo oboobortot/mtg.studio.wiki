@@ -7,6 +7,7 @@
 **Changes in database:**
 * Added Prototype and Space Sculptor keyword abilities.
 * Added comments to mechanics that are deprecated.
+* Added keyword actions Counter, Play, Planeswalk, Set in Moon.
 
 **Fixed bugs:**
 * Fixed [#475](../issues/475) - error shown when File | Update prices is selected before importing prices from File | Import | Prices first.
