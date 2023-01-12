@@ -8,6 +8,8 @@
 * Added Prototype and Space Sculptor keyword abilities.
 * Added comments to mechanics that are deprecated.
 * Added keyword actions Counter, Play, Planeswalk, Set in Motion.
+* Added ability words: Crash Land, Pack tactics, and Parade!.
+* Added acorn ability words: Best in show, Gear up, Gotcha!.
 
 **Fixed bugs:**
 * Fixed [#475](../issues/475) - error shown when File | Update prices is selected before importing prices from File | Import | Prices first.
