@@ -5,7 +5,7 @@
 * Removed support for Magic Traders prices since they were not up to date.
 
 **Changes in database:**
-* Add more cards.
+* Added Prototype and Space Sculptor keyword abilities.
 
 **Fixed bugs:**
 * Fixed [#475](../issues/475) - error shown when File | Update prices is selected before importing prices from File | Import | Prices first.
