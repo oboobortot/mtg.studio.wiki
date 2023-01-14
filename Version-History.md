@@ -3,6 +3,7 @@
 **Changes in application:**
 * File | Update Prices is automatically called during File | Import | Prices process.
 * Removed support for Magic Traders prices since they were not up to date.
+* In compliance with GDPR directives MTG Studio will stop reporting computer name, user name and registered OS owner in its crash dumps.
 
 **Changes in database:**
 * Added Prototype and Space Sculptor keyword abilities.
