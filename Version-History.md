@@ -6,6 +6,7 @@
 * In compliance with GDPR directives MTG Studio will stop reporting computer name, user name and registered OS owner in its crash dumps.
 
 **Changes in database:**
+* Added Dominaria Remastered set cards.
 * Added 41 Jumpstart 2022 Front cards.
 * Added Prototype and Space Sculptor keyword abilities.
 * Added comments to mechanics that are deprecated.
