@@ -1,14 +1,19 @@
 # Currently we support:
 
+DMR - Dominaria Remastered (2023-01-13)
+ - Alternate Art Borderless Cards
+ - Dominaria Remastered Promos
+ - Old-Frame Bonus Cards
+
 J22 - Jumpstart 2022 (2022-12-02)
  - Jumpstart 2022 Front Cards
  - Jumpstart 2022 Promos
-
 30A - 30th Anniversary Edition (2022-11-28)
+
  - 30th Anniversary Edition Tokens
 
 BRO - The Brothers' War (2022-11-18) (MTGO Support)
- - Alternate Art Borderess Cards
+ - Alternate Art Borderless Cards
  - Borderlees Planeswalkers
  - Buy a Box
  - Extended Art
@@ -196,7 +201,7 @@ MH2 - Modern Horizons 2 (2021-06-01) (MTGO Support)
  - Modern Horizons 2 Art Seies
  - Modern Horizons 2 Promos
  - Modern Horizons 2 Tokens
- - Old Frame Bonus Cards
+ - Old-Frame Bonus Cards
  - Showcase Cards
  - Timeshifts
 
