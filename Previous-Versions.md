@@ -1,4 +1,4 @@
-# Version 3.177 (January 20, 2023)
+# Version 3.177 (January 19, 2023)
 
 **Changes in application:**
 * File | Update Prices is automatically called during File | Import | Prices process.
