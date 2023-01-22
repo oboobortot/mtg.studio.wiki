@@ -1,6 +1,7 @@
 # Version 3.178 (pending)
 
 **Changes in database:**
+* Added 30th Anniversary Play promo cards.
 * Added Dominaria Remastered tokens.
 * Added Dominaria Remastered card cycles.
 
