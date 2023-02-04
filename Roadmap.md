@@ -34,7 +34,7 @@ Version 4 - 15 MB ✔️ DONE
 ## Operating System
 Version 3 - 32-bit. Version 3 - runs only on Windows.
 
-Version 4 - 64-bit. Version 4 it is simultaneously a desktop, mobile and web application - runs on Windows, Linux, Mac, Android, iOS, in Firefox, Chrome, Opera and Edge. ✔️ DONE
+Version 4 - 64-bit. Version 4 it is simultaneously a desktop, mobile and web application - runs on Windows (x64 and ARM), Linux (x64 and ARM), Mac OS (x64 and Apple Silicon), Android, iOS, in Firefox, Chrome, Opera and Edge. ✔️ DONE
 
 ## CPU/GPU
 Version 3 - uses only CPU
