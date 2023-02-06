@@ -41,3 +41,5 @@ Support by email: gad@mtg.studio
 Discord Channel: https://discord.gg/QvSFfQVztX
 
 Facebook Community: https://www.facebook.com/mtg.mtgstudio
+
+![Build Status](https://codebuild.eu-central-1.amazonaws.com/badges?uuid=eyJlbmNyeXB0ZWREYXRhIjoiQjQyc25SVCs4ZHN3VzlaTUZwVUtXQ1kwQzQxV2pVKzNjU2VNWlpaaU91dDhBY0tsVDJjeGlNbEZwejd4QUc4NUpuMUMvWU1GdWc2MVo4NjFTR25VNHpvPSIsIml2UGFyYW1ldGVyU3BlYyI6IlAzazV0OUtiWko2UlBCcDkiLCJtYXRlcmlhbFNldFNlcmlhbCI6MX0%3D&branch=main)
