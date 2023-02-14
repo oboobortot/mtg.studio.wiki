@@ -1,8 +1,27 @@
 # Currently we support:
 
+ONE - Phyrexia: All Will Be One (2023-02-10)
+ - Alternate Art Borderless Cards
+ - Art Series
+ - Borderlees Planeswalkers
+ - Buy a Box
+ - Compleat Foils
+ - Extended Art
+ - Jumpstart Cards
+ - Jumpstart Front Cards
+ - Oilslick Foils
+ - Other Cards
+ - Phyrexia: All Will Be One Promo Cards
+ - Phyrexia: All Will Be One Tokens
+ - Showcase Cards
+
+ONC - Phyrexia: All Will Be One Commander (2023-02-03)
+ - Phyrexia: All Will Be One Commander Tokens
+
 DMR - Dominaria Remastered (2023-01-13)
  - Alternate Art Borderless Cards
  - Dominaria Remastered Promos
+ - Dominaria Remastered Tokens
  - Old-Frame Bonus Cards
 
 J22 - Jumpstart 2022 (2022-12-02)
@@ -11,6 +30,7 @@ J22 - Jumpstart 2022 (2022-12-02)
 30A - 30th Anniversary Edition (2022-11-28)
 
  - 30th Anniversary Edition Tokens
+ - 30th Anniversary Play Promo Cards
 
 BRO - The Brothers' War (2022-11-18) (MTGO Support)
  - Alternate Art Borderless Cards
@@ -223,7 +243,7 @@ C21 - Commander 2021 (2021-04-23) (MTGO Support)
 
 TSR - Time Spiral Remastered (2021-03-19) (MTGO Support)
  - Buy a Box
- - Time Spiral Remastered Old-Frame Bonus Sheet
+ - Old-Frame Bonus Cards
  - Time Spiral Remastered Tokens
 
 HA4 - Historic Anthology 4 (2021-03-11)
@@ -1226,6 +1246,8 @@ WC99 - World Championship Decks 1999 (1999-08-04)
  - Kai Budde
  - Mark Le Pine
  - Matt Linde
+
+UG2 - Unglued 2 (1999-08-01)
 
 S1 - Starter 1999 (1999-07-01) (MTGO Support)
 
