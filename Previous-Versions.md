@@ -1,3 +1,12 @@
+# Version 3.178 (February 17, 2023)
+
+**Changes in database:**
+* Added Phyrexia: All Will Be One and Phyrexia: All Will Be One Commander set cards, tokens and promos.
+* Added the never published Unglued 2 set cards.
+* Added 30th Anniversary Play promo cards.
+* Added Dominaria Remastered tokens.
+* Added Dominaria Remastered card cycles.
+
 # Version 3.177 (January 19, 2023)
 
 **Changes in application:**
