@@ -2,6 +2,23 @@
 
 **Changes in database:**
 * Added trivia card notes to 3250 cards from mtg.fandom.com
+* Removed duplicate Frenzied Geistblaster (Id: 68494) from Alchemy Innistrad.
+* Removed duplicate Air Elemental (Id: 28713) from Collector's Edition.
+* Removed duplicate Ancestral Recall (Id: 28714) from Collector's Edition.
+* Removed duplicate Animate Artifact (Id: 28715) from Collector's Edition.
+* Removed duplicate Animate Dead (Id: 28716) from Collector's Edition.
+* Removed duplicate Animate Wall (Id: 28717) from Collector's Edition.
+* Removed duplicate Ankh of Mishra (Id: 28718) from Collector's Edition.
+* Removed duplicate Armageddon (Id: 28719) from Collector's Edition.
+* Removed duplicate Aspect of Wolf (Id: 28720) from Collector's Edition.
+* Removed duplicate Bad Moon (Id: 28721) from Collector's Edition.
+* Removed duplicate Balance (Id: 28723) from Collector's Edition.
+* Removed duplicate Basalt Monolith (Id: 28724) from Collector's Edition.
+* Removed duplicate Bayou (Id: 28725) from Collector's Edition.
+* Removed duplicate Benalish Hero (Id: 28726) from Collector's Edition.
+* Removed duplicate Berserk (Id: 28727) from Collector's Edition.
+* Removed duplicate Birds of Paradise (Id: 28728) from Collector's Edition.
+* Removed duplicate Black Knight (Id: 28729) from Collector's Edition.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
 
