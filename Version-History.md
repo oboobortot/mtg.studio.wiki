@@ -2,6 +2,7 @@
 
 **Changes in database:**
 * Added trivia card notes to 3250 cards from mtg.fandom.com
+* "Commander" set renamed to "Commander 2011" for consistency.
 * Removed duplicate Frenzied Geistblaster (Id: 68494) from Alchemy Innistrad.
 * Removed duplicate Air Elemental (Id: 28713) from Collector's Edition.
 * Removed duplicate Ancestral Recall (Id: 28714) from Collector's Edition.
