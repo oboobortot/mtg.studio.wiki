@@ -32,7 +32,15 @@
 * Removed Beats (2) (Id: 34535) from Magic 2015.  It is available as a token.
 * Removed Dragon (Id: 34533) from Magic 2015. It is available as a token.
 * Removed Emblem (1) (Id: 34539) from Magic 2015. It is available as Ajani Steadfast Emblem [Token] token.
-* Removed Emblem (2) (Id: 34540) from mafic 2015. It is available as Garruk, Apex Predator Emblem [Token] token.
+* Removed Emblem (2) (Id: 34540) from Magic 2015. It is available as Garruk, Apex Predator Emblem [Token] token.
+* Removed Goblin (Id: 34534) from Magic 2015. It is available as a token.
+* Removed Insect (Id: 34536) from Magic 2015. It is available as a token.
+* Removed Sliver (Id: 34527) from Magic 2015. It is available as a token.
+* Removed Soldier (Id: 34528) from Magic 2015. It is available as a token.
+* Removed Spirit (Id: 34529) from Magic 2015. It is available as a token.
+* Removed Squid (Id: 34530) from Magic 2015. It is available as a token.
+* Removed Treefolk Warrior (Id: 34537) from Magic 2015. It is available as a token.
+* Removed Zombie (Id: 34532) from Magic 2015. It is available as a token.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
