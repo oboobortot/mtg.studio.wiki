@@ -42,6 +42,7 @@
 * Removed Squid (Id: 34530) from Magic 2015. It is available as a token.
 * Removed Treefolk Warrior (Id: 34537) from Magic 2015. It is available as a token.
 * Removed Zombie (Id: 34532) from Magic 2015. It is available as a token.
+* Removed duplicate Concentrate (Id: 51715) from Mystery Booster.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
