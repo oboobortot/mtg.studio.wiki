@@ -24,7 +24,8 @@
 * Removed duplicate Goblin [Token] (Id: 51220) from Elves VS Goblins.
 * Removed duplicate Chromatic Sphere (Id: 54894) from Jumpstart.
 * Removed duplicate Aerial Responder (Id: 58087) from Kaladesh Remastered.
-* Removed Mystic Reflection [Token] (2) (Id: 60889) since there is no such token.
+* Removed Mystic Reflection [Token] (2) (Id: 60889) since there is no such token. It is available as extended art.
+* Removed Morph (Id: 34553) from Khans of Tarkir. It is available as a token.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
