@@ -19,6 +19,7 @@
 * Removed duplicate Berserk (Id: 28727) from Collector's Edition.
 * Removed duplicate Birds of Paradise (Id: 28728) from Collector's Edition.
 * Removed duplicate Black Knight (Id: 28729) from Collector's Edition.
+* Fixing ~1000 missing card art images.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
 
