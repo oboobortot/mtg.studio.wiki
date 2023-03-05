@@ -26,7 +26,8 @@
 * Removed duplicate Aerial Responder (Id: 58087) from Kaladesh Remastered.
 * Removed Mystic Reflection [Token] (2) (Id: 60889) since there is no such token. It is available as extended art.
 * Removed Morph (Id: 34553) from Khans of Tarkir. It is available as a token.
-& Removed Snake (Id: 34551) from Khans of Tarkir. It is available as a token.
+* Removed Snake (Id: 34551) from Khans of Tarkir. It is available as a token.
+* Removed Spirit Warrior (Id: 34552) from Khans of Tarkir. It is available as a token.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
