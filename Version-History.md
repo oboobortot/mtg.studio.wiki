@@ -20,6 +20,8 @@
 * Removed duplicate Berserk (Id: 28727) from Collector's Edition.
 * Removed duplicate Birds of Paradise (Id: 28728) from Collector's Edition.
 * Removed duplicate Black Knight (Id: 28729) from Collector's Edition.
+* Removed duplicate Auriok Salvagers (Id: 55524) from Double Masters.
+* Removed duplicate Goblin [Token] (Id: 51220) from Elves VS Goblins.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
