@@ -30,6 +30,7 @@
 * Removed Spirit Warrior (Id: 34552) from Khans of Tarkir. It is available as a token.
 * Removed Beats (1) (Id: 34531) from Magic 2015.  It is available as a token.
 * Removed Beats (2) (Id: 34535) from Magic 2015.  It is available as a token.
+* Removed Dragon (Id: 34533) from Magic 2015. It is available as a token.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
