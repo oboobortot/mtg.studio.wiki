@@ -23,6 +23,7 @@
 * Removed duplicate Auriok Salvagers (Id: 55524) from Double Masters.
 * Removed duplicate Goblin [Token] (Id: 51220) from Elves VS Goblins.
 * Removed duplicate Chromatic Sphere (Id: 54894) from Jumpstart.
+* Removed duplicate Aerial Responder (Id: 58087) from Kaladesh Remastered.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
