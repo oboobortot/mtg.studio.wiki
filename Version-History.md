@@ -35,6 +35,7 @@
 * Removed Emblem (2) (Id: 34540) from Magic 2015. It is available as Garruk, Apex Predator Emblem [Token] token.
 * Removed Goblin (Id: 34534) from Magic 2015. It is available as a token.
 * Removed Insect (Id: 34536) from Magic 2015. It is available as a token.
+* Removed Land Mine (Id: 34538) from Magic 2015. It is available as a token.
 * Removed Sliver (Id: 34527) from Magic 2015. It is available as a token.
 * Removed Soldier (Id: 34528) from Magic 2015. It is available as a token.
 * Removed Spirit (Id: 34529) from Magic 2015. It is available as a token.
