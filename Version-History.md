@@ -50,6 +50,7 @@
 * Removed duplicate Goliath Hatchery [Extended Art] (Id: 83581) from Phyrexia All Will Be One/Extended Art.
 * Removed duplicate Kinzu of the Bleak Coven [Extended Art] (Id: 83579) from Phyrexia All Will Be One/Extended Art.
 * Removed duplicate Rhuk, Hexgold Nabber [Extended Art] (Id: 83580) from Phyrexia All Will Be One/Extended Art.
+* Removed duplicate Serum Sovereign [Extended Art] (Id: 83578) from Phyrexia All Will Be One/Extended Art.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
