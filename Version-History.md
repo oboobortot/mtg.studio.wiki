@@ -47,6 +47,7 @@
 * Removed duplicate Elvish Fury (Id: 52585) from Mystery Booster.
 * Removed duplicate Shaper Parasite (Id: 51875) from Mystery Booster.
 * Removed non-existing Plains (Id: 39394) from Nissa VS Ob Nixilis.
+* Removed duplicate Goliath Hatchery [Extended Art] (Id: 83581) from Phyrexia All Will Be One/Extended Art.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
