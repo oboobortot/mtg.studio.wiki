@@ -57,6 +57,7 @@
 * Removed duplicate Sever Soul [SP] (Id: 53996) from Salvat 2005.
 * Removed duplicates of Shinen of Fury's Fire [SP] (Id: 53998, 53999) from Salvat 2005.
 * Removed duplicate Skyhunter Cub [IT] (Id: 54013) from Salvat 2005.
+* Removed duplicate Skyhunter Patrol [IT] (1) (Id: 54017) from Salvat 2005.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
