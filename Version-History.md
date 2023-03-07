@@ -55,6 +55,7 @@
 * Removed a non-existing Bloodcrazed Neonate card (Id: 65579) with collector number 083/006 P MagicFest from Wizards Play Network.
 * Removed non-existing Goblin (Id: 21040) from Visions.
 * Removed duplicate Sever Soul [SP] (Id: 53996) from Salvat 2005.
+* Removed duplicates of Shinen of Fury's Fire [SP] (Id: 53998, 53999) from Salvat 2005.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
