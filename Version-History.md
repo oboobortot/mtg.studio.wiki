@@ -3,6 +3,7 @@
 **Changes in database:**
 * Added trivia card notes to 3250 cards from mtg.fandom.com
 * Added missing Goblin token from Shards of Alara.
+* Added missing Goblin token from Magic 2010.
 * Added missing Boneyard Wurm from Ultimate Masters.
 * "Commander" set renamed to "Commander 2011" for consistency.
 * Removed duplicate Frenzied Geistblaster (Id: 68494) from Alchemy Innistrad.
