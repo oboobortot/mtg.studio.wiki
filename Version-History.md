@@ -5,6 +5,7 @@
 * Added missing Goblin token from Shards of Alara.
 * Added missing Goblin token from Magic 2010.
 * Added missing Boneyard Wurm from Ultimate Masters.
+* Added missing Lord of the Undead [BT] from Promotional/BT sub set.
 * "Commander" set renamed to "Commander 2011" for consistency.
 * Removed duplicate Frenzied Geistblaster (Id: 68494) from Alchemy Innistrad.
 * Removed duplicate Air Elemental (Id: 28713) from Collector's Edition.
