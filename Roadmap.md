@@ -9,7 +9,11 @@ Unauthenticated screen:
 ![image](https://user-images.githubusercontent.com/279005/204386260-205db34a-bcf9-425e-8879-4d8e6ffd0c7b.png)
 
 Navigation menu on the left working on all devices:
+Windows
 ![image](https://user-images.githubusercontent.com/279005/204386486-c32e768c-88e8-463b-93ac-a8756d9ea471.png)
+
+MacOS
+![image](https://user-images.githubusercontent.com/279005/224539209-197af315-ee70-4aeb-b0b8-c40aafd8c043.png)
 
 New simplified collection building experience:
 ![image](https://user-images.githubusercontent.com/279005/204386690-302b9448-400d-4aaf-a4d3-a00185ca1558.png)
