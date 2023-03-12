@@ -71,6 +71,7 @@
 * Removed duplicate Kemba, Kha Regent (Id: 54972) from Double Masters.
 * Removed duplicate Master Transmuter (Id: 54982) from Double Masters.
 * Removed duplicate Master of Etherium (Id: 54981) from Double Masters.
+* Removed duplicate Phyrexian Metamorph (Id: 54983) from Double Masters.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
