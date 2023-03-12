@@ -75,6 +75,7 @@
 * Removed duplicate Thraben Inspector (Id: 54975) from Double Masters.
 * Removed duplicate Skithiryx, the Blight Dragon (Id: 54992) from Double Masters.
 * Removed Myr [Token] (Id: 55814) from Double Masters/Token.
+* Removed Thopher [Token] (Id: 55816) from Double Masters/Token.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
