@@ -68,6 +68,7 @@
 * Removed duplicate Blasphemous Act (Id: 54994) from Double Masters.
 * Removed duplicate Chord of Calling (Id: 55647) from Double Masters.
 * Removed duplicate Doubling Season (Id: 55006) from Double Masters.
+* Removed duplicate Kemba, Kha Regent (Id: 54972) from Double Masters.
 * Fixed collector number of Terramorphic Expanse from Commander Anthology Volume II.
 * Fixing ~1000 missing card art images.
 
