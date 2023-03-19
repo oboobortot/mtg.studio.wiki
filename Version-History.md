@@ -2,6 +2,7 @@
 
 **Changes in database:**
 * Added trivia card notes to 3250 cards from mtg.fandom.com
+* Added Secret Lair 30th Anniversary Countdown Kit (SLC) cards.
 * Added missing Goblin token from Shards of Alara.
 * Added missing Goblin token from Magic 2010.
 * Added missing Boneyard Wurm from Ultimate Masters.
