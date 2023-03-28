@@ -9,7 +9,6 @@
 * Added missing Boneyard Wurm from Ultimate Masters.
 * Added missing Lord of the Undead [BT] from Promotional/BT sub set.
 * Added missing Robot Chicken, Phoenix Heart, and Zur the Enchanter from Promotional/Unique.
-* Removed Alternate Art set and Foreign Language sets since it is best their cards to be present in the respective set.
 * "Commander" set renamed to "Commander 2011" for consistency.
 * Removed duplicate Frenzied Geistblaster (Id: 68494) from Alchemy Innistrad.
 * Removed duplicate Air Elemental (Id: 28713) from Collector's Edition.
