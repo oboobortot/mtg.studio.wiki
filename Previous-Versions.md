@@ -8,7 +8,8 @@
 * Added missing Goblin token from Magic 2010.
 * Added missing Boneyard Wurm from Ultimate Masters.
 * Added missing Lord of the Undead [BT] from Promotional/BT sub set.
-* Added missing Robot Chicken, Phoenix Heart, and Zur the Enchanter from Promotional/Unique.
+* Added missing Phoenix Heart, and Zur the Enchanter from Promotional/Unique.
+* Moved the Robot Chicken to Promotional/Unique subset.
 * "Commander" set renamed to "Commander 2011" for consistency.
 * Removed duplicate Frenzied Geistblaster (Id: 68494) from Alchemy Innistrad.
 * Removed duplicate Air Elemental (Id: 28713) from Collector's Edition.
