@@ -8,7 +8,6 @@ Here is an unordered list of what I have found so far.
 * Generic Collectible Card Game - http://gccg.sourceforge.net
 * Magarena - https://www.slightlymagic.net/forum/viewforum.php?f=82
 * Magic Album - https://www.slightlymagic.net/forum/viewforum.php?f=32
-* Magic Assistant - https://sourceforge.net/projects/mtgbrowser/
 * Magic Collection Manager - http://sourceforge.net/projects/magiccollection
 * Magic Set Editor - http://magicseteditor.sourceforge.net
 * Manalink 3.0 - https://www.slightlymagic.net/forum/viewforum.php?f=25
@@ -46,6 +45,7 @@ Here is an unordered list of what I have found so far.
 * Incantus https://bitbucket.org/incantus/incantus/wiki/ (discontinued)
 * Ivory Tower (discontinued)
 * Lord of the Deck - http://www.treefrogcreations.com/lotd (discontinued)
+* Magic Assistant - https://sourceforge.net/projects/mtgbrowser/
 * Magic Convertor - http://wwwu.edu.uni-klu.ac.at/gkohlwei/personal/en/work/magicconverter.html (discontinued)
 * Magic Drafter - (discontinued)
 * Magic Interactive Encyclopedia - http://www.amazon.com/Magic-Gathering-Interactive-Encyclopedia-Pc/dp/B00002EIWU (discontinued)
