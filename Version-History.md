@@ -12,6 +12,7 @@ Currently working on 160 customer support tickets.
 * Added Judge Gift Cards 2023 cards.
 * Added March of the Machine Japanese Promo tokens.
 * Added The Brothers' War Jumpstart Front cards.
+* Added 8 extra Warhammer 40,000 tokens.
 * Removed CHK/Token/Spirit (Card ID: 80822) as being duplicate of MPR/2004/Spirit [2004] (Card ID: 9647).
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
