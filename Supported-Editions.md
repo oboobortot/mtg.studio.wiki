@@ -1,5 +1,14 @@
 # Currently we support:
 
+MAT - March of the Machine: The Aftermath (2023-05-12) (MTGO Support)
+ - Buy a Box
+ - Etched Foil-Only Cards
+ - Extended Art
+ - Halo Foil Cards
+ - Jumpstart Front Cards
+ - March of the Machine: The Aftermath Promo Cards
+ - Showcase Cards
+
 MOM - March of the Machine (2023-04-21) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderlees Planeswalkers
@@ -15,12 +24,15 @@ MOC - March of the Machine Commander (2023-04-21) (MTGO Support)
  - Prerelease Promos
 
 MUL - Multiverse Legends (2023-04-21)
+ - Double Rainbow Foil Serialized
  - Foil Etched Cards
  - Halo Foil Cards
  - Multiverse Legends Tokens
  - Showcase Cards
 
 SIS - Shadows of the Past (2023-03-21)
+
+SIR - Shadows over Innistrad Remastered (2023-03-21)
 
 ONE - Phyrexia: All Will Be One (2023-02-10) (MTGO Support)
  - Alternate Art Borderless Cards
@@ -33,6 +45,7 @@ ONE - Phyrexia: All Will Be One (2023-02-10) (MTGO Support)
  - Jumpstart Front Cards
  - Oilslick Foils
  - Other Cards
+ - Phyrexia: All Will be One Minigames
  - Phyrexia: All Will Be One Promo Cards
  - Phyrexia: All Will Be One Tokens
  - Showcase Cards
@@ -64,15 +77,16 @@ BRO - The Brothers' War (2022-11-18) (MTGO Support)
  - Buy a Box
  - Extended Art
  - Jumpstart Cards
+ - Jumpstart Front Cards
  - The Brothers' War Promos
  - The Brothers' War Tokens
 
-BRC - The Brothers' War Commander (2022-11-18)
+BRC - The Brothers' War Commander (2022-11-18) (MTGO Support)
  - The Brothers' War Commander Tokens
 
-BRR - The Brothers' War Retro Artifacts (2022-11-18)
+BRR - The Brothers' War Retro Artifacts (2022-11-18) (MTGO Support)
 
-BOT - Transformers (2022-11-18)
+BOT - Transformers (2022-11-18) (MTGO Support)
  - Shattered Glass Cards
  - Transformers Tokens
 
@@ -100,6 +114,7 @@ DMU - Dominaria United (2022-09-09) (MTGO Support)
  - Dominaria United Tokens
  - Extended Art
  - Jumpstart Cards
+ - Jumpstart Front Cards
  - Showcase Cards
  - Textured Foil Cards
 
@@ -1038,6 +1053,7 @@ WPN - Wizards Play Network (2008-01-01)
  - Wizards Play Network Promos 2012
  - Wizards Play Network Promos 2021
  - Wizards Play Network Promos 2022
+ - Wizards Play Network Promos 2023
 
 EVG - Elves VS Goblins (2007-11-16) (MTGO Support)
  - Elves VS Goblins Tokens
@@ -1330,7 +1346,7 @@ EX - Exodus (1998-06-15) (MTGO Support)
 SH - Stronghold (1998-03-02) (MTGO Support)
  - Stronghold Promos
 
-PJ21 - Judge Gift Cards (1998-01-01)
+PJ23 - Judge Gift Cards (1998-01-01)
  - Judge Gift Cards 1998
  - Judge Gift Cards 1999
  - Judge Gift Cards 2000
@@ -1356,6 +1372,7 @@ PJ21 - Judge Gift Cards (1998-01-01)
  - Judge Gift Cards 2020
  - Judge Gift Cards 2021
  - Judge Gift Cards 2022
+ - Judge Gift Cards 2023
 
 TE - Tempest (1997-10-13) (MTGO Support)
  - Tempest Promos
