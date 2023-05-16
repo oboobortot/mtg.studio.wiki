@@ -17,6 +17,7 @@ Currently working on 160 customer support tickets.
 * Added alternative Dismember card from Wizards Play Network 2022.
 * Added 2 missing cards from Judge Gift Cards 2022 (P22).
 * Added Path of Ancestry to Love Your LGS 2021/Other 2021.
+* Fixed ~100 spelling mistakes in card rules, flavor and notes.
 * Removed CHK/Token/Spirit (Card ID: 80822) as being duplicate of MPR/2004/Spirit [2004] (Card ID: 9647).
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
