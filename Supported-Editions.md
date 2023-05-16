@@ -1565,16 +1565,14 @@ DC - Digital Cards (1992-01-10)
 * 1999 Duelist Invitational Sealed
 * 2000 MTG Invitational Sealed
 * Dual Lands
-* Employee Cards
 * Land Pack
 * Misprinted - Non-Standard Error Cards
 * MTGO Test Cards
 * Power Nine Reprint
-* Pro Tour New York
+* Pro Tour New York - https://www.magiclibrarities.net/490-rarities-pro-tour-ny-1996-deck-support-cards-english-cards-list-1996.html#seecard
 * Promo - 4th
 * Promo - 6th
 * Promo - Urza's Saga
 * SEGA - Sega Promotional Cards
-* Special Occasion
 * Support - Support Cards
 * Vanguard 2
