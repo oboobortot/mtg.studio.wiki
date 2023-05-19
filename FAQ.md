@@ -88,6 +88,7 @@ I am making the new set addition as automated as possible but yet it is not a pr
 * We perform spell checking against a very custom own developed Magic dictionary
 * We mostly manually added 50 000+ combos
 * If user interface is built for all those tasks the final distribution would be 100 instead of 30 MB
+* We run a customly written spell checker and support a custom Magic dictionary of more than 13'000 terms. The spell check itself runs for over an hour.
 
 ...and it is not only about data. Whenever a new set comes along Wizards constantly introduce new stuff such as: Guild Mana, Hybrid Mana, 1/2 Power, toughness, new special symbols such as Chaos or Untap. They are really inventive and come with lots of custom stuff which needs to be coded in various areas of thee application.
 
