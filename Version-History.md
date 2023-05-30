@@ -1,7 +1,7 @@
 # Version 3.183 (pending)
 
 **Changes in application:**
-* Added Tools | Options | General | Defaults screen allowing to change the default values used while adding cards to Collection. (/issues/325)
+* Added Tools | Options | General | Defaults screen allowing to change the default values used while adding cards to Collection. ([#325][/issues/325](https://github.com/gaddlord/mtg.studio/issues/325))
 
 **Changes in database:**
 * Currently working on 75 customer support tickets. Checking for missing cards from Discord channel.
