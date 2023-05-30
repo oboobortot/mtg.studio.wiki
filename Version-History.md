@@ -1,5 +1,8 @@
 # Version 3.183 (pending)
 
+**Changes in application:**
+* Added Tools | Options | General | Defaults screen allowing to change the default values used while adding cards to Collection.
+
 **Changes in database:**
 * Currently working on 75 customer support tickets. Checking for missing cards from Discord channel.
 
