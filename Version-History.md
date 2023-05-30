@@ -2,6 +2,7 @@
 
 **Changes in application:**
 * Added Tools | Options | General | Defaults screen allowing to change the default values used while adding cards to Collection. (https://github.com/gaddlord/mtg.studio/issues/325)
+@325
 
 **Changes in database:**
 * Currently working on 75 customer support tickets. Checking for missing cards from Discord channel.
