@@ -2,7 +2,7 @@
 
 **Changes in application:**
 * Added Tools | Options | General | Defaults screen allowing to change the default values used while adding cards to Collection. ([#325](https://github.com/gaddlord/mtg.studio/issues/325))
-* Added ability to edit the Added column of the collection cards with date and time picker. #476
+* Added ability to edit the Added column of the collection cards with date and time picker. ([#476](https://github.com/gaddlord/mtg.studio/issues/476))
 
 **Changes in database:**
 * Currently working on 75 customer support tickets. Checking for missing cards from Discord channel.
