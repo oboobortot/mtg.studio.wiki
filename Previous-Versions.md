@@ -1453,7 +1453,7 @@ Low, Market and High Prices are taken from TCG Player instead of using "smart av
 
 # Version 3.93 (December 25, 2019)
 
-****Changes in the card database:****
+**Changes in the card database:**
 * Added Gift Pack 2017 set cards.
 * Added Gift Pack 2018 set cards.
 * Added Ravnica Allegiance Guild Kits set cards.
@@ -1461,10 +1461,10 @@ Low, Market and High Prices are taken from TCG Player instead of using "smart av
 
 # Version 3.92 (December 23, 2019)
 
-****Changes in the application:****
+**Changes in the application:**
 * Added MTGO, MTGA, Duels as new Print Type options when classifying cards in your collection.
 
-****Changes in the card database:****
+**Changes in the card database:**
 * Added Game Night 2019 set cards.
 * Added Ravnica Allegiance Mythic Edition set cards.
 * Added Wars of the Spark Mythic Edition set cards.
@@ -1473,11 +1473,11 @@ Low, Market and High Prices are taken from TCG Player instead of using "smart av
 
 # Version 3.91 (November 19, 2019)
 
-**Changes in the card database:****
+**Changes in the card database:**
 * Added better quality card art for Conspiracy: Take the Crown, Core Set 2019, Throne of Eldraine.
 * Updates for the lately banned cards.
 
-****Fixed bugs:****
+**Fixed bugs:**
 * Fixed application halting when finishing importing mtgstudio.collection
 
 # Version 3.90 (November 17, 2019)
@@ -1963,7 +1963,7 @@ Fixed bugs:
 
 #  Version 3.34 (May 4, 2015)
 
-****Changes in the card database:****
+**Changes in the card database:**
 * Added cards from Tempest Remastered set.
 
 #  Version 3.33 (April 9, 2015)
