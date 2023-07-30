@@ -1,5 +1,7 @@
 # Currently we support:
 
+HA7 - Historic Anthology 7 (2023-07-18)
+
 MAT - March of the Machine: The Aftermath (2023-05-12) (MTGO Support)
  - Buy a Box
  - Etched Foil-Only Cards
