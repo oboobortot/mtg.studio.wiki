@@ -2,6 +2,26 @@
 
 HA7 - Historic Anthology 7 (2023-07-18)
 
+LTR - The Lord of the Rings: Tales of Middle-earth (2023-06-23) (MTGO Support)
+ - Alternate Art Borderless Cards
+ - Art Series
+ - Buy a Box
+ - Extended Art
+ - Jumpstart Cards
+ - Scene Cards
+ - Serialized Cards
+ - Showcase Cards
+ - Starter Decks
+ - The Lord of the Rings: Tales of Middle-earth Front Cards
+ - The Lord of the Rings: Tales of Middle-earth Promo Cards
+ - The Lord of the Rings: Tales of Middle-earth Tokens
+
+LTC - Tales of Middle-earth Commander (2023-06-23)
+ - Borderless Flavor Cards
+ - Fancy Sol Rings
+ - Surge Foil Box Toppers
+ - The Lord of the Rings: Tales of Middle-earth Commander Tokens
+
 MAT - March of the Machine: The Aftermath (2023-05-12) (MTGO Support)
  - Buy a Box
  - Etched Foil-Only Cards
@@ -13,7 +33,7 @@ MAT - March of the Machine: The Aftermath (2023-05-12) (MTGO Support)
 
 MOM - March of the Machine (2023-04-21) (MTGO Support)
  - Alternate Art Borderless Cards
- - Borderlees Planeswalkers
+ - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
  - Jumpstart Cards
@@ -39,7 +59,7 @@ SIR - Shadows over Innistrad Remastered (2023-03-21)
 ONE - Phyrexia: All Will Be One (2023-02-10) (MTGO Support)
  - Alternate Art Borderless Cards
  - Art Series
- - Borderlees Planeswalkers
+ - Borderless Planeswalkers
  - Buy a Box
  - Compleat Foils
  - Extended Art
@@ -75,7 +95,7 @@ SCD - Starter Commander Decks (2022-12-02) (MTGO Support)
 
 BRO - The Brothers' War (2022-11-18) (MTGO Support)
  - Alternate Art Borderless Cards
- - Borderlees Planeswalkers
+ - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
  - Jumpstart Cards
@@ -1131,7 +1151,6 @@ UH - Unhinged (2004-11-19)
 
 COK - Champions of Kamigawa (2004-10-01) (MTGO Support)
  - Champions of Kamigawa Promos
- - Champions of Kamigawa Tokens
 
 WC04 - World Championship Decks 2004 (2004-09-01)
  - Aeo Paquette
