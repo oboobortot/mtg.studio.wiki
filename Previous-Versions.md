@@ -1,3 +1,10 @@
+# Version 3.184 (August 19, 2023)
+
+**Changes in database:**
+* Added The Lord of the Rings: Tales of Middle-earth Commander decks set cards.
+* Added LTR Release Notes, Cycles, Similar cards and trivia.
+* Updated support for 14 card sets in Wagic.
+
 # Version 3.183 (August 11, 2023)
 
 **Changes in application:**
