@@ -1,5 +1,17 @@
 # Currently we support:
 
+CMM - Commander Masters (2023-08-04)
+ - Art Series
+ - Borderless Cards
+ - Commander Masters Promo Cards
+ - Commander Masters Tokens
+ - Display Commanders
+ - Eched Foils
+ - Extended Art
+ - Profile Cards
+ - Reprints
+ - Textured Foil Cards
+
 HA7 - Historic Anthology 7 (2023-07-18)
 
 LTR - The Lord of the Rings: Tales of Middle-earth (2023-06-23) (MTGO Support)
