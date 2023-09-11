@@ -1,3 +1,8 @@
+# Version 3.185 (August 26, 2023)
+
+**Changes in database:**
+* Added Commander Masters set cards.
+
 # Version 3.184 (August 19, 2023)
 
 **Changes in database:**
