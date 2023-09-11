@@ -207,6 +207,8 @@ NCC - Streets of New Capenna Commander (2022-04-29) (MTGO Support)
  - Streets of New Capenna Commander Promos
  - Streets of New Capenna Commander Tokens
 
+GDY - Game Day Promos (2022-04-08)
+
 NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
