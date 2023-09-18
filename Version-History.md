@@ -1,7 +1,6 @@
-# Version 3.186 (pending)
+# Version 3.187 (pending)
 
 **Changes in database:**
-* Added Game Day Promos set cards.
-* Added all The List cards.
+* Adding latest cards in sets.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
