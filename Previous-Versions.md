@@ -1,3 +1,9 @@
+# Version 3.186 (September 18, 2023)
+
+**Changes in database:**
+* Added Game Day Promos set cards.
+* Added all The List cards.
+
 # Version 3.185 (August 26, 2023)
 
 **Changes in database:**
