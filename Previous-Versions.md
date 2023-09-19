@@ -1,3 +1,8 @@
+# Version 3.187 (September 19, 2023)
+
+**Fixed bugs:**
+* Fixed display of TCG Player prices.
+
 # Version 3.186 (September 18, 2023)
 
 **Changes in database:**
