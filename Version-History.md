@@ -1,4 +1,4 @@
-# Version 3.187 (pending)
+# Version 3.188 (pending)
 
 **Changes in database:**
 * Adding latest cards in sets.
