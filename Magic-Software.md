@@ -22,6 +22,7 @@ Here is an unordered list of what I have found so far.
 * Nate's Magic Calculator - http://www.n4te.com/dev/games/mtgo/calc/index.php
 * XMage - https://www.slightlymagic.net/forum/viewforum.php?f=70
 * Wagic the Homebrew - http://wololo.net/wagic
+* What's in Standard = https://whatsinstandard.com
 
 # 💀 Discontinued or Abandonware
 * Apprentice - http://www.magic-league.com/download/apprentice.php (discontinued)
