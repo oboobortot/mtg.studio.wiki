@@ -2,5 +2,6 @@
 
 **Changes in database:**
 * Added March of the Machines Art Series cards.
+* Added Brother's War Art Series cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
