@@ -1,3 +1,10 @@
+# Version 3.188 (September 24, 2023)
+
+**Changes in database:**
+* Added Wilds of Eldraine set cards and tokens.
+* Added Wilds of Eldraine Commander set cards and tokens.
+* Added Wilds of Eldraine: Enchanting Tales set cards.
+
 # Version 3.187 (September 19, 2023)
 
 **Fixed bugs:**
