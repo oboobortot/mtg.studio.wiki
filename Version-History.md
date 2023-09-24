@@ -1,8 +1,6 @@
-# Version 3.188 (pending)
+# Version 3.189 (pending)
 
 **Changes in database:**
-* Added Wilds of Eldraine set cards and tokens.
-* Added Wilds of Eldraine Commander set cards and tokens.
-* Added Wilds of Eldraine: Enchanting Tales set cards.
+* Adding Art Series for the last 9 sets.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
