@@ -1,5 +1,22 @@
 # Currently we support:
 
+WOE - Wilds of Eldraine (2023-09-08)
+ - Alternate Art Borderless Cards
+ - Art Series
+ - Borderless Planeswalkers
+ - Buy a Box
+ - Extended Art
+ - Japanese Promo Tokens
+ - Jumpstart Cards
+ - Promo Cards
+ - Showcase Cards
+ - Tokens
+
+WOT - Wilds of Eldraine: Enchanting Tales (2023-09-08)
+
+WOC - Wilds of Eldraine Commander (2023-09-08)
+ - Tokens
+
 CMM - Commander Masters (2023-08-04)
  - Art Series
  - Borderless Cards
