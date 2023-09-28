@@ -6,5 +6,6 @@
 * Added Dominaria United Art Series cards.
 * Added Streets of New Capenna Art Series cards.
 * Added Kamigawa: Neon Dynasty Art Series cards.
+* Added Innistrad: Crimson Vow Art Series cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
