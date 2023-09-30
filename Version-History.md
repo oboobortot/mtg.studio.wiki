@@ -8,5 +8,6 @@
 * Added Kamigawa: Neon Dynasty Art Series cards.
 * Added Innistrad: Crimson Vow Art Series cards.
 * Added Innistrad: Midnight Hunt Art Series cards.
+* Added 14 new Secret Lair Drop/Universes Within cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
