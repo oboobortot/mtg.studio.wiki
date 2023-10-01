@@ -8,10 +8,13 @@
 * Added Kamigawa: Neon Dynasty Art Series cards.
 * Added Innistrad: Crimson Vow Art Series cards.
 * Added Innistrad: Midnight Hunt Art Series cards.
+* Added Strixhaven: School of Mages Art Series cards.
 * Added 14 new Secret Lair Drop/Universes Within cards.
 * Added Explorer Anthology 1 set cards.
 * Added Explorer Anthology 2 set cards.
 * Added Explorer Anthology 3 set cards.
 * Added Mystery Booster Playtest Cards 2021 cards.
+* Added Mystery Booster Retail Edition Foils cards.
+* Added Vintage Champtionship 2003-2022 cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
