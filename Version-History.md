@@ -12,5 +12,6 @@
 * Added Explorer Anthology 1 set cards.
 * Added Explorer Anthology 2 set cards.
 * Added Explorer Anthology 3 set cards.
+* Added Mystery Booster Playtest Cards 2021 cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
