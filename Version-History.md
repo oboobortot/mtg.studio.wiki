@@ -19,5 +19,6 @@
 * Added Kaldheim Minigames cards.
 * Added Strixhaven: School of Mages Minigames cards.
 * Added Modern Horizons 2 Minigames cards.
+* Added Innistrad: Midnight Hunt Minigames cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
