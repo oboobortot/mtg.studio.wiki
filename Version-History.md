@@ -22,5 +22,6 @@
 * Added Innistrad: Midnight Hunt Minigames cards.
 * Added Innistrad: Crimson Vow Minigames cards.
 * Added Kamigawa: Neon Dynasty Minigames cards.
+* Added Streets of New Capenna Minigames cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
