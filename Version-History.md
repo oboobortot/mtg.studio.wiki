@@ -24,5 +24,6 @@
 * Added Kamigawa: Neon Dynasty Minigames cards.
 * Added Streets of New Capenna Minigames cards.
 * Added Commander Legends: Battle for Baldur's Gate Minigames cards.
+* Added Dominaria United Minigames cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
