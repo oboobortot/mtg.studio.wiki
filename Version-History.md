@@ -36,5 +36,6 @@
 * Added Alchemy: New Capenna cards.
 * Added Alchemy: Dominaria cards.
 * Added Alchemy: The Brothers' War cards.
+* Added Alchemy: Phyrexia cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
