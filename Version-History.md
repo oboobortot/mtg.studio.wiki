@@ -28,7 +28,7 @@
 * Added The Brothers' War Minigames cards.
 * Added Phyrexia: All Will Be One Minigames cards.
 * Added Kaldheim Substitute cards.
-* Strixhaven: School of Mages Substitute cards.
-* Innistrad: Crimson Vow Substitute cards.
+* Added Strixhaven: School of Mages Substitute cards.
+* Added Innistrad: Crimson Vow Substitute cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
