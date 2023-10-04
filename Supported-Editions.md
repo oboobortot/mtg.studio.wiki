@@ -31,6 +31,8 @@ CMM - Commander Masters (2023-08-04)
 
 HA7 - Historic Anthology 7 (2023-07-18)
 
+EA3 - Explorer Anthology 3 (2023-07-18)
+
 LTR - The Lord of the Rings: Tales of Middle-earth (2023-06-23) (MTGO Support)
  - Alternate Art Borderless Cards
  - Art Series
@@ -62,6 +64,7 @@ MAT - March of the Machine: The Aftermath (2023-05-12) (MTGO Support)
 
 MOM - March of the Machine (2023-04-21) (MTGO Support)
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
@@ -69,6 +72,7 @@ MOM - March of the Machine (2023-04-21) (MTGO Support)
  - March of the Machine Promo Cards
  - March of the Machine Tokens
  - Showcase Cards
+ - Substitute Cards
 
 MOC - March of the Machine Commander (2023-04-21) (MTGO Support)
  - March of the Machine Commander Tokens
@@ -86,6 +90,7 @@ SIS - Shadows of the Past (2023-03-21)
 SIR - Shadows over Innistrad Remastered (2023-03-21)
 
 ONE - Phyrexia: All Will Be One (2023-02-10) (MTGO Support)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
  - Art Series
  - Borderless Planeswalkers
@@ -110,6 +115,8 @@ DMR - Dominaria Remastered (2023-01-13)
  - Dominaria Remastered Tokens
  - Old-Frame Bonus Cards
 
+EA2 - Explorer Anthology 2 (2022-12-13)
+
 J22 - Jumpstart 2022 (2022-12-02)
  - Jumpstart 2022 Front Cards
  - Jumpstart 2022 Promos
@@ -123,12 +130,16 @@ SCD - Starter Commander Decks (2022-12-02) (MTGO Support)
  - 30th Anniversary Play Promo Cards
 
 BRO - The Brothers' War (2022-11-18) (MTGO Support)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
  - Jumpstart Cards
  - Jumpstart Front Cards
+ - Substitute Cards
+ - The Brothers' War Minigames
  - The Brothers' War Promos
  - The Brothers' War Tokens
 
@@ -158,9 +169,12 @@ PRCQ - Regional Championship Qualifiers (2022-10-01)
  - Borderless Planeswalkers 2022
 
 DMU - Dominaria United (2022-09-09) (MTGO Support)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Buy a Box
+ - Dominaria United Minigames
  - Dominaria United Promos
  - Dominaria United Tokens
  - Extended Art
@@ -178,6 +192,8 @@ DMC - Dominaria United Commander (2022-09-09) (MTGO Support)
  - Set Booster Cards
 
 HA6 - Historic Anthology 6 (2022-07-28)
+
+EA1 - Explorer Anthology 1 (2022-07-28)
 
 SCH - Store Championships (2022-07-09)
 
@@ -197,6 +213,7 @@ CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Commander Decks
+ - Commander Legends: Battle for Baldur's Gate Minigames
  - Commander Legends: Battle for Baldur's Gate Promos
  - Commander Legends: Battle for Baldur's Gate Tokens
  - Etched Foil-Only Cards
@@ -205,7 +222,9 @@ CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Showcase Cards
 
 SNC - Streets of New Capenna (2022-04-29)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Boxtoppers
  - Buy a Box
@@ -213,6 +232,7 @@ SNC - Streets of New Capenna (2022-04-29)
  - Extended Art
  - Gilded Foil Cards
  - Showcase Cards
+ - Streets of New Capenna Minigames
  - Streets of New Capenna Promos
  - Streets of New Capenna Southeast Asia Tokens
  - Streets of New Capenna Tokens
@@ -227,15 +247,19 @@ NCC - Streets of New Capenna Commander (2022-04-29) (MTGO Support)
 GDY - Game Day Promos (2022-04-08)
 
 NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Buy a Box
  - Etched Foil-Only Cards
  - Extended Art
+ - Kamigawa: Neon Dynasty Minigames
  - Kamigawa: Neon Dynasty Promos
  - Kamigawa: Neon Dynasty Tokens
  - Neon Ink
  - Showcase Cards
+ - Substitute Cards
 
 NEC - Kamigawa: Neon Dynasty Commander (2022-02-18) (MTGO Support)
  - Kamigawa: Neon Dynasty Commander Tokens
@@ -255,9 +279,11 @@ VOW - Innistrad: Crimson Vow (2021-11-19) (MTGO Support)
  - Dracula Series
  - Extended Art
  - Innistrad: Crimson Vow Art Series
+ - Innistrad: Crimson Vow Minigames
  - Innistrad: Crimson Vow Promos
  - Innistrad: Crimson Vow Tokens
  - Showcase Cards
+ - Substitute Cards
 
 VOC - Innistrad: Crimson Vow Commander (2021-11-19) (MTGO Support)
  - Innistrad: Crimson Vow Commander Display Commanders
@@ -274,10 +300,12 @@ UNF - Unfinity (2021-10-07)
 
 MID - Innistrad: Midnight Hunt (2021-09-24) (MTGO Support)
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
  - Innistrad: Midnight Hunt Card Variation
+ - Innistrad: Midnight Hunt Minigames
  - Innistrad: Midnight Hunt Promos
  - Innistrad: Midnight Hunt Tokens
  - Lands
@@ -313,6 +341,7 @@ MH2 - Modern Horizons 2 (2021-06-01) (MTGO Support)
  - Buy a Box
  - Extended Art
  - Modern Horizons 2 Art Seies
+ - Modern Horizons 2 Minigames
  - Modern Horizons 2 Promos
  - Modern Horizons 2 Tokens
  - Old-Frame Bonus Cards
@@ -323,11 +352,14 @@ HA5 - Historic Anthology 5 (2021-05-27)
 
 STX - Strixhaven: School of Mages (2021-04-23) (MTGO Support)
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
  - Strixhaven: School of Mages Promos
  - Strixhaven: School of Mages Tokens
+ - Strixheaven: School of Mages Minigames
+ - Substitute Cards
 
 STA - Strixhaven Mystical Archive (2021-04-23) (MTGO Support)
 
@@ -348,9 +380,11 @@ KHM - Kaldheim (2021-02-05) (MTGO Support)
  - Buy a Box
  - Extended Art
  - Kaldheim Art Series
+ - Kaldheim Minigames
  - Kaldheim Promos
  - Kaldheim Tokens
  - Showcase Cards
+ - Substitute Cards
  - Theme Booster Cards
 
 KHC - Kaldheim Commander (2021-02-05) (MTGO Support)
@@ -381,11 +415,11 @@ ZNR - Zendikar Rising (2020-09-02) (MTGO Support)
  - Buy a Box
  - Extended Art
  - Showcase Cards
+ - Substitute Cards
  - Zendikar Rising Art Series
  - Zendikar Rising Card Variation
  - Zendikar Rising Minigames
  - Zendikar Rising Promos
- - Zendikar Rising Substitution Cards
  - Zendikar Rising Tokens
 
 CC1 - Commander Collection: Green (2020-09-01) (MTGO Support)
@@ -561,7 +595,9 @@ GN2 - Game Night 2019 (2019-11-15) (MTGO Support)
  - Game Night 2019 Tokens
 
 MB1 - Mystery Booster (2019-11-07)
- - Mystic Booster Playtest Cards
+ - Mystery Booster Retail Edition Foils
+ - Mystic Booster Playtest Cards 2019
+ - Mystic Booster Playtest Cards 2021
 
 PTG - Ponies: The Galloping (2019-10-22)
 
@@ -1214,6 +1250,28 @@ SC - Scourge (2003-05-17) (MTGO Support)
 
 LE - Legions (2003-02-03) (MTGO Support)
  - Legions Promos
+
+OVNT - Vintage Championship (2003-01-01)
+ - Vintage Championship 2003
+ - Vintage Championship 2004
+ - Vintage Championship 2005
+ - Vintage Championship 2006
+ - Vintage Championship 2007
+ - Vintage Championship 2008
+ - Vintage Championship 2009
+ - Vintage Championship 2010
+ - Vintage Championship 2011
+ - Vintage Championship 2012
+ - Vintage Championship 2013
+ - Vintage Championship 2014
+ - Vintage Championship 2015
+ - Vintage Championship 2016
+ - Vintage Championship 2017
+ - Vintage Championship 2018
+ - Vintage Championship 2019
+ - Vintage Championship 2020
+ - Vintage Championship 2021
+ - Vintage Championship 2022
 
 ON - Onslaught (2002-10-07) (MTGO Support)
  - Onslaught Promos
