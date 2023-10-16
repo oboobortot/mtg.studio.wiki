@@ -1,5 +1,13 @@
 # Currently we support:
 
+WHO - Doctor Who (2023-10-13)
+ - Display Commanders
+ - Extended Art
+ - Planar Cards
+ - Promo Cards
+ - Surge Foils
+ - Tardis Showcases
+
 WOE - Wilds of Eldraine (2023-09-08)
  - Alternate Art Borderless Cards
  - Art Series
