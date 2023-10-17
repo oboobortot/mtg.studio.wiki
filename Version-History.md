@@ -6,6 +6,5 @@
 * Added From Cute to Brute cards.
 * Added Innistrad: Midnight Hunt substitute cards.
 * Added Alchemy: Wilds of Eldraine cards.
-* Added The Lost Caverns of Ixalan cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
