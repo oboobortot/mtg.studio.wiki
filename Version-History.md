@@ -3,5 +3,6 @@
 **Changes in database:**
 * Added Doctor Who tokens.
 * Added Innistrad: Midnight Hunt substitute cards.
+* Added Alchemy: Wilds of Eldraine cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
