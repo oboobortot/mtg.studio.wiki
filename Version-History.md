@@ -3,6 +3,7 @@
 **Changes in database:**
 * Added Doctor Who tokens.
 * Added Angels: They're Just Like Us but Cooler and with Wings cards.
+* Added From Cute to Brute cards.
 * Added Innistrad: Midnight Hunt substitute cards.
 * Added Alchemy: Wilds of Eldraine cards.
 
