@@ -67,7 +67,7 @@ I am making the new set addition as automated as possible but yet it is not a pr
 
 * We manually update the Banned and Restricted rules. We also keep information if the card is Legal or has a Legal reprint
 * We manually add new game formats
-* The process for automated updating legality cache takes 10 minutes performing ~68'400'000 operations.
+* The process for automated updating legality cache takes 10 minutes performing ~76'565'753 operations.
 * We add manually Card of the Day details
 * We add manually Release Notes for cards
 * We add manually Lexicon for cards
