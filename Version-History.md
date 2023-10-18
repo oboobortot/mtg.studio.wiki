@@ -8,5 +8,6 @@
 * Added Alchemy: Wilds of Eldraine cards.
 * Added The List (Unfinity Foil Edition) cards.
 * Added Modern Horizons 1 Timeshifts cards.
+* Added 2000 card notes from Decked Drafter.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
