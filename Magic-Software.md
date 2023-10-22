@@ -13,6 +13,7 @@ Here is an unordered list of what I have found so far.
 * Magic the Gatherting Puzzle Quest - https://magic-the-gathering-puzzle-quest.fileplanet.com/apk
 * Manalink 3.0 - https://www.slightlymagic.net/forum/viewforum.php?f=25
 * Mindless Automation - http://mindless.sourceforge.net
+* MTGATracker - https://www.softpedia.com/get/Gaming-Related/MTGATracker.shtml
 * MTG Arena - https://magic.wizards.com/en/mtgarena?source=MX_Nav2020
 * MTG Cards Info - https://mtg-cards-info.fileplanet.com/apk
 * MTG Companion - https://magic.wizards.com/en/products/companion-app
