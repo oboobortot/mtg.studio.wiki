@@ -10,19 +10,26 @@ Here is an unordered list of what I have found so far.
 * Magic Album - https://www.slightlymagic.net/forum/viewforum.php?f=32
 * Magic Collection Manager - http://sourceforge.net/projects/magiccollection
 * Magic Set Editor - http://magicseteditor.sourceforge.net
+* Magic the Gatherting Puzzle Quest - https://magic-the-gathering-puzzle-quest.fileplanet.com/apk
 * Manalink 3.0 - https://www.slightlymagic.net/forum/viewforum.php?f=25
 * Mindless Automation - http://mindless.sourceforge.net
 * MTG Arena - https://magic.wizards.com/en/mtgarena?source=MX_Nav2020
+* MTG Cards Info - https://mtg-cards-info.fileplanet.com/apk
 * MTG Companion - https://magic.wizards.com/en/products/companion-app
 * MTG Deck Builder - http://www.mtgvault.com
+* MTG Familiar - https://mtg-familiar.fileplanet.com/apk
 * MTG Forge - https://www.slightlymagic.net/forum/viewforum.php?f=26
 * MTG Online - https://magic.wizards.com/en/mtgo
+* MTG Scanner - https://mtg-scanner.fileplanet.com/apk
+* MTG Unofficial - https://mtg-unofficial.fileplanet.com/apk
+* MTG Wishlist - https://mtg-wishlist.fileplanet.com/apk
+* MTGWarehouse - https://mtgwarehouse.fileplanet.com/apk
 * MyMtgCards.com - mymtgcards.com
 * Nate's Draft Simulator - http://www.n4te.com/dev/games/mtgo/draft
 * Nate's Magic Calculator - http://www.n4te.com/dev/games/mtgo/calc/index.php
-* XMage - https://www.slightlymagic.net/forum/viewforum.php?f=70
 * Wagic the Homebrew - http://wololo.net/wagic
 * What's in Standard - https://whatsinstandard.com
+* XMage - https://www.slightlymagic.net/forum/viewforum.php?f=70
 
 # 💀 Discontinued or Abandonware
 * Apprentice - http://www.magic-league.com/download/apprentice.php (discontinued)
