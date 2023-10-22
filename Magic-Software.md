@@ -20,6 +20,7 @@ Here is an unordered list of what I have found so far.
 * MTG Deck Builder - http://www.mtgvault.com
 * MTG Familiar - https://mtg-familiar.fileplanet.com/apk
 * MTG Forge - https://www.slightlymagic.net/forum/viewforum.php?f=26
+* MTG News - https://github.com/djpiper28/MTG-News-App
 * MTG Online - https://magic.wizards.com/en/mtgo
 * MTG Scanner - https://mtg-scanner.fileplanet.com/apk
 * MTG Unofficial - https://mtg-unofficial.fileplanet.com/apk
@@ -82,6 +83,7 @@ Here is an unordered list of what I have found so far.
 * Shandalar - https://www.slightlymagic.net/forum/viewforum.php?f=76 (discontinued)
 * The Magic Analyst - http://www.gmks.com/MAGIC/Analyst.html (discontinued)
 * Virtual Play Table - http://www.virtualplaytable.com (discontinued)
+* MTG Count - https://winapps.lisisoft.com/win-apps/101726-mtg-count.html (discontinued)
 
 # 🛒 Online Stores
 * [TCG Player](https://www.tcgplayer.com)
