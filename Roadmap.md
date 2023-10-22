@@ -170,6 +170,5 @@ Likely the roadmap will be
   * Support for Day/Night theme - new feature. ✅ DONE
   * Legend - likely not needed 🚫
   * Messages - ➕ to be migrates
-  * Card Art Validator - dropped feature 🚫
 
 In case you have ideas please submit at https://github.com/gaddlord/mtg.studio/issues
