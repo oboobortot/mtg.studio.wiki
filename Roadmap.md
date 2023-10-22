@@ -129,4 +129,47 @@ We will be able to ship the same experience for all OS and platforms - Web, Wind
 10. Version 3 comes with a few hundred premade decks. We decided to not ship those any more since they are mostly obsolete. 🚫
 11. Installer on Windows will ask less questions and be smaller in size. ✔️ DONE
 
+Likely the roadmap will be
+
+* Collection Editing
+** Sorting/Visibility of Columns/Order of Columns/Freezed Columns/Advanced Filters - 🚧 work in progress
+** Card Art - ✔️ DONE
+** Import collection from *.collection file - 🚧 work in progress
+** Import collection from CSV - ➕ to be added
+** Batch Update multiple collection cards - ➕ to be added
+** Support for Multiple collections -➕ to be added
+** Import collection from Third Party files - ➕ to be added
+** Missing Set Cards report - ➕ to be added
+** Card Quantities report report - ➕ to be added
+
+* Prices
+** Support for TCG Prices -  ✔️ DONE
+** Prices in local currency - ➕ to be added
+
+* Deck Editing Relates
+** Support for deck editing - ➕ to be added
+** Deck Legality - ➕ to be added
+** Deck Statistics - ➕ to be added
+** Third Party decks management
+** Starting Hand
+** Rules -  ✔️ DONE
+** Oracle Rules -  ✔️ DONE
+** Abilities -  ✔️ DONE
+** Combos -  ✔️ DONE
+** Lexicon -  ✔️ DONE
+** Release Notes -  ✔️ DONE
+** Card of the Day -  ✔️ DONE
+** Drafter Notes -  ✔️ DONE
+** Deck Registration Sheet report - ➕ to be added
+** Deck Availability report report - ➕ to be added
+** Combos from Collection report - ➕ to be added
+
+* Other Features
+** Crashalytics - ➕ to be added
+** Registration checks - ➕ to be added
+** Support for Day/Night theme - new feature. ✔️ DONE
+** Legend - likely not needed 🚫
+** Messages - ➕ to be migrates
+** Card Art Validator - dropped feature 🚫
+
 In case you have ideas please submit at https://github.com/gaddlord/mtg.studio/issues
