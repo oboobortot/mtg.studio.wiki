@@ -28,12 +28,12 @@ Version 4 is a complete rewrite and here is how it compares:
 ## Supported Devices
 Version 3 - Windows PC/laptop
 
-Version 4 - Any PC/laptop, mobile phone, tablet, web browser capable device such as smart TV. ✔️ DONE
+Version 4 - Any PC/laptop, mobile phone, tablet, web browser capable device such as smart TV. ✅ DONE
 
 ## Installation Size
 Version 3 - 49 MB
 
-Version 4 - 15 MB ✔️ DONE
+Version 4 - 15 MB ✅ DONE
 
 ## Operating System
 Version 3 - 32-bit. Version 3 - runs only on Windows.
@@ -44,42 +44,42 @@ Version 4 - 64-bit. Version 4 it is simultaneously a desktop, mobile and web app
 * Mac OS (x64 and Apple Silicon) shipped as installable DMG and ZIP
 * Android - shipped as APK and through Play Store
 * iOS - shipped as IPA and through Apple Store
-* in Firefox, Chrome, Opera and Edge. ✔️ DONE
+* in Firefox, Chrome, Opera and Edge. ✅ DONE
 
 ## CPU/GPU
 Version 3 - uses only CPU
 
-Version 4 - runs mostly on GPU both occupying on average 6-8% ✔️ DONE
+Version 4 - runs mostly on GPU both occupying on average 6-8% ✅ DONE
 
 ## Memory Consumption
 Version 3 - 273 MB
 
-Version 4 - 480 MB ✔️ DONE
+Version 4 - 480 MB ✅ DONE
 
 ## Time to Start
 Version 3 - 23 seconds
 
-Version 4 - 1/2 second (measured on Dell Precision 9440 i7) ✔️ DONE
+Version 4 - 1/2 second (measured on Dell Precision 9440 i7) ✅ DONE
 
 ## Themes
 Version 3 - no support for themes
 
-Version 4 - comes with both Day and Night themes ✔️ DONE
+Version 4 - comes with both Day and Night themes ✅ DONE
 
 ## UX
 Version 3 - uses "old school" Windows 2000 theme with menus, toolbars and grids.
 
-Version 4 - uses modern adaptive design build with Material Design. ✔️ DONE
+Version 4 - uses modern adaptive design build with Material Design. ✅ DONE
 
 ## Collection
 In version 3 the collection file is stored as a local file on disk (mtgstudio.collection).
 
-In version 4 the collection is stored online and available from any device. In version 4 we will have even more columns to display. ✔️ DONE
+In version 4 the collection is stored online and available from any device. In version 4 we will have even more columns to display. ✅ DONE
 
 ## Card Art
 Version 3 - allows you to fetch cards from various online places or use cached images on disk.
 
-Version 4 - fetches all card art images from Internet. No Validate Card Art tool will be present or needed. ✔️ DONE
+Version 4 - fetches all card art images from Internet. No Validate Card Art tool will be present or needed. ✅ DONE
 
 ## Version 4.0 has tons of new features planned:
 - support for multiple collection
@@ -87,28 +87,28 @@ Version 4 - fetches all card art images from Internet. No Validate Card Art tool
 - audit log of all activities
 - ability to exchange cards free of any charge with other players
 - alerts for market moves on watched cards
-- tradelists - both public and friends only ✔️ DONE
-- wishlist in collection and deck ✔️ DONE
+- tradelists - both public and friends only ✅ DONE
+- wishlist in collection and deck ✅ DONE
 - speed entry of cards to collection
 - add whole set to collection
 - thumbnail view of cards
 - allow sharing of decks online and browse other players' decks
 - new videos/tuts available immediately from MTG Studio start screen
 - change the one-time lifetime license to a monthly subscription based service. Change the payments provider from Digital River to Stripe
-- completely rework Prices to allow most up to date and accurate prices ✔️ DONE
+- completely rework Prices to allow most up to date and accurate prices ✅ DONE
 - Collection Report with card prices
 - automatically calculated deck price
 
 
 ## Migrate all third party MTG Studio tools to GitHub
 
-    1.1. Migrate UserVoice suggestions to GitHub issues with [enhancement](https://github.com/gaddlord/mtg.studio/labels/enhancement), [feature](https://github.com/gaddlord/mtg.studio/labels/feature) tags - ✔️ DONE
+    1.1. Migrate UserVoice suggestions to GitHub issues with [enhancement](https://github.com/gaddlord/mtg.studio/labels/enhancement), [feature](https://github.com/gaddlord/mtg.studio/labels/feature) tags - ✅ DONE
 
-    1.2. Migrate MediaWiki wiki pages to GitHub wiki - ✔️ DONE
+    1.2. Migrate MediaWiki wiki pages to GitHub wiki - ✅ DONE
 
-    1.3. Migrate our phpBB forum to GitHub issues with [enhancement](https://github.com/gaddlord/mtg.studio/labels/enhancement), [feature](https://github.com/gaddlord/mtg.studio/labels/feature), [bug](https://github.com/gaddlord/mtg.studio/labels/bug) - ✔️ DONE
+    1.3. Migrate our phpBB forum to GitHub issues with [enhancement](https://github.com/gaddlord/mtg.studio/labels/enhancement), [feature](https://github.com/gaddlord/mtg.studio/labels/feature), [bug](https://github.com/gaddlord/mtg.studio/labels/bug) - ✅ DONE
 
-    1.4. Migrate our Azure DevOps suggestions to GitHub to GitHub issues with [enhancement](https://github.com/gaddlord/mtg.studio/labels/enhancement), [feature](https://github.com/gaddlord/mtg.studio/labels/feature), [bug](https://github.com/gaddlord/mtg.studio/labels/bug) - ✔️ DONE
+    1.4. Migrate our Azure DevOps suggestions to GitHub to GitHub issues with [enhancement](https://github.com/gaddlord/mtg.studio/labels/enhancement), [feature](https://github.com/gaddlord/mtg.studio/labels/feature), [bug](https://github.com/gaddlord/mtg.studio/labels/bug) - ✅ DONE
 
 2. Perform 50 interviews of most active MTG Studio uses to collect feedback on needed features - 🚧 work in progress
 In case you are interested to jump on a short Zoom call with Gad D Lord send an email to gad@mtg.studio and we will arrange a suitable slot in your time zone.
@@ -122,18 +122,18 @@ We will be able to ship the same experience for all OS and platforms - Web, Wind
 3. Filter bar - won't be needed 🚫
 4. Simultaneous editing of multiple decks - we would have a drop down to select the deck instead.
 5. Decks saved on disk - instead the decks will be saved in the cloud and accessible from any device. You would be still able to import/export decks.
-6. Collection saved on disk, backup collection - the collection will be stored in the cloud. You can still import/export collections. ✔️ DONE
+6. Collection saved on disk, backup collection - the collection will be stored in the cloud. You can still import/export collections. ✅ DONE
 7. Card art from disk - call card art will be available from the cloud and won't be cached locally. 🚫
 8. Card Pool, Collection - instead of those being 2 separate things we would have a single grid with ability to switch on/off Card Pool | Collection mode. 🚧 work in progress
 9. Splash screen - there won't be a splash screen since the v4 loads in record time (below a second) 🚫
 10. Version 3 comes with a few hundred premade decks. We decided to not ship those any more since they are mostly obsolete. 🚫
-11. Installer on Windows will ask less questions and be smaller in size. ✔️ DONE
+11. Installer on Windows will ask less questions and be smaller in size. ✅ DONE
 
 Likely the roadmap will be
 
 * Collection Editing
   * Sorting/Visibility of Columns/Order of Columns/Freezed Columns/Advanced Filters - 🚧 work in progress
-  * Card Art - ✔️ DONE
+  * Card Art - ✅ DONE
   * Import collection from *.collection file - 🚧 work in progress
   * Import collection from CSV - ➕ to be added
   * Batch Update multiple collection cards - ➕ to be added
@@ -143,7 +143,7 @@ Likely the roadmap will be
   * Card Quantities report report - ➕ to be added
 
 * Prices
-  * Support for TCG Prices -  ✔️ DONE
+  * Support for TCG Prices -  ✅ DONE
   * Prices in local currency - ➕ to be added
 
 * Deck Editing Relates
@@ -152,14 +152,14 @@ Likely the roadmap will be
   * Deck Statistics - ➕ to be added
   * Third Party decks management
   * Starting Hand
-  * Rules -  ✔️ DONE
-  * Oracle Rules -  ✔️ DONE
-  * Abilities -  ✔️ DONE
-  * Combos -  ✔️ DONE
-  * Lexicon -  ✔️ DONE
-  * Release Notes -  ✔️ DONE
-  * Card of the Day -  ✔️ DONE
-  * Drafter Notes -  ✔️ DONE
+  * Rules -  ✅ DONE
+  * Oracle Rules -  ✅ DONE
+  * Abilities -  ✅ DONE
+  * Combos -  ✅ DONE
+  * Lexicon -  ✅ DONE
+  * Release Notes -  ✅ DONE
+  * Card of the Day -  ✅ DONE
+  * Drafter Notes -  ✅ DONE
   * Deck Registration Sheet report - ➕ to be added
   * Deck Availability report report - ➕ to be added
   * Combos from Collection report - ➕ to be added
@@ -167,7 +167,7 @@ Likely the roadmap will be
 * Other Features
   * Crashalytics - ➕ to be added
   * Registration checks - ➕ to be added
-  * Support for Day/Night theme - new feature. ✔️ DONE
+  * Support for Day/Night theme - new feature. ✅ DONE
   * Legend - likely not needed 🚫
   * Messages - ➕ to be migrates
   * Card Art Validator - dropped feature 🚫
