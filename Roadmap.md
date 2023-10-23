@@ -163,6 +163,7 @@ Likely the roadmap will be
   * Deck Registration Sheet report - ➕ to be added
   * Deck Availability report report - ➕ to be added
   * Combos from Collection report - ➕ to be added
+  * Print Proxies  - ➕ to be added
 
 * Other Features
   * Crashalytics - ➕ to be added
