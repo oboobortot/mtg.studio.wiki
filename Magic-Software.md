@@ -5,6 +5,7 @@ Here is an unordered list of what I have found so far.
 
 # 🌼 Still Active
 * Cockatrice - https://cockatrice.github.io
+* Delver Lens - https://www.delverlab.com
 * Generic Collectible Card Game - http://gccg.sourceforge.net
 * Magarena - https://www.slightlymagic.net/forum/viewforum.php?f=82
 * Magic Album - https://www.slightlymagic.net/forum/viewforum.php?f=32
