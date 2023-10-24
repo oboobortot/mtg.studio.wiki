@@ -131,45 +131,62 @@ We will be able to ship the same experience for all OS and platforms - Web, Wind
 
 Likely the roadmap will be
 
-* Collection Editing
-  * Sorting/Visibility of Columns/Order of Columns/Freezed Columns/Advanced Filters - 🚧 work in progress
-  * Card Art - ✅ DONE
-  * Import collection from *.collection file - 🚧 work in progress
-  * Import collection from CSV - ➕ to be added
-  * Batch Update multiple collection cards - ➕ to be added
-  * Support for Multiple collections -➕ to be added
-  * Import collection from Third Party files - ➕ to be added
-  * Missing Set Cards report - ➕ to be added
-  * Card Quantities report report - ➕ to be added
+```mermaid
+gantt
+    title Roadmap for v4
+    dateFormat YYYY-MM-DD
+    axisFormat %m/%d
 
-* Prices
-  * Support for TCG Prices -  ✅ DONE
-  * Prices in local currency - ➕ to be added
+    section v4.0
+    ✅ publish mtg.studio : 2023-08-01, 7d
+    ✅ Web version : 2023-08-01, 7d
+    ✅ Windows version : 2023-12-01, 7d
+    ✅ Mac version : 2023-12-20, 7d
+    ✅ Day/Night theme : 2023-08-01, 7d
+    ✅ Collection - All columns : 2023-10-01, 7d
+    ✅ Card Art : 2023-09-01, 7d
+    ✅ Rules, CotD, Oracle, FAQ, Release Notes, Artists, Combos, Lexicon, Drafter Notes : 2023-08-01, 7d
+    ✅ TCG Prices : 2023-09-01, 7d
+    🚧 Import collection from *.collection file : 2023-11-08, 7d
+    🚧 Sorting/Visibility of Columns/Order of Columns/Freezed Columns : 2023-10-01, 7d
+    ➕ Advanced Filters : 2023-11-01, 7d
+    ➕ Crashalytics : 2023-11-01, 7d
+    ➕ Registration checks : 2023-12-01, 7d
 
-* Deck Editing Relates
-  * Support for deck editing - ➕ to be added
-  * Deck Legality - ➕ to be added
-  * Deck Statistics - ➕ to be added
-  * Third Party decks management
-  * Starting Hand
-  * Rules -  ✅ DONE
-  * Oracle Rules -  ✅ DONE
-  * Abilities -  ✅ DONE
-  * Combos -  ✅ DONE
-  * Lexicon -  ✅ DONE
-  * Release Notes -  ✅ DONE
-  * Card of the Day -  ✅ DONE
-  * Drafter Notes -  ✅ DONE
-  * Deck Registration Sheet report - ➕ to be added
-  * Deck Availability report report - ➕ to be added
-  * Combos from Collection report - ➕ to be added
-  * Print Proxies  - ➕ to be added
 
-* Other Features
-  * Crashalytics - ➕ to be added
-  * Registration checks - ➕ to be added
-  * Support for Day/Night theme - new feature. ✅ DONE
-  * Legend - likely not needed 🚫
-  * Messages - ➕ to be migrates
+    section v4.1 Collection Enhancements
+    ➕ Import collection from CSV : 2024-01-01, 7d
+    ➕ Batch Update multiple collection cards : 2024-01-01, 7d
+    ➕ Support for Multiple collections : 2024-01-01, 7d
+    ➕ Import collection from Third Party files : 2024-01-01, 7d
+    ➕ Missing Set Cards report : 2024-01-01, 7d
+    ➕ Card Quantities report report : 2024-01-01, 7d
+    ➕ Switch to subscriptions : 2024-01-01, 7d
+    ➕ Add Messages : 2024-01-01, 7d
+    ➕ Linux version : 2024-01-01, 7d
+
+   section v4.2 Mobile support
+   ➕ Andorid version : 2024-03-01, 7d
+   ➕ iOS version : 2024-03-01, 7d
+
+    section v4.3 Deck Editor
+    ➕ Support for deck editing : 2024-04-01, 7d
+    ➕ Deck Legality : 2024-04-01, 7d
+    ➕ Deck Statistics : 2024-04-01, 7d
+    ➕ Third Party decks management : 2024-04-01, 7d
+    ➕ Starting Hand : 2024-04-01, 7d
+    ➕ Deck Registration Sheet report : 2024-04-01, 7d
+    ➕ Deck Availability report report : 2024-04-01, 7d
+    ➕ Combos from Collection report : 2024-04-01, 7d
+    ➕ Audit Log : 2024-04-01, 7d
+
+    section v4.4 Proxies
+    ➕ Print Proxies : 2024-07-01, 7d
+
+    section v4.5 Misc
+    ➕ Prices in local currency : 2024-12-01, 14d
+
+
+```
 
 In case you have ideas please submit at https://github.com/gaddlord/mtg.studio/issues
