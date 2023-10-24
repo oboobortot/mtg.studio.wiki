@@ -161,6 +161,7 @@ gantt
     ➕ Import collection from Third Party files : 2024-01-01, 7d
     ➕ Missing Set Cards report : 2024-01-01, 7d
     ➕ Card Quantities report report : 2024-01-01, 7d
+    ➕ Collection w/ Thumbnails : 2024-01-01, 7d
     ➕ Switch to subscriptions : 2024-01-01, 7d
     ➕ Add Messages : 2024-01-01, 7d
     ➕ Linux version : 2024-01-01, 7d
