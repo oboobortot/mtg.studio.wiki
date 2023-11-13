@@ -1,5 +1,21 @@
 # Currently we support:
 
+LCI - The Lost Caverns of Ixalan (2023-11-17) (MTGO Support)
+ - Borderless Cards
+ - Bundle Basics
+ - Extended Art
+ - Neon Ink
+ - Promo Cards
+ - Showcase Cards
+ - Tokens
+
+LCC - Lost Caverns of Ixalan Commander (2023-11-17) (MTGO Support)
+ - Tokens
+
+REX - Jurassic World Collection (2023-11-17) (MTGO Support)
+ - Embossed Foil
+ - Tokens
+
 WHO - Doctor Who (2023-10-13)
  - Display Commanders
  - Extended Art
@@ -7,8 +23,10 @@ WHO - Doctor Who (2023-10-13)
  - Promo Cards
  - Surge Foils
  - Tardis Showcases
+ - Tokens
 
 WOE - Wilds of Eldraine (2023-09-08)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
  - Art Series
  - Borderless Planeswalkers
@@ -24,6 +42,8 @@ WOT - Wilds of Eldraine: Enchanting Tales (2023-09-08)
 
 WOC - Wilds of Eldraine Commander (2023-09-08)
  - Tokens
+
+PAGL - Angels: They're Just Like Us but Cooler and with Wings (2023-08-14)
 
 CMM - Commander Masters (2023-08-04)
  - Art Series
@@ -68,7 +88,10 @@ MAT - March of the Machine: The Aftermath (2023-05-12) (MTGO Support)
  - Halo Foil Cards
  - Jumpstart Front Cards
  - March of the Machine: The Aftermath Promo Cards
+ - Other Cards
  - Showcase Cards
+
+PCTB - From Cute to Brute (2023-05-08)
 
 MOM - March of the Machine (2023-04-21) (MTGO Support)
  - Alternate Art Borderless Cards
@@ -159,6 +182,8 @@ BRR - The Brothers' War Retro Artifacts (2022-11-18) (MTGO Support)
 BOT - Transformers (2022-11-18) (MTGO Support)
  - Shattered Glass Cards
  - Transformers Tokens
+
+SLC - Secret Lair 30th Anniversary Countdown Kit (2022-11-01)
 
 GN3 - Game Night: Free-for-All (2022-10-14)
  - Game Night: Free-for-All Tokens
@@ -411,6 +436,7 @@ CMR - Commander Legends (2020-10-01) (MTGO Support)
  - Extended Art
 
 PLIST - The List (2020-09-26)
+ - Unfinity Foil Edition
 
 ZNC - Zendikar Rising Commander (2020-09-25) (MTGO Support)
  - Zendikar Rising Commander Tokens
@@ -628,6 +654,7 @@ MH1 - Modern Horizons (2019-07-14) (MTGO Support)
  - Modern Horizons Art Series
  - Modern Horizons Promos
  - Modern Horizons Tokens
+ - Timeshift Cards
 
 M20 - Core Set 2020 (2019-07-12) (MTGO Support)
  - Core Set 2020 Promos
@@ -1568,7 +1595,6 @@ PR - Promotional (1996-01-01)
  - Junior Series Promos
  - Junior Super Series
  - Kartefakt Magazine Media Inserts
- - Launch Parties
  - Magic Game Day
  - Magic Scholarship Series Promos
  - Media Inserts
