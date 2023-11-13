@@ -19,7 +19,7 @@ Here is an unordered list of what I have found so far.
 * MTGATracker - https://www.softpedia.com/get/Gaming-Related/MTGATracker.shtml
 * MTG Arena - https://magic.wizards.com/en/mtgarena?source=MX_Nav2020
 * MTG Cards Info - https://mtg-cards-info.fileplanet.com/apk
-* MTG Combos - https://mtgcombos.com
+* MTG Combos - https://mtgcombos.com (has Combos)
 * MTG Companion - https://magic.wizards.com/en/products/companion-app
 * MTG Deck Builder - http://www.mtgvault.com
 * MTG Familiar - https://mtg-familiar.fileplanet.com/apk
@@ -33,8 +33,8 @@ Here is an unordered list of what I have found so far.
 * MyMtgCards.com - mymtgcards.com
 * Nate's Draft Simulator - http://www.n4te.com/dev/games/mtgo/draft
 * Nate's Magic Calculator - http://www.n4te.com/dev/games/mtgo/calc/index.php
-* Wagic the Homebrew - http://wololo.net/wagic
-* What's in Standard - https://whatsinstandard.com
+* Wagic the Homebrew - http://wololo.net/wagic (Multiplayer)
+* What's in Standard - https://whatsinstandard.com (Legality)
 * XMage - https://www.slightlymagic.net/forum/viewforum.php?f=70
 
 # 💀 Discontinued or Abandonware
