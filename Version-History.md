@@ -1,6 +1,6 @@
 # Version 3.193 (pending)
 
 **Changes in database:**
-* Adding more cards.
+* Added 2'500 Mox Diamong combos.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
