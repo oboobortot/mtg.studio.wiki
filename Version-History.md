@@ -1,4 +1,4 @@
-# Version 3.192 (pending)
+# Version 3.193 (pending)
 
 **Changes in database:**
 * Adding more cards.
