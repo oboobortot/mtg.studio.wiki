@@ -1,3 +1,10 @@
+# Version 3.192 (November 13, 2023)
+
+**Changes in database:**
+* Added The Lost Caverns of Ixalan set cards and tokens.
+* Added Lost Caverns of Ixalan Commander set cards and tokens.
+* Added Jurassic World Collection set cards and tokens.
+
 # Version 3.191 (October 22, 2023)
 
 **Changes in database:**
