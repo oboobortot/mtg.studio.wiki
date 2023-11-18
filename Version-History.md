@@ -5,6 +5,7 @@
 * Added The Lord of the Rings: Tales of Middle-earth Alchemy cards.
 * Added The Lord of the Rings: Tales of Middle-earth Map cards.
 * Added all The Lord of the Rings: Tales of Middle-earth Showcase cards.
+* Added all The Lord of the Rings: Tales of Middle-earth Extedned Art cards.
 * Added all The Lord of the Rings: Tales of Middle-earth Front cards.
 * Added all The Lord of the Rings: Tales of Middle-earth promo cards.
 * Added all The Lord of the Rings: Tales of Middle-earth Alternate Art cards.
