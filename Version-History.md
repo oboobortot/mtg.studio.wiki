@@ -2,6 +2,7 @@
 
 **Changes in database:**
 * Added The Lord of the Rings: Tales of Middle-earth Surge Foil tokens.
+* Added The Lord of the Rings: Tales of Middle-earth Front cards.
 * Added 2'500 Mox Diamong combos.
 * Spell checked 24'000+ combos.
 
