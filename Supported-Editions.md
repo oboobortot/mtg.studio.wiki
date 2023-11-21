@@ -9,12 +9,14 @@ LCI - The Lost Caverns of Ixalan (2023-11-17) (MTGO Support)
  - Showcase Cards
  - Tokens
 
-LCC - Lost Caverns of Ixalan Commander (2023-11-17) (MTGO Support)
+LCC - The Lost Caverns of Ixalan Commander (2023-11-17) (MTGO Support)
  - Tokens
 
 REX - Jurassic World Collection (2023-11-17) (MTGO Support)
  - Embossed Foil
  - Tokens
+
+SPG - Special Guests (2023-11-17)
 
 WHO - Doctor Who (2023-10-13)
  - Display Commanders
@@ -62,15 +64,18 @@ HA7 - Historic Anthology 7 (2023-07-18)
 EA3 - Explorer Anthology 3 (2023-07-18)
 
 LTR - The Lord of the Rings: Tales of Middle-earth (2023-06-23) (MTGO Support)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
  - Art Series
  - Buy a Box
  - Extended Art
  - Jumpstart Cards
+ - Map Cards
  - Scene Cards
  - Serialized Cards
  - Showcase Cards
  - Starter Decks
+ - Surge Foil Tokens
  - The Lord of the Rings: Tales of Middle-earth Front Cards
  - The Lord of the Rings: Tales of Middle-earth Promo Cards
  - The Lord of the Rings: Tales of Middle-earth Tokens
@@ -600,7 +605,7 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Showcase: Midnight Hunt
  - Showcase: Neon Dynasty
  - Showcase: Streets of New Capenna
- - Showcase: Strixheaven
+ - Showcase: Strixhaven
  - Showcase: Zendikar Revisited
  - Special Guest: Fiona Staples
  - Special Guest: Jen Bartel
