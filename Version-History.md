@@ -2,9 +2,10 @@
 
 **Changes in database:**
 * Adding Special Guaests set cards.
+* Added The Lost Caverns of Ixalan Substitute cards.
+* Added The Lost Caverns of Ixalan Art Series cards.
 * Added missing [10 Lands from BFZ](../../issues/536)
 * Added missing [Vorinclex, Monstrous Raider from KHM](../../issues/550)
 * Added Kaldheim Alchemy cards.
-* Added The Lost Caverns of Ixalan Substitute cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
