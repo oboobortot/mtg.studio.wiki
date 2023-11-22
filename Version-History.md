@@ -1,6 +1,7 @@
 # Version 3.194 (pending)
 
 **Changes in database:**
+* Added Wizards Play Network 2024 cards.
 * Adding Special Guests set cards.
 * Added The Lost Caverns of Ixalan Substitute cards.
 * Added The Lost Caverns of Ixalan Art Series cards.
