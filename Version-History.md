@@ -1,7 +1,7 @@
 # Version 3.194 (pending)
 
 **Changes in database:**
-* Adding Special Guaests set cards.
+* Adding Special Guests set cards.
 * Added The Lost Caverns of Ixalan Substitute cards.
 * Added The Lost Caverns of Ixalan Art Series cards.
 * Added Doctor Who tokens with collector numbers from 33 to 64.
