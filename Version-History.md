@@ -4,6 +4,7 @@
 * Adding Special Guaests set cards.
 * Added The Lost Caverns of Ixalan Substitute cards.
 * Added The Lost Caverns of Ixalan Art Series cards.
+* Added Doctor Who tokens from 33 to 64.
 * Added missing [10 Lands from BFZ](../../issues/536)
 * Added missing [Vorinclex, Monstrous Raider from KHM](../../issues/550)
 * Added Kaldheim Alchemy cards.
