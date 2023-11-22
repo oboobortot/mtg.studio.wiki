@@ -15,5 +15,6 @@
 * Added "Name Sticker" Goblin to Unfinity.
 * Added 4 missing Arena Beginner Set cards.
 * Added Heroes of the Realm 2021 cards.
+* Added the 2 latest Happy Holidays cards - Chaos Wrap and Seasonal Sequels.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
