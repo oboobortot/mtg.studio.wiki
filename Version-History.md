@@ -11,5 +11,6 @@
 * Added Kaldheim Alchemy cards.
 * Added March of the Machones Japanese Promo tokens with collector numbers from 7..12.
 * Added 8 cards to Wizards Play Network 2023.
+* Added 5 Judge Academy plains to Judge Gift Cards with collector numbers from 6..10.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
