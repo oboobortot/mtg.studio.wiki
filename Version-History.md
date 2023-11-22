@@ -4,10 +4,11 @@
 * Adding Special Guaests set cards.
 * Added The Lost Caverns of Ixalan Substitute cards.
 * Added The Lost Caverns of Ixalan Art Series cards.
-* Added Doctor Who tokens from 33 to 64.
+* Added Doctor Who tokens with collector numbers from 33 to 64.
 * Added MagicFest 2023 cards.
 * Added missing [10 Lands from BFZ](../../issues/536)
 * Added missing [Vorinclex, Monstrous Raider from KHM](../../issues/550)
 * Added Kaldheim Alchemy cards.
+* Added March of the Machones Japanese Promo tokens with collector numbers from 7..12.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
