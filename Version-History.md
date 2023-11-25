@@ -19,5 +19,6 @@
 * Added Heroes of the Realm 2021 cards.
 * Added the 2 latest Happy Holidays cards - Chaos Wrap and Seasonal Sequels.
 * Added 10 additional Doctor Who Tardis cards.
+* Updated Comprehensive Card rules.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
