@@ -4,7 +4,8 @@
 * Added MagicFest 2024 cards.
 * Added Shards of Alara Set Extensions cards.
 * Added Tenth Edition Foil-Only Booster cards.
-* Added Tenth Edition Simplified Chinese Alternate Art cards. 
+* Added Tenth Edition Simplified Chinese Alternate Art cards.
+* Added Year of the Ox cards.
 * Added all cards announced in 3.194.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
