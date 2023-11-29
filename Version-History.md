@@ -7,6 +7,7 @@
 * Added Tenth Edition Simplified Chinese Alternate Art cards.
 * Added Year of the Ox cards.
 * Added 2 Guildpact card variations.
+* Added 3 Odyssey card variations.
 * Added all cards announced in 3.194.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
