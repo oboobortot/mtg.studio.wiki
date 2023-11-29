@@ -9,6 +9,7 @@
 * Added 2 Guildpact card variations.
 * Added 3 Odyssey card variations.
 * Added 3 Invasion Simplified Chinese Alternate Art cards.
+* Added 1 Mirage card variation.
 * Added all cards announced in 3.194.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
