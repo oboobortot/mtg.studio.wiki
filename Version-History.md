@@ -13,6 +13,7 @@
 * Added Jumpstart Alchemy cards.
 * Added Ikoria: Lair of Behemoths Alchemy cards.
 * Added Zendikar Rising Alchemy cards.
+* Added 1 missing Wizards Play Network 2023 promo card.
 * Added all cards announced in 3.194.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
