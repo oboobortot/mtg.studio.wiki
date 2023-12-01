@@ -1,4 +1,4 @@
-# Version 3.195 (pending)
+# Version 3.195 (December 1, 2023)
 
 **Changes in database:**
 * Added MagicFest 2024 cards.
