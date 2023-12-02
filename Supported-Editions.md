@@ -1,6 +1,5 @@
 # Currently we support:
 
-
 LCI - The Lost Caverns of Ixalan (2023-11-17) (MTGO Support)
  - Art Series
  - Borderless Cards
@@ -53,14 +52,14 @@ PAGL - Angels: They're Just Like Us but Cooler and with Wings (2023-08-14)
 CMM - Commander Masters (2023-08-04)
  - Art Series
  - Borderless Cards
- - Commander Masters Promo Cards
- - Commander Masters Tokens
  - Display Commanders
  - Eched Foils
  - Extended Art
  - Profile Cards
+ - Promos
  - Reprints
  - Textured Foil Cards
+ - Tokens
 
 HA7 - Historic Anthology 7 (2023-07-18)
 
@@ -72,16 +71,16 @@ LTR - The Lord of the Rings: Tales of Middle-earth (2023-06-23) (MTGO Support)
  - Art Series
  - Buy a Box
  - Extended Art
+ - Front Cards
  - Jumpstart Cards
  - Map Cards
+ - Promos
  - Scene Cards
  - Serialized Cards
  - Showcase Cards
  - Starter Decks
  - Surge Foil Tokens
- - The Lord of the Rings: Tales of Middle-earth Front Cards
- - The Lord of the Rings: Tales of Middle-earth Promo Cards
- - The Lord of the Rings: Tales of Middle-earth Tokens
+ - Tokens
 
 LTC - Tales of Middle-earth Commander (2023-06-23)
  - Borderless Flavor Cards
@@ -91,7 +90,7 @@ LTC - Tales of Middle-earth Commander (2023-06-23)
  - Holiday Scene Boxes
  - Silverfoil Holiday Cards
  - Surge Foil Box Toppers
- - The Lord of the Rings: Tales of Middle-earth Commander Tokens
+ - Tokens
 
 MAT - March of the Machine: The Aftermath (2023-05-12) (MTGO Support)
  - Buy a Box
@@ -99,8 +98,8 @@ MAT - March of the Machine: The Aftermath (2023-05-12) (MTGO Support)
  - Extended Art
  - Halo Foil Cards
  - Jumpstart Front Cards
- - March of the Machine: The Aftermath Promo Cards
  - Other Cards
+ - Promos
  - Showcase Cards
 
 PCTB - From Cute to Brute (2023-05-08)
@@ -112,21 +111,21 @@ MOM - March of the Machine (2023-04-21) (MTGO Support)
  - Buy a Box
  - Extended Art
  - Jumpstart Cards
- - March of the Machine Promo Cards
- - March of the Machine Tokens
+ - Promos
  - Showcase Cards
  - Substitute Cards
+ - Tokens
 
 MOC - March of the Machine Commander (2023-04-21) (MTGO Support)
- - March of the Machine Commander Tokens
  - Prerelease Promos
+ - Tokens
 
 MUL - Multiverse Legends (2023-04-21)
  - Double Rainbow Foil Serialized
  - Foil Etched Cards
  - Halo Foil Cards
- - Multiverse Legends Tokens
  - Showcase Cards
+ - Tokens
 
 SIS - Shadows of the Past (2023-03-21)
 
@@ -142,35 +141,40 @@ ONE - Phyrexia: All Will Be One (2023-02-10) (MTGO Support)
  - Extended Art
  - Jumpstart Cards
  - Jumpstart Front Cards
+ - Minigames
  - Oilslick Foils
  - Other Cards
- - Phyrexia: All Will be One Minigames
- - Phyrexia: All Will Be One Promo Cards
- - Phyrexia: All Will Be One Tokens
+ - Promos
  - Showcase Cards
+ - Tokens
+
+PL23 - Year of the Rabbit (2023-02-10)
 
 ONC - Phyrexia: All Will Be One Commander (2023-02-03)
- - Phyrexia: All Will Be One Commander Tokens
+ - Tokens
 
 DMR - Dominaria Remastered (2023-01-13)
  - Alternate Art Borderless Cards
- - Dominaria Remastered Promos
- - Dominaria Remastered Tokens
  - Old-Frame Bonus Cards
+ - Promos
+ - Tokens
 
 EA2 - Explorer Anthology 2 (2022-12-13)
 
 J22 - Jumpstart 2022 (2022-12-02)
- - Jumpstart 2022 Front Cards
- - Jumpstart 2022 Promos
+ - Front Cards
+ - Promos
 
 SCD - Starter Commander Decks (2022-12-02) (MTGO Support)
  - Etched Foil-Only Cards
- - Starter Commander Decks Tokens
+ - Tokens
 30A - 30th Anniversary Edition (2022-11-28)
 
- - 30th Anniversary Edition Tokens
- - 30th Anniversary Play Promo Cards
+ - Celebration Tokyo
+ - Etched Foil
+ - History Promos
+ - Promos
+ - Tokens
 
 BRO - The Brothers' War (2022-11-18) (MTGO Support)
  - Alchemy Cards
@@ -181,24 +185,24 @@ BRO - The Brothers' War (2022-11-18) (MTGO Support)
  - Extended Art
  - Jumpstart Cards
  - Jumpstart Front Cards
+ - Minigames
+ - Promos
  - Substitute Cards
- - The Brothers' War Minigames
- - The Brothers' War Promos
- - The Brothers' War Tokens
+ - Tokens
 
 BRC - The Brothers' War Commander (2022-11-18) (MTGO Support)
- - The Brothers' War Commander Tokens
+ - Tokens
 
 BRR - The Brothers' War Retro Artifacts (2022-11-18) (MTGO Support)
 
 BOT - Transformers (2022-11-18) (MTGO Support)
  - Shattered Glass Cards
- - Transformers Tokens
+ - Tokens
 
 SLC - Secret Lair 30th Anniversary Countdown Kit (2022-11-01)
 
 GN3 - Game Night: Free-for-All (2022-10-14)
- - Game Night: Free-for-All Tokens
+ - Tokens
 
 40K - Warhammer 40,000 (2022-10-07)
  - Etched Foil Display Commanders
@@ -206,7 +210,7 @@ GN3 - Game Night: Free-for-All (2022-10-14)
  - Reprints
  - Surge Foil Commanders
  - Surge Foil Display Commanders
- - Warhammer 40,000 Tokens
+ - Tokens
 
 PRCQ - Regional Championship Qualifiers (2022-10-01)
  - Alternate Art Borderless Cards 2022
@@ -219,22 +223,22 @@ DMU - Dominaria United (2022-09-09) (MTGO Support)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
- - Dominaria United Minigames
- - Dominaria United Promos
- - Dominaria United Tokens
  - Extended Art
  - Jumpstart Cards
  - Jumpstart Front Cards
+ - Minigames
+ - Promos
  - Showcase Cards
  - Textured Foil Cards
+ - Tokens
 
 DMC - Dominaria United Commander (2022-09-09) (MTGO Support)
- - Dominaria United Commander Tokens
  - Etched Foil
  - Extended Art
  - Legends Retold
  - Reprints
  - Set Booster Cards
+ - Tokens
 
 HA6 - Historic Anthology 6 (2022-07-28)
 
@@ -245,10 +249,10 @@ SCH - Store Championships (2022-07-09)
 2X2 - Double Masters 2022 (2022-07-08) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
- - Double Masters 2022 Promos
- - Double Masters 2022 Tokens
  - Etched Foil-Only Cards
+ - Promos
  - Textured Foil Cards
+ - Tokens
 
 HBG - Alchemy Horizons: Baldur's Gate (2022-07-07)
 
@@ -258,13 +262,13 @@ CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Commander Decks
- - Commander Legends: Battle for Baldur's Gate Minigames
- - Commander Legends: Battle for Baldur's Gate Promos
- - Commander Legends: Battle for Baldur's Gate Tokens
  - Etched Foil-Only Cards
  - Extended Art
+ - Minigames
  - Other Cards
+ - Promos
  - Showcase Cards
+ - Tokens
 
 SNC - Streets of New Capenna (2022-04-29)
  - Alchemy Cards
@@ -276,20 +280,22 @@ SNC - Streets of New Capenna (2022-04-29)
  - Etched Foil-Only Cards
  - Extended Art
  - Gilded Foil Cards
+ - Minigames
+ - Promos
  - Showcase Cards
- - Streets of New Capenna Minigames
- - Streets of New Capenna Promos
- - Streets of New Capenna Southeast Asia Tokens
- - Streets of New Capenna Tokens
+ - Southeast Asia Tokens
+ - Tokens
 
 NCC - Streets of New Capenna Commander (2022-04-29) (MTGO Support)
  - Display Commanders
  - Extended Art
+ - Promos
  - Reprints
- - Streets of New Capenna Commander Promos
- - Streets of New Capenna Commander Tokens
+ - Tokens
 
 GDY - Game Day Promos (2022-04-08)
+
+PL22 - Year of the Tiger (2022-02-25)
 
 NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
  - Alchemy Cards
@@ -299,100 +305,100 @@ NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
  - Buy a Box
  - Etched Foil-Only Cards
  - Extended Art
- - Kamigawa: Neon Dynasty Minigames
- - Kamigawa: Neon Dynasty Promos
- - Kamigawa: Neon Dynasty Tokens
+ - Minigames
  - Neon Ink
+ - Promos
  - Showcase Cards
  - Substitute Cards
+ - Tokens
 
 NEC - Kamigawa: Neon Dynasty Commander (2022-02-18) (MTGO Support)
- - Kamigawa: Neon Dynasty Commander Tokens
+ - Tokens
 
 DBL - Innistrad: Double Feature (2022-01-28)
- - Innistrad: Double Feature Promos
+ - Promos
 
 CC2 - Commander Collection: Black (2022-01-28)
- - Commander Collection: Black Tokens
+ - Tokens
 
 A22 - Alchemy: Innistrad (2021-12-09)
 
 VOW - Innistrad: Crimson Vow (2021-11-19) (MTGO Support)
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Buy a Box
  - Dracula Series
  - Extended Art
- - Innistrad: Crimson Vow Art Series
- - Innistrad: Crimson Vow Minigames
- - Innistrad: Crimson Vow Promos
- - Innistrad: Crimson Vow Tokens
+ - Minigames
+ - Promos
  - Showcase Cards
  - Substitute Cards
+ - Tokens
 
 VOC - Innistrad: Crimson Vow Commander (2021-11-19) (MTGO Support)
- - Innistrad: Crimson Vow Commander Display Commanders
- - Innistrad: Crimson Vow Commander Tokens
+ - Display Commanders
+ - Tokens
 
 UNF - Unfinity (2021-10-07)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
  - Galaxy Foils
  - Other Cards
+ - Promos
  - Showcase Cards
- - Unfinity Promos
- - Unfinity Sticker Sheets
- - Unfinity Tokens
+ - Sticker Sheets
+ - Tokens
 
 MID - Innistrad: Midnight Hunt (2021-09-24) (MTGO Support)
  - Alternate Art Borderless Cards
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
+ - Card Variations
  - Extended Art
- - Innistrad: Midnight Hunt Card Variation
- - Innistrad: Midnight Hunt Minigames
- - Innistrad: Midnight Hunt Promos
- - Innistrad: Midnight Hunt Tokens
  - Lands
+ - Minigames
+ - Promos
  - Showcase Cards
  - Substitute Cards
+ - Tokens
 
 MIC - Innistrad: Midnight Hunt Commander (2021-09-17) (MTGO Support)
+ - Display Commanders
  - Extended Art
- - Innistrad: Midnight Hunt Commander Display Commanders
- - Innistrad: Midnight Hunt Tokens
+ - Tokens
 
 J21 - Jumpstart: Historic Horizons (2021-08-26)
 
 AFR - Adventures in the Forgotten Realms (2021-07-23) (MTGO Support)
- - Adventures in the Forgotten Realms Art Series
- - Adventures in the Forgotten Realms Minigames
- - Adventures in the Forgotten Realms Promos
- - Adventures in the Forgotten Realms Tokens
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
+ - Minigames
+ - Promos
  - Showcase Cards
+ - Tokens
 
 AFC - Adventures in the Forgotten Realms Commander (2021-07-23) (MTGO Support)
- - Adventure in the Forgotten Realms Commander Display Commanders
- - Adventures in the Forgotten Realms Commander Tokens
+ - Display Commanders
+ - Tokens
 
 MH2 - Modern Horizons 2 (2021-06-01) (MTGO Support)
  - Alchemy Cards
  - Alternate Art Borderless Cards
+ - Art Seies
  - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
- - Modern Horizons 2 Art Seies
- - Modern Horizons 2 Minigames
- - Modern Horizons 2 Promos
- - Modern Horizons 2 Tokens
+ - Minigames
  - Old-Frame Bonus Cards
+ - Promos
  - Showcase Cards
  - Timeshifts
+ - Tokens
 
 HA5 - Historic Anthology 5 (2021-05-27)
 
@@ -402,42 +408,44 @@ STX - Strixhaven: School of Mages (2021-04-23) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
- - Strixhaven: School of Mages Promos
- - Strixhaven: School of Mages Tokens
+ - Promos
  - Strixheaven: School of Mages Minigames
  - Substitute Cards
+ - Tokens
 
 STA - Strixhaven Mystical Archive (2021-04-23) (MTGO Support)
 
 C21 - Commander 2021 (2021-04-23) (MTGO Support)
- - Commander 2021 Display Commanders
- - Commander 2021 Tokens
+ - 2021 Display Commanders
+ - Tokens
 
 TSR - Time Spiral Remastered (2021-03-19) (MTGO Support)
  - Buy a Box
  - Old-Frame Bonus Cards
- - Time Spiral Remastered Tokens
+ - Tokens
 
 HA4 - Historic Anthology 4 (2021-03-11)
 
 KHM - Kaldheim (2021-02-05) (MTGO Support)
  - Alchemy Cards
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
- - Kaldheim Art Series
- - Kaldheim Minigames
- - Kaldheim Promos
- - Kaldheim Tokens
+ - Minigames
  - Other Cards
+ - Promos
  - Set Extensions
  - Showcase Cards
  - Substitute Cards
  - Theme Booster Cards
+ - Tokens
 
 KHC - Kaldheim Commander (2021-02-05) (MTGO Support)
- - Kaldheim Commander Tokens
+ - Tokens
+
+PL21 - Year of the Ox (2021-01-25)
 
 KLR - Kaladesh Remastered (2020-11-12)
  - Buy a Box
@@ -446,31 +454,32 @@ CMR - Commander Legends (2020-10-01) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Commander Decks
- - Commander Legends Promos
- - Commander Legends Tokens
  - Etched Foil-Only Cards
  - Extended Art
+ - Promos
+ - Tokens
 
 PLIST - The List (2020-09-26)
  - Unfinity Foil Edition
 
 ZNC - Zendikar Rising Commander (2020-09-25) (MTGO Support)
- - Zendikar Rising Commander Tokens
+ - Tokens
 
 ZNE - Zendikar Rising Expeditions (2020-09-25) (MTGO Support)
 
 ZNR - Zendikar Rising (2020-09-02) (MTGO Support)
+ - Alchemy
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Planeswalkers
  - Buy a Box
+ - Card Variations
  - Extended Art
+ - Minigames
+ - Promos
  - Showcase Cards
  - Substitute Cards
- - Zendikar Rising Art Series
- - Zendikar Rising Card Variation
- - Zendikar Rising Minigames
- - Zendikar Rising Promos
- - Zendikar Rising Tokens
+ - Tokens
 
 CC1 - Commander Collection: Green (2020-09-01) (MTGO Support)
 
@@ -483,67 +492,69 @@ M21 - Core Set 2021 (2020-08-08) (MTGO Support)
  - Alternate Art
  - Borderless Planeswalkers
  - Buy a Box
- - Core Set 2021 Promos
- - Core Set 2021 Tokens
  - Extended Art
  - Planeswalker Decks
+ - Promos
  - Showcase Cards
+ - Tokens
 
 2XM - Double Masters (2020-08-07) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
- - Double Masters Promos
- - Double Masters Tokens
+ - Promos
+ - Tokens
 
 JMP - Jumpstart (2020-07-17) (MTGO Support)
+ - Alchemy
  - Arena Exclusive
  - Front Cards
- - Jumpstart Promos
+ - Promos
 
 SS3 - Signature Spellbook: Chandra (2020-06-26)
 
 LGS - Love Your LGS (2020-06-05)
+ - 2022 Promos
  - Godzilla Series Monsers 2020 Promos
  - Japan-Exclusive Riceball Promos 2021
- - Love Your LGS 2020 Promos
- - Love Your LGS 2022 Promos
  - Other 2021 Promos
+ - Promos
  - Retro Frame Promos 2021
 
 SLU - Secret Lair: Ultimate Edition (2020-05-29) (MTGO Support)
- - Secret Lair: Ultimate Edition Fetch Lands
- - Secret Lair: Ultimate Edition II Pathways
+ - Fetch Lands
+ - Pathways
 
 HA3 - Historic Anthology 3 (2020-05-21)
 
 IKO - Ikoria: Lair of Behemoths (2020-05-15) (MTGO Support)
+ - Alchemy
  - Borderless Planeswalkers
  - Buy a Box
  - Card Variations
  - Extended Art
  - Godzilla Series Monsters
- - Ikoria: Lair of Behemoths Promos
- - Ikoria: Lair of Behemoths Tokens
+ - Promos
  - Showcase Cards
+ - Tokens
 
 C20 - Commander 2020 (2020-04-24) (MTGO Support)
- - Commander 2020 Tokens
  - Oversized
+ - Tokens
 
 HA2 - Historic Anthology 2 (2020-03-12)
 
 UND - Unsanctioned (2020-02-28) (MTGO Support)
- - Unsanctioned Tokens
+ - Tokens
 
 THB - Theros: Beyond Death (2020-01-24) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Extended Art
  - Planeswalker Decks
+ - Promos
  - Showcase Cards
- - Theros: Beyond Death Promos
- - Theros: Beyond Death Tokens
  - Time Booster Cards
+ - Tokens
 
 SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - A Box of Rocks
@@ -607,7 +618,6 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Restless in Peace
  - Saturday Morning D&D
  - Secret Lair 30th Anniversary Countdown Kit
- - Secret Lair Drop Tokens
  - Secret Lair X Arcane
  - Secret Lair X MSCHF
  - Seeing Visions
@@ -632,6 +642,7 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - The Walking Dead
  - Theros Stargazing Volume I-V
  - Thrilling Tales of the Undead
+ - Tokens
  - Universes Within
  - Valentine's Day
  - Voracious Reader
@@ -645,9 +656,9 @@ GN2 - Game Night 2019 (2019-11-15) (MTGO Support)
  - Tokens
 
 MB1 - Mystery Booster (2019-11-07)
- - Mystery Booster Retail Edition Foils
  - Mystic Booster Playtest Cards 2019
  - Mystic Booster Playtest Cards 2021
+ - Retail Edition Foils
 
 PTG - Ponies: The Galloping (2019-10-22)
 
@@ -655,34 +666,34 @@ ELD - Throne of Eldraine (2019-10-04) (MTGO Support)
  - Borderless Planeswalkers
  - Brawl Decks
  - Buy a Box
+ - Card Variations
  - Extended Art
  - Planeswalker Decks
+ - Promos
  - Showcase Cards
- - Throne of Eldraine Promos
  - Tokens
- - Variation
 
 C19 - Commander 2019 (2019-08-23) (MTGO Support)
- - Commander 2019 Oversized Cards
+ - Oversized Cards
  - Tokens
 
 MH1 - Modern Horizons (2019-07-14) (MTGO Support)
- - Modern Horizons Art Series
- - Modern Horizons Promos
+ - Art Series
+ - Promos
  - Timeshift Cards
  - Tokens
 
 M20 - Core Set 2020 (2019-07-12) (MTGO Support)
- - Core Set 2020 Promos
  - M20 Promo Packs
+ - Promos
  - Tokens
 
 SS2 - Signature Spellbook: Gideon (2019-06-28)
 
 WAR - War of the Spark (2019-05-03) (MTGO Support)
  - Japanese Exclusive-art Planeswalkers
+ - Promos
  - Tokens
- - War of the Spark Promos
 
 WMED - War of the Spark Mythic Edition (2019-05-01)
  - Tokens
@@ -691,17 +702,18 @@ GK2 - Ravnica Allegiance Guild Kit (2019-02-15)
  - Tokens
 
 RNA - Ravnica Allegiance (2019-01-25) (MTGO Support)
- - Ravnica Allegiance Promos
- - Ravnica Allegiance Tokens
- - Ravnica Allegiance Weekend
+ - Promos
+ - Tokens
+ - Weekend
 
 RMED - Ravnica Allegiance Mythic Edition (2019-01-24)
  - Tokens
 
 FEST - MagicFest (2019-01-01)
- - MagicFest 2019
- - MagicFest 2020
- - MagicFest 2023
+ - 2019
+ - 2020
+ - 2023
+ - 2024
 
 UMA - Ultimate Masters (2018-12-07) (MTGO Support)
  - Tokens
@@ -716,29 +728,29 @@ GK1 - Guilds of Ravnica Guild Kit (2018-11-02)
  - Tokens
 
 GRN - Guilds of Ravnica (2018-10-05) (MTGO Support)
- - Guilds of Ravnica Promos
- - Guilds of Ravnica Weekend
+ - Promos
  - Tokens
+ - Weekend
 
 GMED - Guilds of Ravnica Mythic Edition (2018-10-03)
  - Tokens
 
 C18 - Commander 2018 (2018-08-10) (MTGO Support)
- - Commander 2018 Oversized Cards
+ - Oversized Cards
  - Tokens
 
 SS1 - Signature Spellbook: Jace (2018-07-15)
 
 ANA - Arena New Player Experience (2018-07-14)
- - Arena New Player Experience APAC Lands
- - Arena New Player Experience Euro Lands
- - Arena New Player Experience Extras
- - Arena New Player Experience Guay Lands
- - Arena New Player Experience Unhinged Lands
+ - APAC Lands
+ - Euro Lands
+ - Extras
+ - Guay Lands
+ - Unhinged Lands
 
 M19 - Core Set 2019 (2018-07-13) (MTGO Support)
- - Core Set 2019 Promos
- - Core Set 2019 Standard Showdown
+ - Promos
+ - Standard Showdown
  - Tokens
 
 GS1 - Global Series: Jiang Yanggu and Mu Yanling (2018-06-22) (MTGO Support)
@@ -747,11 +759,11 @@ CM2 - Commander Anthology Volume II (2018-06-09)
  - Tokens
 
 BBD - Battlebond (2018-06-08) (MTGO Support)
- - Battlebond Promos
- - Battlebond Tokens
+ - Promos
+ - Tokens
 
 DOM - Dominaria (2018-04-27) (MTGO Support)
- - Dominaria Promos
+ - Promos
  - Tokens
 
 DDU - Elves VS Inventors (2018-04-06)
@@ -760,21 +772,21 @@ A25 - Masters 25 (2018-03-16) (MTGO Support)
  - Tokens
 
 LNY - Lunar New Year (2018-02-16)
- - Lunar New Year Promos 2018
- - Lunar New Year Promos 2021
+ - Promos 2018
+ - Promos 2021
 
 RIX - Rivals of Ixalan (2018-01-19) (MTGO Support)
- - Rivals of Ixalan Promos
+ - Promos
  - Tokens
 
 UST - Unstable (2017-12-08)
+ - Promos
  - Tokens
- - Unstable Promos
 
 V17 - From the Vault: Transform (2017-11-25) (MTGO Support)
 
 E02 - Explorers of Ixalan (2017-11-24)
- - Explorers of Ixalan Tokens
+ - Tokens
 
 IMA - Iconic Masters (2017-11-17) (MTGO Support)
  - Tokens
@@ -785,29 +797,29 @@ DDT - Merfolk VS Goblins (2017-11-10)
 G17 - Gift Pack 2017 (2017-10-20)
 
 XLN - Ixalan (2017-09-29) (MTGO Support)
- - Ixalan Promos
- - Ixalan Standard Showdown
- - Ixalan Treasure Chest Cards
+ - Promos
+ - Standard Showdown
  - Tokens
+ - Treasure Chest Cards
 
 HTR - Heroes of the Realm (2017-09-20)
- - Heroes of the Realm 2016
- - Heroes of the Realm 2017
- - Heroes of the Realm 2018
- - Heroes of the Realm 2019
- - Heroes of the Realm 2020
- - Heroes of the Realm 2021
+ - 2016
+ - 2017
+ - 2018
+ - 2019
+ - 2020
+ - 2021
 
 C17 - Commander 2017 (2017-08-25) (MTGO Support)
- - Commander 2017 Oversized Cards
+ - Oversized Cards
  - Tokens
 
 HOU - Hour of Devastation (2017-07-14) (MTGO Support)
- - Hour of Devastation Promos
+ - Promos
  - Tokens
 
 E01 - Archenemy: Nicol Bolas (2017-06-16)
- - Archenemy: Nicol Bolas Schemes
+ - Schemes
  - Tokens
 
 CMA - Commander Anthology (2017-06-09)
@@ -816,7 +828,7 @@ CMA - Commander Anthology (2017-06-09)
 MP2 - Amonkhet Invocations (2017-04-29) (MTGO Support)
 
 AKH - Amonkhet (2017-04-28) (MTGO Support)
- - Amonkhet Promos
+ - Promos
  - Tokens
 
 W17 - Welcome Deck 2017 (2017-04-15) (MTGO Support)
@@ -828,15 +840,15 @@ MM3 - Modern Masters 2017 Edition (2017-03-17) (MTGO Support)
  - Tokens
 
 AER - Aether Revolt (2017-01-20) (MTGO Support)
- - Aether Revolt Promos
+ - Promos
  - Tokens
 
 PCA - Planechase Anthology (2016-11-25)
- - Planechase Anthology Planes
+ - Planes
  - Tokens
 
 C16 - Commander 2016 (2016-11-11) (MTGO Support)
- - Commander 2016 Oversized Cards
+ - Oversized Cards
  - Tokens
 
 PZ2 - Treasure Chest (2016-10-16)
@@ -845,60 +857,60 @@ MPS - Kaladesh Inventions (2016-10-01) (MTGO Support)
  - Aether Revolt Inventions
 
 KLD - Kaladesh (2016-09-30) (MTGO Support)
- - Kaladesh Promos
+ - Promos
  - Tokens
 
 DDR - Nissa VS Ob Nixilis (2016-09-02)
- - Nissa VS Ob Nixilis Tokens
+ - Tokens
 
 CN2 - Conspiracy: Take the Crown (2016-08-26) (MTGO Support)
  - Tokens
 
 V16 - From the Vault: Lore (2016-08-19) (MTGO Support)
- - From the Vault: Lore Tokens
+ - Tokens
 
 EMN - Eldritch Moon (2016-07-22) (MTGO Support)
- - Eldritch Moon Promos
+ - Promos
  - Tokens
 
 EMA - Eternal Masters (2016-06-10) (MTGO Support)
  - Tokens
 
 SOI - Shadows over Innistrad (2016-04-08) (MTGO Support)
- - Shadows over Innistrad Promos
+ - Promos
  - Tokens
 
 W16 - Welcome Deck 2016 (2016-04-01) (MTGO Support)
 
 DDQ - Blessed VS Cursed (2016-02-26)
- - Blessed VS Cursed Tokens
+ - Tokens
 
 OGW - Oath of the Gatewatch (2016-01-22) (MTGO Support)
- - Oath of the Gatewatch Promos
+ - Promos
  - Tokens
 
 PZ1 - Legendary Cube Prize Pack (2015-11-18) (MTGO Support)
 
 C15 - Commander 2015 (2015-11-13) (MTGO Support)
- - Commander 2015 Oversized Cards
+ - Oversized Cards
  - Tokens
 
 EXP - Zendikar Expeditions (2015-10-03) (MTGO Support)
  - Oath of the Gatewatch Expeditions
 
 BFZ - Battle for Zendikar (2015-10-02) (MTGO Support)
- - Battle for Zendikar Promos
- - Battle for Zendikar Standard Series
+ - Promos
+ - Standard Series
  - Tokens
 
 DDP - Zendikar VS Eldrazi (2015-08-28) (MTGO Support)
- - Zendikar VS Eldrazi Tokens
+ - Tokens
 
 V15 - From the Vault: Angels (2015-08-21) (MTGO Support)
 
 ORI - Magic Origins (2015-07-17) (MTGO Support)
- - Magic Origins Clash Pack
- - Magic Origins Promos
+ - Clash Pack
+ - Promos
  - Tokens
 
 DAG - Defeat a God (2015-05-25)
@@ -909,16 +921,16 @@ MM2 - Modern Masters 2015 Edition (2015-05-22) (MTGO Support)
 TPR - Tempest Remastered (2015-05-06) (MTGO Support)
 
 DTK - Dragons of Tarkir (2015-03-27) (MTGO Support)
- - Dragons of Tarkir Promos
- - Tarkir Dragonfury Promos
+ - Dragonfury Promos
+ - Promos
  - Tokens
 
 EVK - Elspeth VS Kiora (2015-02-27)
- - Elspeth VS Kiora Tokens
+ - Tokens
 
 FRF - Fate Reforged (2015-01-23) (MTGO Support)
- - Fate Reforged Clash Pack
- - Fate Reforged Promos
+ - Clash Pack
+ - Promos
  - Tokens
 
 UGF - Ugin's Fate (2015-01-18)
@@ -926,164 +938,165 @@ UGF - Ugin's Fate (2015-01-18)
 DD3 - Duel Decks Anthology (2014-12-05)
 
 C14 - Commander 2014 (2014-11-07) (MTGO Support)
- - Commander 2014 Oversized Cards
+ - Oversized Cards
  - Tokens
 
 KTK - Khans of Tarkir (2014-09-26) (MTGO Support)
- - Khans of Tarkir Promos
- - Khans of Tarkir Tokens
+ - Promos
+ - Tokens
 
 DDN - Speed VS Cunning (2014-09-05)
 
 V14 - From the Vault: Annihilation (2014-08-22) (MTGO Support)
 
 M15 - Magic 2015 (2014-07-18) (MTGO Support)
- - Magic 2015 Clash Pack
- - Magic 2015 Promos
- - Magic 2015 Starter Decks
- - Magic 2015 Tokens
+ - Clash Pack
+ - Promos
+ - Starter Decks
+ - Tokens
 
 VMA - Vintage Masters (2014-06-16) (MTGO Support)
 
 CNS - Conspiracy (2014-06-06) (MTGO Support)
- - Conspiracy Promos
- - Conspiracy Tokens
+ - Promos
+ - Tokens
 
 MD1 - Modern Event Deck 2014 (2014-05-30)
- - Modern Event Deck 2014 Tokens
+ - Tokens
 
 JOU - Journey into Nyx (2014-05-02) (MTGO Support)
- - Journey into Nix Hero's Path
- - Journey into Nyx Promos
- - Journey into Nyx Tokens
+ - Hero's Path
+ - Promos
+ - Tokens
 
 DDM - Jace VS Vraska (2014-03-14) (MTGO Support)
- - Jace VS Vraska Tokens
+ - Tokens
 
 BNG - Born of the Gods (2014-02-07) (MTGO Support)
- - Born of the Gods Hero's Path
- - Born of the Gods Promos
- - Born of the Gods Tokens
+ - Hero's Path
+ - Promos
+ - Tokens
 
 BTH - Battle the Horde (2014-02-07)
 
 C13 - Commander (2013 Edition) (2013-11-01) (MTGO Support)
- - Commander 2013 Oversized Cards
+ - Oversized Cards
 
 FTH - Face the Hydra (2013-09-28)
 
 THS - Theros (2013-09-27) (MTGO Support)
- - Theros Hero's Path
- - Theros Promos
- - Theros Tokens
+ - Hero's Path
+ - Promos
+ - Tokens
 
 DDL - Heroes VS Monsters (2013-09-06) (MTGO Support)
- - Heroes VS Monsters Tokens
+ - Tokens
 
 V13 - From the Vault: Twenty (2013-08-23) (MTGO Support)
 
 M14 - Magic 2014 (2013-07-19) (MTGO Support)
- - Magic 2014 Promos
- - Magic 2014 Tokens
+ - Promos
+ - Tokens
 
 MMA - Modern Masters (2013-06-07) (MTGO Support)
- - Modern Masters Tokens
+ - Tokens
 
 DGM - Dragon's Maze (2013-05-03) (MTGO Support)
- - Dragon's Maze Promos
- - Dragon's Maze Tokens
+ - Promos
+ - Tokens
 
 WMCQ - World Magic Cup Qualifiers (2013-04-06)
 
 DDK - Sorin VS Tibalt (2013-03-15) (MTGO Support)
- - Sorin VS Tibalt Tokens
+ - Tokens
 
 GTC - Gatecrash (2013-02-01) (MTGO Support)
- - Gatecrash Promos
- - Gatecrash Tokens
+ - Promos
+ - Tokens
 
 TD2 - Mirrodin Pure VS New Phyrexia (2013-01-11) (MTGO Support)
 
 SDCC - San Diego Comic-Con (2013-01-01)
- - San Diego Comic-Con 2013
- - San Diego Comic-Con 2014
- - San Diego Comic-Con 2015
- - San Diego Comic-Con 2016
- - San Diego Comic-Con 2017
- - San Diego Comic-Con 2018
- - San Diego Comic-Con 2019
+ - 2013
+ - 2014
+ - 2015
+ - 2016
+ - 2017
+ - 2018
+ - 2019
 
 CM1 - Commander's Arsenal (2012-11-02)
- - Commander's Arsenal Oversized Cards
+ - Oversized Cards
 
 RTR - Return to Ravnica (2012-10-05) (MTGO Support)
- - Return to Ravnica Promos
- - Return to Ravnica Tokens
+ - Promos
+ - Tokens
 
 DDJ - Izzet VS Golgari (2012-09-07) (MTGO Support)
- - Izzet VS Golgari Tokens
+ - Tokens
 
 V12 - From the Vault: Realms (2012-08-31) (MTGO Support)
 
 M13 - Magic 2013 (2012-07-13) (MTGO Support)
- - Magic 2013 Promos
- - Magic 2013 Tokens
+ - Promos
+ - Tokens
 
 PC2 - Planechase (2012 Edition) (2012-06-01) (MTGO Support)
+ - Planes
 
 AVR - Avacyn Restored (2012-05-04) (MTGO Support)
- - Avacyn Restored Promos
- - Avacyn Restored Tokens
+ - Promos
+ - Tokens
 
 DDI - Venser VS Koth (2012-03-30) (MTGO Support)
- - Venser VS Koth Tokens
+ - Tokens
 
 DKA - Dark Ascension (2012-02-03) (MTGO Support)
- - Dark Ascension Promos
- - Dark Ascension Tokens
+ - Promos
+ - Tokens
 
 LT - League Tokens (2012-01-01)
- - League Tokens 2012
- - League Tokens 2013
- - League Tokens 2014
- - League Tokens 2015
- - League Tokens 2016
- - League Tokens 2017
+ - 2012
+ - 2013
+ - 2014
+ - 2015
+ - 2016
+ - 2017
 
 IDW - IDW Comics (2012-01-01)
- - IDW Comics 2012 Promos
- - IDW Comics 2013 Promos
- - IDW Comics 2014 Promos
+ - 2012 Promos
+ - 2013 Promos
+ - 2014 Promos
 
 PD3 - Premium Deck Series: Graveborn (2011-11-18) (MTGO Support)
 
 ISD - Innistrad (2011-09-30) (MTGO Support)
- - Innistrad Promos
- - Innistrad Tokens
+ - Promos
+ - Tokens
 
 AVN - Ajani VS Nicol Bolas (2011-09-02) (MTGO Support)
- - Ajani VS Nicol Bolas Tokens
+ - Tokens
 
 V11 - From the Vault: Legends (2011-08-26) (MTGO Support)
 
 M12 - Magic 2012 (2011-07-15) (MTGO Support)
- - Magic 2012 Promos
- - Magic 2012 Tokens
+ - Promos
+ - Tokens
 
 CMD - Commander 2011 (2011-06-17) (MTGO Support)
- - Commander Launch Party Cards
- - Commander Oversized Cards
+ - Launch Party Cards
+ - Oversized Cards
 
 NPH - New Phyrexia (2011-05-13) (MTGO Support)
- - New Phyrexia Promos
- - New Phyrexia Tokens
+ - Promos
+ - Tokens
 
 DDG - Knights VS Dragons (2011-04-01) (MTGO Support)
- - Knights VS Dragons Tokens
+ - Tokens
 
 MBS - Mirrodin Besieged (2011-02-04) (MTGO Support)
- - Mirrodin Besieged Promos
- - Mirrodin Besieged Tokens
+ - Promos
+ - Tokens
 
 ME4 - Masters Edition IV (2011-01-10) (MTGO Support)
 
@@ -1096,39 +1109,40 @@ PD2 - Premium Deck Series: Fire & Lightning (2010-11-19) (MTGO Support)
 TD0 - Magic Online Theme Deck (2010-11-08)
 
 SOM - Scars of Mirrodin (2010-10-01) (MTGO Support)
- - Scars of Mirrodin Promos
- - Scars of Mirrodin Tokens
+ - Promos
+ - Tokens
 
 DDF - Elspeth VS Tezzeret (2010-09-03) (MTGO Support)
- - Elspeth VS Tezzeret Tokens
+ - Tokens
 
 FVR - From the Vault: Relics (2010-08-27) (MTGO Support)
 
 M11 - Magic 2011 (2010-07-16) (MTGO Support)
- - Magic 2011 Promos
- - Magic 2011 Tokens
+ - Promos
+ - Tokens
 
 ARC - Archenemy (2010-06-18)
- - Archenemy Promotional Schemas
+ - Promotional Schemas
+ - Schemas
 
 DPA - Duels of the Planeswalkers (2010-06-04) (MTGO Support)
- - Duels of the Planeswalkers Promos 2009
- - Duels of the Planeswalkers Promos 2010
- - Duels of the Planeswalkers Promos 2012
- - Duels of the Planeswalkers Promos 2013
- - Duels of the Planeswalkers Promos 2014
- - Duels of the Planeswalkers Promos 2015 
+ - Promos 2009
+ - Promos 2010
+ - Promos 2012
+ - Promos 2013
+ - Promos 2014
+ - Promos 2015
 
 ROE - Rise of the Eldrazi (2010-04-23) (MTGO Support)
- - Rise of the Eldrazi Promos
- - Rise of the Eldrazi Tokens
+ - Promos
+ - Tokens
 
 PVC - Phyrexia VS The Coalition (2010-03-19) (MTGO Support)
- - Phyrexia VS The Coalition Tokens
+ - Tokens
 
 WWK - Worldwake (2010-02-05) (MTGO Support)
- - Worldwake Promos
- - Worldwake Tokens
+ - Promos
+ - Tokens
 
 PDS - Premium Deck Series: Slivers (2009-11-20) (MTGO Support)
 
@@ -1136,24 +1150,24 @@ GVL - Garruk VS Liliana (2009-10-30) (MTGO Support)
  - Tokens
 
 ZEN - Zendikar (2009-10-02) (MTGO Support)
- - Zendikar Promos
- - Zendikar Tokens
+ - Promos
+ - Tokens
 
 ME3 - Masters Edition III (2009-09-07) (MTGO Support)
 
 PCH - Planechase (2009-09-04) (MTGO Support)
- - Planechase Planes
- - Planechase Promotional Planes
+ - Planes
+ - Promotional Planes
 
 FVE - From the Vault: Exiled (2009-08-28) (MTGO Support)
 
 M10 - Magic 2010 (2009-07-17) (MTGO Support)
- - Magic 2010 Promos
- - Magic 2010 Tokens
+ - Promos
+ - Tokens
 
 ARB - Alara Reborn (2009-04-30) (MTGO Support)
- - Alara Reborn Promos
- - Alara Reborn Tokens
+ - Promos
+ - Tokens
 
 DVD - Divine VS Demonic (2009-04-10) (MTGO Support)
  - Tokens
@@ -1161,117 +1175,129 @@ DVD - Divine VS Demonic (2009-04-10) (MTGO Support)
 URL - URL-Convention Promos (2009-02-08)
 
 CON - Conflux (2009-02-06) (MTGO Support)
- - Conflux Promos
- - Conflux Tokens
+ - Promos
+ - Tokens
 
 JVC - Jace VS Chandra (2008-11-07) (MTGO Support)
  - Tokens
 
 ALA - Shards of Alara (2008-10-03) (MTGO Support)
- - Shards of Alara Promos
- - Shards of Alara Tokens
+ - Promos
+ - Set Extensions
+ - Tokens
 
 ME2 - Masters Edition II (2008-09-22) (MTGO Support)
 
 DRB - From the Vault: Dragons (2008-08-29) (MTGO Support)
 
 EVE - Eventide (2008-07-25) (MTGO Support)
- - Eventide Promos
- - Eventide Tokens
+ - Promos
+ - Tokens
 
 SHM - Shadowmoor (2008-05-02) (MTGO Support)
- - Shadowmoor Promos
- - Shadowmoor Tokens
+ - Promos
+ - Tokens
 
 MOR - Morningtide (2008-01-19) (MTGO Support)
- - Morningtide Promos
- - Morningtide Tokens
+ - Promos
+ - Tokens
 
 WPN - Wizards Play Network (2008-01-01)
- - Wizards Play Network Promos 2008
- - Wizards Play Network Promos 2009
- - Wizards Play Network Promos 2010
- - Wizards Play Network Promos 2011
- - Wizards Play Network Promos 2012
- - Wizards Play Network Promos 2021
- - Wizards Play Network Promos 2022
- - Wizards Play Network Promos 2023
- - Wizards Play Network Promos 2024
+ - Promos 2008
+ - Promos 2009
+ - Promos 2010
+ - Promos 2011
+ - Promos 2012
+ - Promos 2021
+ - Promos 2022
+ - Promos 2023
+ - Promos 2024
 
 EVG - Elves VS Goblins (2007-11-16) (MTGO Support)
  - Tokens
 
 LRW - Lorwyn (2007-10-12) (MTGO Support)
- - Lorwyn Promos
- - Lorwyn Tokens
+ - Promos
+ - Tokens
 
 MED - Masters Edition (2007-09-10) (MTGO Support)
 
 10E - Tenth Edition (2007-07-13) (MTGO Support)
- - Tenth Edition Promos
- - Tenth Edition Tokens
+ - Foil-Only Booster Cards
+ - Promos
+ - Simplified Chinese Alternate Art
+ - Tokens
 
 FUT - Future Sight (2007-05-04) (MTGO Support)
- - Future Sight Promos
+ - Promos
+ - Tokens
 
 PLC - Planar Chaos (2007-02-02) (MTGO Support)
- - Planar Chaos Promos
+ - Promos
+ - Tokens
 
 HHO - Happy Holidays (2006-12-31)
- - Happy Holidays Tokens
- - Happy Holidays Variations
+ - Card Variations
+ - Tokens
 
 TSP - Time Spiral (2006-10-06) (MTGO Support)
- - Time Spiral Promos
+ - Promos
  - Tokens
 
 TSB - Time Spiral: Timeshifted (2006-10-06) (MTGO Support)
 
 PMPS - Magic Premiere Shop (2006-09-01)
- - Magic Premier Shop 2005
- - Magic Premier Shop 2006
- - Magic Premier Shop 2007
- - Magic Premier Shop 2008
- - Magic Premier Shop 2009
- - Magic Premier Shop 2010
- - Magic Premier Shop 2011
+ - 2005
+ - 2006
+ - 2007
+ - 2008
+ - 2009
+ - 2010
+ - 2011
 
 CSP - Coldsnap (2006-07-21) (MTGO Support)
- - Coldsnap Promos
- - Coldsnap Theme Decks
- - Coldsnap Tokens
+ - Promos
+ - Theme Decks
+ - Tokens
 
 DIS - Dissension (2006-05-05) (MTGO Support)
- - Dissension Promos
+ - Promos
+ - Tokens
 
 GPT - Guildpact (2006-02-03) (MTGO Support)
- - Guildpact Promos
+ - Card Variations
+ - Promos
+ - Tokens
 
 PHUK - Hachette UK (2006-01-01)
 
 GTW - Gateway (2006-01-01)
- - Gateway 2006
- - Gateway 2007
- - Gateway 2008
+ - 2006
+ - 2007
+ - 2008
 
 RAV - Ravnica: City of Guilds (2005-10-07) (MTGO Support)
+ - Tokens
 
 PSAL - Salvat 2005 (2005-08-22)
 
 9E - Ninth Edition (2005-07-29) (MTGO Support)
- - Ninth Edition Promos
+ - Promos
 
 SOK - Saviors of Kamigawa (2005-05-23) (MTGO Support)
- - Saviors of Kamigawa Promos
+ - Promos
+ - Tokens
 
 BOK - Betrayers of Kamigawa (2005-02-04) (MTGO Support)
- - Betrayers of Kamigawa Promos
+ - Promos
+ - Tokens
 
 UH - Unhinged (2004-11-19)
- - Unhinged Promos
+ - Promos
 
 COK - Champions of Kamigawa (2004-10-01) (MTGO Support)
- - Champions of Kamigawa Promos
+ - Promos
+ - Tokens
 
 WC04 - World Championship Decks 2004 (2004-09-01)
  - Aeo Paquette
@@ -1280,13 +1306,16 @@ WC04 - World Championship Decks 2004 (2004-09-01)
  - Manuel Bevand
 
 FD - Fifth Dawn (2004-06-04) (MTGO Support)
- - Fifth Dawn Promos
+ - Promos
+ - Tokens
 
 DS - Darksteel (2004-02-06) (MTGO Support)
- - Darksteel Promos
+ - Promos
+ - Tokens
 
 MR - Mirrodin (2003-10-03) (MTGO Support)
- - Mirrodin Promos
+ - Promos
+ - Tokens
 
 WC03 - World Championship Decks 2003 (2003-08-06)
  - Daniel Zink
@@ -1295,40 +1324,40 @@ WC03 - World Championship Decks 2003 (2003-08-06)
  - Wolfgang Eder
 
 8E - Eighth Edition (2003-07-28) (MTGO Support)
- - Eighth Edition Promos
+ - Promos
 
 BT - Box Topper (2003-07-26)
 
 SC - Scourge (2003-05-17) (MTGO Support)
- - Scourge Promos
+ - Promos
 
 LE - Legions (2003-02-03) (MTGO Support)
- - Legions Promos
+ - Promos
 
 OVNT - Vintage Championship (2003-01-01)
- - Vintage Championship 2003
- - Vintage Championship 2004
- - Vintage Championship 2005
- - Vintage Championship 2006
- - Vintage Championship 2007
- - Vintage Championship 2008
- - Vintage Championship 2009
- - Vintage Championship 2010
- - Vintage Championship 2011
- - Vintage Championship 2012
- - Vintage Championship 2013
- - Vintage Championship 2014
- - Vintage Championship 2015
- - Vintage Championship 2016
- - Vintage Championship 2017
- - Vintage Championship 2018
- - Vintage Championship 2019
- - Vintage Championship 2020
- - Vintage Championship 2021
- - Vintage Championship 2022
+ - 2003
+ - 2004
+ - 2005
+ - 2006
+ - 2007
+ - 2008
+ - 2009
+ - 2010
+ - 2011
+ - 2012
+ - 2013
+ - 2014
+ - 2015
+ - 2016
+ - 2017
+ - 2018
+ - 2019
+ - 2020
+ - 2021
+ - 2022
 
 ON - Onslaught (2002-10-07) (MTGO Support)
- - Onslaught Promos
+ - Promos
 
 WC02 - World Championship Decks 2002 (2002-08-14)
  - Brian Kibler
@@ -1358,13 +1387,14 @@ PRM - Magic Online Promos (2002-06-24) (MTGO Support)
  - MTG Online Promos 2022
 
 JU - Judgment (2002-05-27) (MTGO Support)
- - Judgment Promos
+ - Promos
 
 TO - Torment (2002-02-04) (MTGO Support)
- - Torment Promos
+ - Promos
 
 OD - Odyssey (2001-10-01) (MTGO Support)
- - Odyssey Promos
+ - Card Variations
+ - Promos
 
 DM - Deckmasters (2001-09-17)
 
@@ -1375,30 +1405,33 @@ WC01 - World Championship Decks 2001 (2001-08-08)
  - Tom Van de Logt
 
 AP - Apocalypse (2001-06-04) (MTGO Support)
- - Apocalypse Promos
+ - Promos
 
 7E - Seventh Edition (2001-04-11) (MTGO Support)
+ - Alternate Art
+ - Foil-Only Booster Cards
 
 PS - Planeshift (2001-01-05) (MTGO Support)
- - Planeshift Promos
+ - Promos
 
 MPR - Magic Player Rewards (2001-01-01)
- - Magic Player Rewards 2001
- - Magic Player Rewards 2002
- - Magic Player Rewards 2003
- - Magic Player Rewards 2004
- - Magic Player Rewards 2005
- - Magic Player Rewards 2006
- - Magic Player Rewards 2007
- - Magic Player Rewards 2008
- - Magic Player Rewards 2009
- - Magic Player Rewards 2010
- - Magic Player Rewards 2011
+ - 2001
+ - 2002
+ - 2003
+ - 2004
+ - 2005
+ - 2006
+ - 2007
+ - 2008
+ - 2009
+ - 2010
+ - 2011
 
 BD - Beatdown (2000-12-01) (MTGO Support)
 
 IN - Invasion (2000-10-02) (MTGO Support)
- - Invasion Promos
+ - Promos
+ - Simplified Chinese Alternate Art
 
 WC00 - World Championship Decks 2000 (2000-08-02)
  - Janosch Kuhn
@@ -1411,30 +1444,30 @@ PY - Prophecy (2000-06-05) (MTGO Support)
 S2 - Starter 2000 (2000-04-24) (MTGO Support)
 
 NE - Nemesis (2000-02-14) (MTGO Support)
- - Nemesis Promos
+ - Promos
 
 OS - Cards 9x12 (2000-01-01)
 
 FNM - Friday Night Magic (2000-01-01)
- - Friday Night Magic 2000
- - Friday Night Magic 2001
- - Friday Night Magic 2002
- - Friday Night Magic 2003
- - Friday Night Magic 2004
- - Friday Night Magic 2005
- - Friday Night Magic 2006
- - Friday Night Magic 2007
- - Friday Night Magic 2008
- - Friday Night Magic 2009
- - Friday Night Magic 2010
- - Friday Night Magic 2011
- - Friday Night Magic 2012
- - Friday Night Magic 2013
- - Friday Night Magic 2014
- - Friday Night Magic 2015
- - Friday Night Magic 2016
- - Friday Night Magic 2017
- - Friday Night Magic 2018
+ - 2000
+ - 2001
+ - 2002
+ - 2003
+ - 2004
+ - 2005
+ - 2006
+ - 2007
+ - 2008
+ - 2009
+ - 2010
+ - 2011
+ - 2012
+ - 2013
+ - 2014
+ - 2015
+ - 2016
+ - 2017
+ - 2018
 
 BR - Battle Royale (1999-11-12) (MTGO Support)
  - Mirage
@@ -1446,7 +1479,7 @@ BR - Battle Royale (1999-11-12) (MTGO Support)
  - Urza's Saga
 
 MM - Mercadian Masques (1999-10-04) (MTGO Support)
- - Mercadian Masques Promos
+ - Promos
 
 WC99 - World Championship Decks 1999 (1999-08-04)
  - Jakub Slemr
@@ -1459,22 +1492,22 @@ UG2 - Unglued 2 (1999-08-01)
 S1 - Starter 1999 (1999-07-01) (MTGO Support)
 
 UD - Urza's Destiny (1999-06-07) (MTGO Support)
- - Urza's Destiny Promos
+ - Promos
 
 P3 - Portal Three Kingdoms (1999-05-01) (MTGO Support)
- - Portal Three Kingdoms Promos
+ - Promos
 
 6E - Sixth Edition (1999-04-28) (MTGO Support)
+ - Alternate Art
 
 UL - Urza's Legacy (1999-02-15) (MTGO Support)
- - Urza's Legacy Promos
+ - Promos
 
 AA - Alternate Art (1998-11-02)
  - Coldsnap Theme Decks
  - Darksteel
  - Demogame
  - Eighth Edition
- - Fifth Edition
  - Invasion
  - Ninth Edition
  - Odyssey
@@ -1482,19 +1515,18 @@ AA - Alternate Art (1998-11-02)
  - Portal
  - Portal Second Age
  - Prophecy
- - Seventh Edition
- - Sixth Edition
  - Unhinged Foil
  - Urza's Saga
  - Visions
 
 AT - Anthologies (1998-11-01)
+ - Tokens
 
 US - Urza's Saga (1998-10-12) (MTGO Support)
- - Urza's Saga Promos
+ - Promos
 
 UG - Unglued (1998-08-17)
- - Unglued Tokens
+ - Tokens
 
 WC98 - World Championship Decks 1998 (1998-08-12)
  - Ben Rubin
@@ -1505,41 +1537,41 @@ WC98 - World Championship Decks 1998 (1998-08-12)
 P2 - Portal Second Age (1998-06-24) (MTGO Support)
 
 EX - Exodus (1998-06-15) (MTGO Support)
- - Exodus Promos
+ - Promos
 
 SH - Stronghold (1998-03-02) (MTGO Support)
- - Stronghold Promos
+ - Promos
 
 PJ23 - Judge Gift Cards (1998-01-01)
- - Judge Gift Cards 1998
- - Judge Gift Cards 1999
- - Judge Gift Cards 2000
- - Judge Gift Cards 2001
- - Judge Gift Cards 2002
- - Judge Gift Cards 2003
- - Judge Gift Cards 2004
- - Judge Gift Cards 2005
- - Judge Gift Cards 2006
- - Judge Gift Cards 2007
- - Judge Gift Cards 2008
- - Judge Gift Cards 2009
- - Judge Gift Cards 2010
- - Judge Gift Cards 2011
- - Judge Gift Cards 2012
- - Judge Gift Cards 2013
- - Judge Gift Cards 2014
- - Judge Gift Cards 2015
- - Judge Gift Cards 2016
- - Judge Gift Cards 2017
- - Judge Gift Cards 2018
- - Judge Gift Cards 2019
- - Judge Gift Cards 2020
- - Judge Gift Cards 2021
- - Judge Gift Cards 2022
- - Judge Gift Cards 2023
+ - 1998
+ - 1999
+ - 2000
+ - 2001
+ - 2002
+ - 2003
+ - 2004
+ - 2005
+ - 2006
+ - 2007
+ - 2008
+ - 2009
+ - 2010
+ - 2011
+ - 2012
+ - 2013
+ - 2014
+ - 2015
+ - 2016
+ - 2017
+ - 2018
+ - 2019
+ - 2020
+ - 2021
+ - 2022
+ - 2023
 
 TE - Tempest (1997-10-13) (MTGO Support)
- - Tempest Promos
+ - Promos
 
 WC97 - World Championship Decks 1997 (1997-08-13)
  - Jakub Slemr
@@ -1552,6 +1584,8 @@ WL - Weatherlight (1997-06-09) (MTGO Support)
 PT - Portal (1997-06-01) (MTGO Support)
 
 5E - Fifth Edition (1997-03-24) (MTGO Support)
+ - Alternate Art
+ - Card Variations
 
 VI - Visions (1997-02-03) (MTGO Support)
 
@@ -1564,8 +1598,8 @@ VG - Vanguard (1997-01-09) (MTGO Support)
 MV - Multiverse (1996-11-01)
 
 MI - Mirage (1996-10-07) (MTGO Support)
- - Mirage Card Variation
- - Mirage Tokens
+ - Card Variations
+ - Tokens
 
 RQS - Rivals Quick Start Set (1996-07-01)
 
@@ -1643,16 +1677,16 @@ CH - Chronicles (1995-07-01) (MTGO Support)
 IA - Ice Age (1995-06-01) (MTGO Support)
 
 4E - Fourth Edition (1995-04-01) (MTGO Support)
- - Fourth Edition Card Variation
+ - Card Variations
 
 AS - Astral (1994-12-12)
- - Astral MicroProse Promos
+ - MicroProse Promos
 
 FE - Fallen Empires (1994-11-01) (MTGO Support)
 
 DK - The Dark (1994-08-01) (MTGO Support)
+ - Card Variations
  - In Boosters
- - The Dark Card Variation
 
 SM - Summer Magic (1994-06-01)
 
@@ -1663,7 +1697,7 @@ R - Revised (1994-04-01) (MTGO Support)
 FBB - Foreign Black Border (1994-04-01)
 
 AQ - Antiquities (1994-03-04) (MTGO Support)
- - Antiquities Card Variation
+ - Card Variations
 
 AN - Arabian Nights (1993-12-17) (MTGO Support)
 
