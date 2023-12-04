@@ -1,3 +1,10 @@
+# Version 3.196 (December 4, 2023)
+
+**Changes in database:**
+* Added Ninth Edition foil-only booster cards.
+* Added Ninth Edition Intro Pack white border cards.
+* Added Pioneer Challenger Decks 2021 cards.
+
 # Version 3.195 (December 1, 2023)
 
 **Changes in database:**
