@@ -340,6 +340,8 @@ VOC - Innistrad: Crimson Vow Commander (2021-11-19) (MTGO Support)
  - Display Commanders
  - Tokens
 
+Q06 - Pioneer Challenger Decks 2021 (2021-10-15)
+
 UNF - Unfinity (2021-10-07)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
@@ -1282,6 +1284,9 @@ RAV - Ravnica: City of Guilds (2005-10-07) (MTGO Support)
 PSAL - Salvat 2005 (2005-08-22)
 
 9E - Ninth Edition (2005-07-29) (MTGO Support)
+ - Alternate Art
+ - Foil-Only Booster Cards
+ - Intro Pack
  - Promos
 
 SOK - Saviors of Kamigawa (2005-05-23) (MTGO Support)
@@ -1506,23 +1511,20 @@ UL - Urza's Legacy (1999-02-15) (MTGO Support)
 AA - Alternate Art (1998-11-02)
  - Coldsnap Theme Decks
  - Darksteel
- - Demogame
  - Eighth Edition
  - Invasion
- - Ninth Edition
  - Odyssey
  - Planeshift
  - Portal
  - Portal Second Age
  - Prophecy
  - Unhinged Foil
- - Urza's Saga
- - Visions
 
 AT - Anthologies (1998-11-01)
  - Tokens
 
 US - Urza's Saga (1998-10-12) (MTGO Support)
+ - Alternate Art
  - Promos
 
 UG - Unglued (1998-08-17)
@@ -1582,12 +1584,15 @@ WC97 - World Championship Decks 1997 (1997-08-13)
 WL - Weatherlight (1997-06-09) (MTGO Support)
 
 PT - Portal (1997-06-01) (MTGO Support)
+ - Demogame
+ - Intro Pack
 
 5E - Fifth Edition (1997-03-24) (MTGO Support)
  - Alternate Art
  - Card Variations
 
 VI - Visions (1997-02-03) (MTGO Support)
+ - Alternate Art
 
 VG - Vanguard (1997-01-09) (MTGO Support)
 
