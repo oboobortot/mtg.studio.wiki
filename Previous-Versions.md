@@ -1,4 +1,4 @@
-# Version 3.196 (December 4, 2023)
+# Version 3.196 (December 7, 2023)
 
 **Changes in database:**
 * Added Ninth Edition foil-only booster cards.
