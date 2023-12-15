@@ -8,5 +8,6 @@
 * Added Magic Online avatars.
 * Added Open the Helvault set cards.
 * Added 10 Pro Tour promos.
+* Added 2 Junior Series Europe cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
