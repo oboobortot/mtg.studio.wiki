@@ -13,5 +13,6 @@
 * Added 4 Magic Player Rewards 2009 cards.
 * Added 26 Resale promos.
 * Added 1 World Championship promo card.
+* Added 8 Grand Prix cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
