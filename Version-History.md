@@ -16,5 +16,6 @@
 * Added 8 Grand Prix cards.
 * Added 1 Oversized League Prices card.
 * Added 4 Japan Junior Tournament promos.
+* Added 1 Arena League Promos/1999 card.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
