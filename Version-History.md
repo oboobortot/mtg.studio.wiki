@@ -12,5 +12,6 @@
 * Added 2 Junior Series APAC 2008 cards.
 * Added 4 Magic Player Rewards 2009 cards.
 * Added 26 Resale promos.
+* Added 1 World Championship promo card.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
