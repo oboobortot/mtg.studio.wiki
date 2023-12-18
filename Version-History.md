@@ -19,5 +19,6 @@
 * Added 1 Arena League Promos/1999 card.
 * Added 1 missing DCI card.
 * Moved all DCI cards under a dedicated set.
+* Added Conspiracy: Take the Crown CN2 Foil-Only Booster card.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
