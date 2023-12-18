@@ -22,5 +22,6 @@
 * Added Conspiracy: Take the Crown CN2 Foil-Only Booster card.
 * Added 1 missing Special Guests card.
 * Added 2 missing Dominaria United Set Extenions cards.
+* Added 4 Kaladesh card variations.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
