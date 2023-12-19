@@ -26,5 +26,6 @@
 * Added 6 Fate Reforged Foil-Only Booster cards.
 * Added 1 Rivals of Ixalan promo.
 * Added Core Set 2020 card variation.
+* Added 10 Strixhaven: School of Mages Alchemy cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
