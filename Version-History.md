@@ -24,5 +24,6 @@
 * Added 2 missing Dominaria United Set Extenions cards.
 * Added 4 Kaladesh card variations.
 * Added 6 Fate Reforged Foil-Only Booster cards.
+* Added 1 Rivals of Ixalan promo.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
