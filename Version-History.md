@@ -37,5 +37,6 @@
 * Added 44 Streets of New Capenna Alchemy cards.
 * Moved 4 Strets of New Capenna Showcase case to Etched.
 * Added 2 Streets of New Capenna Set Extensions cards.
+* Added 8 Innistrad: Midnight Hunt Alchemy cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
