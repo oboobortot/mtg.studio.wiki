@@ -42,5 +42,6 @@
 * Added 1Oath of the Gatewatch card variation.
 * Added 1 Aether Revolt promo.
 * Added 1 Guilds of Ravnica promo.
+* Added 1 War of the Spark Alchemy card.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
