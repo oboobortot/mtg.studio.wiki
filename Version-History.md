@@ -1,4 +1,4 @@
-# Version 3.197 (pending)
+# Version 3.197 (under development)
 
 **Changes in database:**
 * Added Secret Lair Showdown cards.
