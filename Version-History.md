@@ -1,6 +1,7 @@
 # Version 3.197 (pending)
 
 **Changes in database:**
+* Added Secret Lair Showdown cards.
 * Added HasCon 2017 cards and token.
 * Added 9 missing Unhinged/Foil-only Booster cards.
 * Added Eternal Weekend promo cards.
