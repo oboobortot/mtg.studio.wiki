@@ -33,6 +33,7 @@ Here is an unordered list of what I have found so far.
 * MyMtgCards.com - mymtgcards.com
 * Nate's Draft Simulator - http://www.n4te.com/dev/games/mtgo/draft
 * Nate's Magic Calculator - http://www.n4te.com/dev/games/mtgo/calc/index.php
+* Urza's AI - https://urzas.ai
 * Wagic the Homebrew - http://wololo.net/wagic (Multiplayer)
 * What's in Standard - https://whatsinstandard.com (Legality)
 * XMage - https://www.slightlymagic.net/forum/viewforum.php?f=70
