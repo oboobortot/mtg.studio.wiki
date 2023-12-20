@@ -43,5 +43,6 @@
 * Added 1 Aether Revolt promo.
 * Added 1 Guilds of Ravnica promo.
 * Added 1 War of the Spark Alchemy card.
+* Added Global Series Jiang Yanggu & Mu Yanling token.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
