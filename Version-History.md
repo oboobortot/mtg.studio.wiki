@@ -44,6 +44,6 @@
 * Added 1 Guilds of Ravnica promo.
 * Added 1 War of the Spark Alchemy card.
 * Added Global Series Jiang Yanggu & Mu Yanling token.
-* Added 1 Hour of Devastation promo.
+* Added 2 Hour of Devastation promo.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
