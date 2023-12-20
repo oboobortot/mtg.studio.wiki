@@ -29,5 +29,6 @@
 * Added 10 Strixhaven: School of Mages Alchemy cards.
 * Added 1 Dragons of Tarkir promo.
 * Added 80 Modern Horizons 2 promos.
+* Added 7 Battle of Zendikar Planeswalker stamped promos.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
