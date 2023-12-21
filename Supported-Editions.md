@@ -6,7 +6,7 @@ LCI - The Lost Caverns of Ixalan (2023-11-17) (MTGO Support)
  - Bundle Basics
  - Extended Art
  - Neon Ink
- - Promo Cards
+ - Promos
  - Showcase Cards
  - Substitute Cards
  - Tokens
@@ -24,7 +24,7 @@ WHO - Doctor Who (2023-10-13)
  - Display Commanders
  - Extended Art
  - Planar Cards
- - Promo Cards
+ - Promos
  - Surge Foils
  - Tardis Showcases
  - Tokens
@@ -38,7 +38,7 @@ WOE - Wilds of Eldraine (2023-09-08)
  - Extended Art
  - Japanese Promo Tokens
  - Jumpstart Cards
- - Promo Cards
+ - Promos
  - Showcase Cards
  - Tokens
 
@@ -131,6 +131,16 @@ SIS - Shadows of the Past (2023-03-21)
 
 SIR - Shadows over Innistrad Remastered (2023-03-21)
 
+SLP - Secret Lair Showdown (2023-02-17)
+ - 2023-02
+ - 2023-04
+ - 2023-06
+ - 2023-09
+ - 2023-11
+ - 2024-01
+ - 2024-02
+ - 2024-05
+
 ONE - Phyrexia: All Will Be One (2023-02-10) (MTGO Support)
  - Alchemy Cards
  - Alternate Art Borderless Cards
@@ -175,6 +185,8 @@ SCD - Starter Commander Decks (2022-12-02) (MTGO Support)
  - History Promos
  - Promos
  - Tokens
+
+PEWK - Eternal Weekend (2022-11-26)
 
 BRO - The Brothers' War (2022-11-18) (MTGO Support)
  - Alchemy Cards
@@ -228,6 +240,7 @@ DMU - Dominaria United (2022-09-09) (MTGO Support)
  - Jumpstart Front Cards
  - Minigames
  - Promos
+ - Set Extensions
  - Showcase Cards
  - Textured Foil Cards
  - Tokens
@@ -256,6 +269,8 @@ SCH - Store Championships (2022-07-09)
 
 HBG - Alchemy Horizons: Baldur's Gate (2022-07-07)
 
+YSNC - Alchemy: New Capenna (2022-0602)
+
 CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Alternate Art Borderless Cards
  - Battle for Baldur's Gate Art Series
@@ -282,6 +297,7 @@ SNC - Streets of New Capenna (2022-04-29)
  - Gilded Foil Cards
  - Minigames
  - Promos
+ - Set Extensions
  - Showcase Cards
  - Southeast Asia Tokens
  - Tokens
@@ -324,6 +340,7 @@ CC2 - Commander Collection: Black (2022-01-28)
 A22 - Alchemy: Innistrad (2021-12-09)
 
 VOW - Innistrad: Crimson Vow (2021-11-19) (MTGO Support)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
  - Art Series
  - Borderless Planeswalkers
@@ -353,6 +370,7 @@ UNF - Unfinity (2021-10-07)
  - Tokens
 
 MID - Innistrad: Midnight Hunt (2021-09-24) (MTGO Support)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
  - Art Series
  - Borderless Planeswalkers
@@ -405,6 +423,7 @@ MH2 - Modern Horizons 2 (2021-06-01) (MTGO Support)
 HA5 - Historic Anthology 5 (2021-05-27)
 
 STX - Strixhaven: School of Mages (2021-04-23) (MTGO Support)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
  - Art Series
  - Borderless Planeswalkers
@@ -470,7 +489,7 @@ ZNC - Zendikar Rising Commander (2020-09-25) (MTGO Support)
 ZNE - Zendikar Rising Expeditions (2020-09-25) (MTGO Support)
 
 ZNR - Zendikar Rising (2020-09-02) (MTGO Support)
- - Alchemy
+ - Alchemy Cards
  - Alternate Art Borderless Cards
  - Art Series
  - Borderless Planeswalkers
@@ -507,7 +526,7 @@ M21 - Core Set 2021 (2020-08-08) (MTGO Support)
  - Tokens
 
 JMP - Jumpstart (2020-07-17) (MTGO Support)
- - Alchemy
+ - Alchemy Cards
  - Arena Exclusive
  - Front Cards
  - Promos
@@ -529,7 +548,7 @@ SLU - Secret Lair: Ultimate Edition (2020-05-29) (MTGO Support)
 HA3 - Historic Anthology 3 (2020-05-21)
 
 IKO - Ikoria: Lair of Behemoths (2020-05-15) (MTGO Support)
- - Alchemy
+ - Alchemy Cards
  - Borderless Planeswalkers
  - Buy a Box
  - Card Variations
@@ -686,6 +705,7 @@ MH1 - Modern Horizons (2019-07-14) (MTGO Support)
  - Tokens
 
 M20 - Core Set 2020 (2019-07-12) (MTGO Support)
+ - Card Variations
  - M20 Promo Packs
  - Promos
  - Tokens
@@ -693,6 +713,7 @@ M20 - Core Set 2020 (2019-07-12) (MTGO Support)
 SS2 - Signature Spellbook: Gideon (2019-06-28)
 
 WAR - War of the Spark (2019-05-03) (MTGO Support)
+ - Alchemy Cards
  - Japanese Exclusive-art Planeswalkers
  - Promos
  - Tokens
@@ -756,6 +777,7 @@ M19 - Core Set 2019 (2018-07-13) (MTGO Support)
  - Tokens
 
 GS1 - Global Series: Jiang Yanggu and Mu Yanling (2018-06-22) (MTGO Support)
+ - Tokens
 
 CM2 - Commander Anthology Volume II (2018-06-09)
  - Tokens
@@ -812,6 +834,9 @@ HTR - Heroes of the Realm (2017-09-20)
  - 2020
  - 2021
 
+H17 - HasCon 2017 (2017-09-20)
+ - Tokens
+
 C17 - Commander 2017 (2017-08-25) (MTGO Support)
  - Oversized Cards
  - Tokens
@@ -859,6 +884,7 @@ MPS - Kaladesh Inventions (2016-10-01) (MTGO Support)
  - Aether Revolt Inventions
 
 KLD - Kaladesh (2016-09-30) (MTGO Support)
+ - Card Variations
  - Promos
  - Tokens
 
@@ -866,6 +892,7 @@ DDR - Nissa VS Ob Nixilis (2016-09-02)
  - Tokens
 
 CN2 - Conspiracy: Take the Crown (2016-08-26) (MTGO Support)
+ - Foil-Only Booster Cards
  - Tokens
 
 V16 - From the Vault: Lore (2016-08-19) (MTGO Support)
@@ -888,6 +915,7 @@ DDQ - Blessed VS Cursed (2016-02-26)
  - Tokens
 
 OGW - Oath of the Gatewatch (2016-01-22) (MTGO Support)
+ - Card Variations
  - Promos
  - Tokens
 
@@ -932,6 +960,7 @@ EVK - Elspeth VS Kiora (2015-02-27)
 
 FRF - Fate Reforged (2015-01-23) (MTGO Support)
  - Clash Pack
+ - Foil-Only Booster Cards
  - Promos
  - Tokens
 
@@ -1050,6 +1079,8 @@ AVR - Avacyn Restored (2012-05-04) (MTGO Support)
  - Promos
  - Tokens
 
+PHEL - Open the Helvault (2012-04-28)
+
 DDI - Venser VS Koth (2012-03-30) (MTGO Support)
  - Tokens
 
@@ -1124,7 +1155,6 @@ M11 - Magic 2011 (2010-07-16) (MTGO Support)
  - Tokens
 
 ARC - Archenemy (2010-06-18)
- - Promotional Schemas
  - Schemas
 
 DPA - Duels of the Planeswalkers (2010-06-04) (MTGO Support)
@@ -1199,15 +1229,14 @@ EVE - Eventide (2008-07-25) (MTGO Support)
 SHM - Shadowmoor (2008-05-02) (MTGO Support)
  - Promos
  - Tokens
+P15A - 15th Anniversary Cards (2008-04-01)
+
 
 MOR - Morningtide (2008-01-19) (MTGO Support)
  - Promos
  - Tokens
 
 WPN - Wizards Play Network (2008-01-01)
- - Promos 2008
- - Promos 2009
- - Promos 2010
  - Promos 2011
  - Promos 2012
  - Promos 2021
@@ -1234,9 +1263,56 @@ FUT - Future Sight (2007-05-04) (MTGO Support)
  - Promos
  - Tokens
 
+PPRO - Pro Tour (2007-02-09)
+ - 2006
+ - 2008
+ - 2009
+ - 2010
+ - 2011
+ - 2015
+ - 2016
+ - 2017
+ - 2018
+ - 2019
+ - 2020
+ - 2022
+
 PLC - Planar Chaos (2007-02-02) (MTGO Support)
  - Promos
  - Tokens
+
+GPP - Grand Prix (2007-01-01)
+ - Grand Prix 2007 Promos
+ - Grand Prix 2008 Promos
+ - Grand Prix 2009 Promos
+ - Grand Prix 2010 Promos
+ - Grand Prix 2011 Promos
+ - Grand Prix 2012 Promos
+ - Grand Prix 2013 Promos
+ - Grand Prix 2014 Promos
+ - Grand Prix 2015 Promos
+ - Grand Prix 2016 Promos
+ - Grand Prix 2017 Promos
+ - Grand Prix 2018 Promos
+
+PRES - Resale Promos (2007-01-01)
+ - 2007
+ - 2008
+ - 2009
+ - 2010
+ - 2011
+ - 2012
+ - 2013
+ - 2014
+ - 2015
+ - 2016
+ - 2017
+ - 2018
+ - 2019
+ - 2020
+ - 2021
+ - 2022
+ - 2023
 
 HHO - Happy Holidays (2006-12-31)
  - Card Variations
@@ -1258,6 +1334,7 @@ PMPS - Magic Premiere Shop (2006-09-01)
  - 2011
 
 CSP - Coldsnap (2006-07-21) (MTGO Support)
+ - Preconstructed Reprint Cards
  - Promos
  - Theme Decks
  - Tokens
@@ -1266,6 +1343,11 @@ DIS - Dissension (2006-05-05) (MTGO Support)
  - Promos
  - Tokens
 
+PCMP - Champs and States (2006-03-18)
+ - 2006
+ - 2007
+ - 2008
+
 GPT - Guildpact (2006-02-03) (MTGO Support)
  - Card Variations
  - Promos
@@ -1273,12 +1355,40 @@ GPT - Guildpact (2006-02-03) (MTGO Support)
 
 PHUK - Hachette UK (2006-01-01)
 
-GTW - Gateway (2006-01-01)
+PJAS - Junior Series APAC (2006-01-01)
  - 2006
  - 2007
  - 2008
 
+PDCI - DCI Promos (2006-01-01)
+ - 2006-01
+ - 2006-10
+ - 2007-02
+ - 2007-05
+ - 2007-10
+ - 2007-11
+ - 2008-02
+ - 2008-05
+ - 2008-08
+ - 2008-10
+ - 2009-02
+ - 2009-05
+ - 2009-07
+ - 2009-09
+ - 2009-10
+ - 2010-02
+ - 2010-05
+ - 2010-07
+ - 2010-09
+ - 2010-10
+ - 2011-02
+ - 2011-05
+ - 2011-07
+
+P2HG - Two-Headed Giant Tournament (2005-12-09)
+
 RAV - Ravnica: City of Guilds (2005-10-07) (MTGO Support)
+ - Promos
  - Tokens
 
 PSAL - Salvat 2005 (2005-08-22)
@@ -1297,7 +1407,14 @@ BOK - Betrayers of Kamigawa (2005-02-04) (MTGO Support)
  - Promos
  - Tokens
 
+PJSE - Junior Series Europe (2005-01-01)
+ - 2005
+ - 2006
+ - 2007
+ - 2008
+
 UH - Unhinged (2004-11-19)
+ - Foil-Only Booster Cards
  - Promos
 
 COK - Champions of Kamigawa (2004-10-01) (MTGO Support)
@@ -1315,6 +1432,7 @@ FD - Fifth Dawn (2004-06-04) (MTGO Support)
  - Tokens
 
 DS - Darksteel (2004-02-06) (MTGO Support)
+ - Alternate Art
  - Promos
  - Tokens
 
@@ -1329,6 +1447,7 @@ WC03 - World Championship Decks 2003 (2003-08-06)
  - Wolfgang Eder
 
 8E - Eighth Edition (2003-07-28) (MTGO Support)
+ - Alternate Art
  - Promos
 
 BT - Box Topper (2003-07-26)
@@ -1361,6 +1480,16 @@ OVNT - Vintage Championship (2003-01-01)
  - 2021
  - 2022
 
+PMOA - Magic Online Avatars (2003-01-01)
+
+PJJT - Japan Junior Tournament (2003-01-01)
+ - 2003
+ - 2004
+ - 2005
+ - 2006
+ - 2007
+ - 2008
+
 ON - Onslaught (2002-10-07) (MTGO Support)
  - Promos
 
@@ -1369,6 +1498,8 @@ WC02 - World Championship Decks 2002 (2002-08-14)
  - Carlos Romao
  - Raphael Levy
  - Sim Han How
+
+PHJ - Hobby Japan Promos (2002-07-01)
 
 PRM - Magic Online Promos (2002-06-24) (MTGO Support)
  - MTG Online Promos 2003
@@ -1398,6 +1529,7 @@ TO - Torment (2002-02-04) (MTGO Support)
  - Promos
 
 OD - Odyssey (2001-10-01) (MTGO Support)
+ - Alternate Art
  - Card Variations
  - Promos
 
@@ -1417,6 +1549,7 @@ AP - Apocalypse (2001-06-04) (MTGO Support)
  - Foil-Only Booster Cards
 
 PS - Planeshift (2001-01-05) (MTGO Support)
+ - Alternate Art
  - Promos
 
 MPR - Magic Player Rewards (2001-01-01)
@@ -1445,11 +1578,15 @@ WC00 - World Championship Decks 2000 (2000-08-02)
  - Tom Van de Logt
 
 PY - Prophecy (2000-06-05) (MTGO Support)
+ - Alternate Art
+ - Promos
 
 S2 - Starter 2000 (2000-04-24) (MTGO Support)
 
 NE - Nemesis (2000-02-14) (MTGO Support)
  - Promos
+
+PELP - European Land Program (2000-02-05)
 
 OS - Cards 9x12 (2000-01-01)
 
@@ -1486,13 +1623,19 @@ BR - Battle Royale (1999-11-12) (MTGO Support)
 MM - Mercadian Masques (1999-10-04) (MTGO Support)
  - Promos
 
+PWOS - Wizards of the Coast Online Store (1999-09-04)
+
 WC99 - World Championship Decks 1999 (1999-08-04)
  - Jakub Slemr
  - Kai Budde
  - Mark Le Pine
  - Matt Linde
 
+PWOR - World Championship Promos (1999-08-04)
+
 UG2 - Unglued 2 (1999-08-01)
+
+PGRU - Guru (1999-07-12)
 
 S1 - Starter 1999 (1999-07-01) (MTGO Support)
 
@@ -1508,17 +1651,16 @@ P3 - Portal Three Kingdoms (1999-05-01) (MTGO Support)
 UL - Urza's Legacy (1999-02-15) (MTGO Support)
  - Promos
 
-AA - Alternate Art (1998-11-02)
- - Coldsnap Theme Decks
- - Darksteel
- - Eighth Edition
- - Invasion
- - Odyssey
- - Planeshift
- - Portal
- - Portal Second Age
- - Prophecy
- - Unhinged Foil
+PSUS - Junior Super Series (1999-01-01)
+ - Junior Super Series 1999
+ - Junior Super Series 2000
+ - Junior Super Series 2001
+ - Junior Super Series 2002
+ - Junior Super Series 2003
+ - Junior Super Series 2005
+ - Junior Super Series 2006
+ - Junior Super Series 2007
+ - Junior Super Series 2008
 
 AT - Anthologies (1998-11-01)
  - Tokens
@@ -1526,6 +1668,8 @@ AT - Anthologies (1998-11-01)
 US - Urza's Saga (1998-10-12) (MTGO Support)
  - Alternate Art
  - Promos
+
+PALP - ASIA Pacific Land Program (1998-09-01)
 
 UG - Unglued (1998-08-17)
  - Tokens
@@ -1584,6 +1728,7 @@ WC97 - World Championship Decks 1997 (1997-08-13)
 WL - Weatherlight (1997-06-09) (MTGO Support)
 
 PT - Portal (1997-06-01) (MTGO Support)
+ - Alternate Art
  - Demogame
  - Intro Pack
 
@@ -1597,8 +1742,12 @@ VI - Visions (1997-02-03) (MTGO Support)
 VG - Vanguard (1997-01-09) (MTGO Support)
 
 69 - Cards 6x9 (1997-01-01)
- - Arena 1997-1 Radiant
  - Duelist Media Inserts
+
+OLEP - Oversized League Prizes (1997-01-01)
+ - Arena 1997
+ - Arena 1998
+ - Arena 1999
 
 MV - Multiverse (1996-11-01)
 
@@ -1606,7 +1755,11 @@ MI - Mirage (1996-10-07) (MTGO Support)
  - Card Variations
  - Tokens
 
+PCEL - Celebration Cards (1996-08-14)
+
 RQS - Rivals Quick Start Set (1996-07-01)
+
+PLGM - DCI Legend Membership (1996-07-01)
 
 AL - Alliances (1996-06-10) (MTGO Support)
 
@@ -1625,8 +1778,19 @@ INT - Introductory (1996-01-02)
 
 PR - Promotional (1996-01-01)
  - 12x18 Jumbo Oversized
- - 15-th Anniversary
- - APAC Lands
+ - Armada Comic Book Media Inserts
+ - Box Topper
+ - Coro Coro Comic Book Media Inserts
+ - Gotta Magazine Media Inserts
+ - Kartefakt Magazine Media Inserts
+ - Magic Game Day
+ - Player's Guide Media Inserts
+ - Release Events Promos
+ - The Cardz Magazine Media Inserts
+ - The Duelist Magazine Media Inserts
+ - Top Deck Magazine Media Inserts
+
+PAL - Arena League (1996-01-01)
  - Arena League 1996
  - Arena League 1999
  - Arena League 2000
@@ -1637,39 +1801,8 @@ PR - Promotional (1996-01-01)
  - Arena League 2005
  - Arena League 2006
  - Arena League 2007
- - Armada Comic Book Media Inserts
- - Box Topper
- - Champs
- - Coro Coro Comic Book Media Inserts
- - DCI Legend Membership
- - European Lands
- - Gotta Magazine Media Inserts
- - Grand Prix Cards
- - GURU Lands
- - Harper Prism Book Promos
- - Hobby Japan Commemorative Cards
- - Japan Junior Tournament Promos
- - Junior APAC Series Promos
- - Junior Series Promos
- - Junior Super Series
- - Kartefakt Magazine Media Inserts
- - Magic Game Day
- - Magic Scholarship Series Promos
- - Media Inserts
- - Player's Guide Media Inserts
- - Prerelease Stamped
- - Pro Tour
- - Redemption Program Bonus Cards
- - Release Events Promos
- - Resale Promos
- - Summer of Magic Promos
- - The Cardz Magazine Media Inserts
- - The Duelist Magazine Media Inserts
- - Top Deck Magazine Media Inserts
- - Two-Headed Giant
- - Unique Cards
- - Wizards of the Coast Online Store Promos
- - Worlds Cards
+
+PRED - Redemption Program (1996-01-01)
 
 HL - Homelands (1995-11-01) (MTGO Support)
 
@@ -1688,6 +1821,8 @@ AS - Astral (1994-12-12)
  - MicroProse Promos
 
 FE - Fallen Empires (1994-11-01) (MTGO Support)
+
+PHRR - Harper Prism Book Promos (1994-09-01)
 
 DK - The Dark (1994-08-01) (MTGO Support)
  - Card Variations
@@ -1737,48 +1872,6 @@ DC - Digital Cards (1992-01-10)
  - MTG Online Vanguard Tokens
  - Shandalar Astral
  - Shandalar Tokens
-
-# Promotional Cards:
-* 12x18 - 12x18 Jumbo Oversized
-* 2HG - Two-Headed Giant
-* APAC - APAC Lands
-* Arena - Arena League 1999-2007
-* Armada - Armada Comic Book Media Inserts
-* BT - Box Topper
-* Cardz - The Cardz Magazine Media Inserts
-* Champs - Champs 2006
-* Coro Coro - Coro Coro Comic Book Media Inserts
-* DCI - DCI Legend Membership
-* Duelist - The Duelist Magazine Media Inserts
-* EURO - European Lands
-* Gateway - Gateway 2006
-* Gotta - Gotta Magazine Media Inserts
-* Grand Prix - Grand Prix
-* GURU - Guru Lands
-* Harper Prism - Harper Prism Book Promos
-* HH - Happy Holidays 2006-2007
-* Hobby - Hobby Japan Commemorative Cards
-* Japan Jr - Japan Junior Tournament Promos
-* Jr APAC Series - Junior APAC Series
-* Jr Series - Junior Series
-* Jr Super Series - Junior Super Series
-* Judge Gift - Judge Gifts 1999, 2004, 2006
-* Kartefakt - Kartefakt Magazine Media Inserts
-* MGD - Magic Game Day
-* MPR - Magic Player Rewards Promos 2001, 2003, 2004, 2005, 2006, 2007
-* MPS - Magic Premiere Shop Lands 2006
-* MSS - Magic Scholarship Series Promos
-* Online Store - Wizards of the Coast Online Store Promos
-* Player's Guide - Player's Guide Media Inserts
-* Pre dd MMMM yyyy - Prerelease Stamped since 2007
-* Pro Tour - Pro Tour 2007
-* Redemption - Redemption Program Bonus Cards
-* Rel - Release Events Promos
-* Resale - Resale Promos
-* SM - Summer of Magic Promos 2007
-* Top Deck - Top Deck Magazine Media Inserts
-* Unique - Unique cards printed only once
-* Worlds - Worlds Cards
 
 # Unsupported Editions:
 * 1999 Duelist Invitational Sealed
