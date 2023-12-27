@@ -4,5 +4,6 @@
 * Added 17 Kamigawa: Neon Dynasty Alchemy cards.
 * Added 2 Kamigawa: Neon Dynasty Set Extension cards.
 * Added 14 Store Championship 2023 cards.
+* Added 1 Nationals Promos card.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
