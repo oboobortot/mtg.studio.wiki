@@ -1,4 +1,4 @@
-# Version 3.198 (under development)
+# Version 3.198 (December 27, 2023)
 
 **Changes in database:**
 * Added 5 New Capenna Commander promo cards.
