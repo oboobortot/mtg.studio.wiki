@@ -1,3 +1,12 @@
+# Version 3.198 (December 27, 2023)
+
+**Changes in database:**
+* Added 5 New Capenna Commander promo cards.
+* Added 2 Throne of Eldraine Alchemy cards.
+* Added 1 Modern Horizons promo card.
+* Added 3 Aether Revolt card variations.
+* Added all cards from 3.197.
+
 # Version 3.197 (December 24, 2023)
 
 **Changes in database:**
