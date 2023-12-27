@@ -72,7 +72,7 @@ Here is an unordered list of what I have found so far.
 * Magic Workstation - http://www.magicworkstation.com (discontinued)
 * Magic: The Database Addons - http://alum.wpi.edu/~dan/mtdb.html (discontinued)
 * Magician - http://www.magician.googlepages.com/download.htm (discontinued)
-* MAGMA Magic Machine - http://www.magmamagicmachine.it (discontinued)
+* MAGMA Magic Machine - https://magicmachine.tripod.com (discontinued)
 * Manalink 2.0 - http://www.manalink.de/index.php#1 (discontinued)
 * MTG Card Manager - http://www.topdownloads.net/software/view.php?id=159591 (discontinued)
 * MTG DB - http://www.globware.com/freewareview.php?sid=26 (discontinued)
