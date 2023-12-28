@@ -16,6 +16,7 @@
 * Added 80 Dominaria United Datestamped promos.
 * Added 80 Streets of New Capenna Planerswalker stamped promos.
 * Added 80 Streets of New Capenna Datestamped promos.
+* Added 99 Commander Legends Battle for Baldur's Gate Datestamped promos.
 * Added 17 Kamigawa: Neon Dynasty Alchemy cards.
 * Added 2 Kamigawa: Neon Dynasty Set Extension cards.
 * Added 2 The Brothers' War Promo tokens.
