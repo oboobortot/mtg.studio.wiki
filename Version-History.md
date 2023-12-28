@@ -12,6 +12,8 @@
 * Added 80 March of the Machines Datestamped promos.
 * Added 80 Phyrexia: All Will Be One Planerswalker stamped promos.
 * Added 80 Phyrexia: All Will Be One Datestamped promos.
+* Added 80 Dominaria United Planerswalker stamped promos.
+* Added 80 Dominaria United Datestamped promos.
 * Added 17 Kamigawa: Neon Dynasty Alchemy cards.
 * Added 2 Kamigawa: Neon Dynasty Set Extension cards.
 * Added 2 The Brothers' War Promo tokens.
