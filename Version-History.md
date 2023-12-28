@@ -1,6 +1,7 @@
 # Version 3.199 (under development)
 
 **Changes in database:**
+* Added 30 Alchemy: Ixalan cards.
 * Added 17 Kamigawa: Neon Dynasty Alchemy cards.
 * Added 2 Kamigawa: Neon Dynasty Set Extension cards.
 * Added 14 Store Championship 2023 cards.
