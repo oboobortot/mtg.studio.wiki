@@ -4,6 +4,7 @@
 * Added 30 Alchemy: Ixalan cards.
 * Added 68 The Lost Caverns of Ixalan Planeswalker stamped promos.
 * Added 86 The Lost Caverns of Ixalan Datestamped promos.
+* Added 80 Wilds of Eldraine Planeswalker stamped promos.
 * Added 17 Kamigawa: Neon Dynasty Alchemy cards.
 * Added 2 Kamigawa: Neon Dynasty Set Extension cards.
 * Added 14 Store Championship 2023 cards.
