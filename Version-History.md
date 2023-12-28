@@ -14,6 +14,9 @@
 * Added 80 Phyrexia: All Will Be One Datestamped promos.
 * Added 17 Kamigawa: Neon Dynasty Alchemy cards.
 * Added 2 Kamigawa: Neon Dynasty Set Extension cards.
+* Added 2 The Brothers' War Promo tokens.
+* Added 80 The Brothers' War Planeswalker promos.
+* Added 89 The Brothers' War Datestamped promos. 
 * Added 14 Store Championship 2023 cards.
 * Added 1 Nationals Promos card.
 
