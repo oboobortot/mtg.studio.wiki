@@ -7,5 +7,6 @@
 * Added 9 Legacy Championship cards.
 * Added M15 Prerelease Challenge cards and tokens.
 * Added 4 Magic Player Rewards 2010 cards.
+* Added 2 Magic Player Rewards 2011 cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
