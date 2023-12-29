@@ -8,5 +8,6 @@
 * Added M15 Prerelease Challenge cards and tokens.
 * Added 4 Magic Player Rewards 2010 cards.
 * Added 2 Magic Player Rewards 2011 cards.
+* Added 63 The Brothers' War Retro Artifacts Double Rainbow Foil Serialized artifacts.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
