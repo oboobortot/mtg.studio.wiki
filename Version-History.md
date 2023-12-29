@@ -16,5 +16,6 @@
 * Added 22 Adventures in the Forgotten Realms Alchemy cards.
 * Added 50 The List cards.
 * Added 350 Eighth Edition Foil-Only Booster cards.
+* Added 7 Eighth Edition Starter Decks white border promos.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
