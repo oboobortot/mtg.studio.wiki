@@ -5,5 +5,6 @@
 * Added 3 Eldrich Moon cards.
 * Added 24 Khans of Tarkir alternate art cards.
 * Added 9 Legacy Championship cards.
+* Added M15 Prerelease Challenge cards and tokens.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
