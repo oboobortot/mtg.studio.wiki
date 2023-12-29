@@ -11,5 +11,6 @@
 * Added 63 The Brothers' War Retro Artifacts Double Rainbow Foil Serialized artifacts.
 * Added 3 The Brothers' War Southeast Asia tokens.
 * Added 3 Dominaria United Southeast Asia tokens.
+* Added 5 Dominaria United Japanese Promo tokens.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
