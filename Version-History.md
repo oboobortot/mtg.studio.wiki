@@ -15,5 +15,6 @@
 * Added 26 Innistrad: Crimson Vow Planeswalker stamped promos.
 * Added 22 Adventures in the Forgotten Realms Alchemy cards.
 * Added 50 The List cards.
+* Added 350 Eighth Edition Foil-Only Booster cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
