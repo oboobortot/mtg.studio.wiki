@@ -3,5 +3,6 @@
 **Changes in database:**
 * Added 5 Shadows over Inistrad Tamiyo's Journal card variations.
 * Added 3 Eldrich Moon cards.
+* Added 24 Khans of Tarkir alternate art cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
