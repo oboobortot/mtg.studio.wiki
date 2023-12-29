@@ -10,11 +10,11 @@
 * Added 80 The Lord of the Rings: Tales of Middle-earth Datestamped promos.
 * Added 54 March of the Machines Planeswalker stamped promos.
 * Added 80 March of the Machines Datestamped promos.
-* Added 80 Phyrexia: All Will Be One Planerswalker stamped promos.
+* Added 80 Phyrexia: All Will Be One Planeswalker stamped promos.
 * Added 80 Phyrexia: All Will Be One Datestamped promos.
-* Added 80 Dominaria United Planerswalker stamped promos.
+* Added 80 Dominaria United Planeswalker stamped promos.
 * Added 80 Dominaria United Datestamped promos.
-* Added 80 Streets of New Capenna Planerswalker stamped promos.
+* Added 80 Streets of New Capenna Planeswalker stamped promos.
 * Added 80 Streets of New Capenna Datestamped promos.
 * Added 99 Commander Legends Battle for Baldur's Gate Datestamped promos.
 * Added 17 Kamigawa: Neon Dynasty Alchemy cards.
