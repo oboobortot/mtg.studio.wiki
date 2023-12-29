@@ -1,6 +1,6 @@
 # Version 3.200 (under development)
 
 **Changes in database:**
-* Add more cards.
+* Added 5 Shadows over Inistrad Tamiyo's Journal card variations.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
