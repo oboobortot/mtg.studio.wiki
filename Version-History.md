@@ -1,6 +1,7 @@
 # Version 3.200 (under development)
 
 **Changes in database:**
+* Added 20 The Lord of the Rings: Tales of Middle-earth Serialized cards.
 * Added 5 Shadows over Inistrad Tamiyo's Journal card variations.
 * Added 3 Eldrich Moon cards.
 * Added 24 Khans of Tarkir alternate art cards.
