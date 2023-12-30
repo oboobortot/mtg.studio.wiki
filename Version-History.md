@@ -17,5 +17,6 @@
 * Added 50 The List cards.
 * Added 350 Eighth Edition Foil-Only Booster cards.
 * Added 7 Eighth Edition Starter Decks white border promos.
+* Added 296 Warhammer 40'000 Collector's Edition Surge foils.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
