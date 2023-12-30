@@ -2,6 +2,7 @@
 
 **Changes in database:**
 * Added 5 Streets of New Capenna Commander cards.
+* Added 8 Streets of New Capenna Commander Set Booster cards.
 * Added 20 The Lord of the Rings: Tales of Middle-earth Serialized cards.
 * Added 29 Tales of Middle-earth Commander Surge Foil Box Topper cards.
 * Added 5 Shadows over Inistrad Tamiyo's Journal card variations.
