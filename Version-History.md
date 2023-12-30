@@ -1,7 +1,8 @@
 # Version 3.200 (under development)
 
 **Changes in database:**
-* Added 4 Magic × Duel Masters promos.
+* Added 4 Magic × Duel Masters Japanese promos.
+* Added 3 Summer Vacation Promos 2022 Japanese promos.
 * Added 1 Kamigawa: Neon Dynasty Promos Planeswalker Stamped promo.
 * Added 1 Kamigawa: Neon Dynasty Promos Showcase Planeswalker Stamped promo card.
 * Added 79 Adventures in the Forgotten Realms promos.
