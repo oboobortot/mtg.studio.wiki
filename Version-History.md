@@ -3,6 +3,7 @@
 **Changes in database:**
 * Added 1 Kamigawa: Neon Dynasty Promos Planeswalker Stamped promo.
 * Added 1 Kamigawa: Neon Dynasty Promos Showcase Planeswalker Stamped promo card.
+* Added 79 Adventures in the Forgotten Realms promos.
 * Added 5 Streets of New Capenna Commander cards.
 * Added 8 Streets of New Capenna Commander Set Booster cards.
 * Added 20 Streets of New Capenna Extended Art cards.
