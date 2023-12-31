@@ -33,5 +33,6 @@
 * Added 4 Duel Decks: Elves vs. Inventors tokens.
 * Added 3 30th Anniversary Play promos.
 * Added 78 MTG Arena promos.
+* Added 26 Planeswalker Championship Japanese promos.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
