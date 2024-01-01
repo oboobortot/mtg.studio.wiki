@@ -36,6 +36,6 @@
 * Added 26 Planeswalker Championship Japanese promos.
 * Added 37 Media Insert cards.
 * Added 1 Miscellaneous Book promo.
-* Added 150+ Magic Online promos.
+* Added 146 Magic Online promos.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
