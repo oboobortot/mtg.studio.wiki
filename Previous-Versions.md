@@ -1,3 +1,11 @@
+# Version 3.201 (January 5, 2023)
+
+**Changes in database:**
+* Added 525 Secret Lair Drop cards.
+
+**Fixed bugs:**
+* Fixed bugs when selecting editions in Filter dialog.
+
 # Version 3.200 (January 2, 2024)
 
 **Changes in database:**
