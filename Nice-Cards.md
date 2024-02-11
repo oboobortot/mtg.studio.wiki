@@ -2,9 +2,10 @@ For the marketing art use: Journal, Codex, Tome, Book, Spellbook., Script, Map, 
 
 | Art      | Url |
 | ----------- | ----------- |
-| ![](https://cards.scryfall.io/art_crop/front/5/3/536f271e-5daa-4ffe-9dd4-0ccc48d6fb66.jpg) | https://scryfall.com/card/mkm/321/teysa-opulent-oligarch |
-| ![](https://cards.scryfall.io/art_crop/front/d/2/d2ac346a-fc46-4023-aa60-4d55170697dc.jpg) | https://scryfall.com/card/mkm/240/urgent-necropsy |
-| ![](https://cards.scryfall.io/art_crop/front/9/b/9b5a13dd-c2fd-432e-bc49-cc62d94d62a0.jpg) | https://scryfall.com/card/mkm/234/teysa-opulent-oligarch |
+| ![](https://cards.scryfall.io/art_crop/front/2/5/2525d613-c037-4170-9b07-da6f6d9440bc.jpg) | https://scryfall.com/card/clu/53 |
+| ![](https://cards.scryfall.io/art_crop/front/5/3/536f271e-5daa-4ffe-9dd4-0ccc48d6fb66.jpg) | https://scryfall.com/card/mkm/321 |
+| ![](https://cards.scryfall.io/art_crop/front/d/2/d2ac346a-fc46-4023-aa60-4d55170697dc.jpg) | https://scryfall.com/card/mkm/240 |
+| ![](https://cards.scryfall.io/art_crop/front/9/b/9b5a13dd-c2fd-432e-bc49-cc62d94d62a0.jpg) | https://scryfall.com/card/mkm/234 |
 | ![](https://cards.scryfall.io/art_crop/front/9/a/9af507ca-9b9b-4b1d-9195-b2fcd3c80246.jpg) | https://scryfall.com/card/trvr/3/angel |
 | ![](https://cards.scryfall.io/art_crop/front/e/b/eb911c1f-cc19-47a3-9908-5e04529a70c9.jpg) | https://scryfall.com/card/prm/102227/smothering-tithe |
 | ![](https://cards.scryfall.io/art_crop/front/9/c/9c8fe0d7-5c40-45fe-b3d8-47852380845e.jpg) | https://scryfall.com/card/tc14/1/angel |
