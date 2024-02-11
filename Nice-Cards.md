@@ -5,22 +5,21 @@ For the marketing art use: Journal, Codex, Tome, Book, Spellbook., Script, Map, 
 | ![](https://cards.scryfall.io/art_crop/front/d/2/d2ac346a-fc46-4023-aa60-4d55170697dc.jpg) | https://scryfall.com/card/mkm/240/urgent-necropsy |
 | ![](https://cards.scryfall.io/art_crop/front/9/b/9b5a13dd-c2fd-432e-bc49-cc62d94d62a0.jpg) | https://scryfall.com/card/mkm/234/teysa-opulent-oligarch |
 | ![](https://cards.scryfall.io/art_crop/front/9/a/9af507ca-9b9b-4b1d-9195-b2fcd3c80246.jpg) | https://scryfall.com/card/trvr/3/angel |
-| ![]() | https://scryfall.com/card/prm/102227/smothering-tithe |
-| ![]() | https://scryfall.com/card/tc14/1/angel |
-| ![]() | https://scryfall.com/card/tsoi/2/human-soldier |
-| ![]() | https://scryfall.com/card/tsoi/1/angel |
-| ![]() | https://scryfall.com/card/cn2/145/public-execution |
-| ![]() | https://scryfall.com/card/c15/234/teysa-envoy-of-ghosts |
-| ![]() | https://scryfall.com/card/afr/138/delina-wild-mage |
-| ![]() | https://scryfall.com/card/c20/73/akroma-angel-of-wrath |
-| ![]() | https://scryfall.com/card/sld/1455/liliana-vess-liliana-vess |
-| ![]() | https://scryfall.com/card/sld/1031/danitha-capashen-paragon |
-| ![]() | https://scryfall.com/card/eld/33/trapped-in-the-tower |
-| ![]() | https://scryfall.com/card/pwcs/2022-4/the-wandering-emperor |
-| ![]() | https://scryfall.com/card/plist/1322/ardent-plea |
-| ![]() | https://scryfall.com/card/afr/A-231/a-shessra-deaths-whisper |
-| ![]() | https://scryfall.com/card/pvow/258p/investigators-journal |
-| ![]() | https://scryfall.com/card/pclb/242s/monster-manual-zoological-study |
+| ![](https://cards.scryfall.io/art_crop/front/e/b/eb911c1f-cc19-47a3-9908-5e04529a70c9.jpg) | https://scryfall.com/card/prm/102227/smothering-tithe |
+| ![](https://cards.scryfall.io/art_crop/front/9/c/9c8fe0d7-5c40-45fe-b3d8-47852380845e.jpg) | https://scryfall.com/card/tc14/1/angel |
+| ![](https://cards.scryfall.io/art_crop/front/d/9/d9cbf36e-4044-4f08-9bae-f0dcb2455716.jpg) | https://scryfall.com/card/tsoi/2/human-soldier |
+| ![](https://cards.scryfall.io/art_crop/front/b/d/bdb975fe-ac30-4249-bb55-7efb64645e4d.jpg) | https://scryfall.com/card/tsoi/1/angel |
+| ![](https://cards.scryfall.io/art_crop/front/2/5/2503fe09-5b18-4bff-9431-1de4c161cafe.jpg) | https://scryfall.com/card/cn2/145/public-execution |
+| ![](https://cards.scryfall.io/art_crop/front/3/5/352d056d-6e7d-4647-acd8-69eb6cdcdf51.jpg) | https://scryfall.com/card/c15/234/teysa-envoy-of-ghosts |
+| ![](https://cards.scryfall.io/art_crop/front/e/8/e87459aa-af8f-4bd2-a310-151353083a2e.jpg) | https://scryfall.com/card/afr/138/delina-wild-mage |
+| ![](https://cards.scryfall.io/art_crop/front/d/5/d5f7a626-7b6b-41ba-a0f5-3aefe511b267.jpg) | https://scryfall.com/card/sld/1455/liliana-vess-liliana-vess |
+| ![](https://cards.scryfall.io/art_crop/front/b/f/bf204f62-999b-4a2c-95de-a733d9c54f1a.jpg) | https://scryfall.com/card/sld/1031/danitha-capashen-paragon |
+| ![](https://cards.scryfall.io/art_crop/front/9/7/974e84ce-5b51-4bd7-9a4d-b64d8f8f62d4.jpg) | https://scryfall.com/card/eld/33/trapped-in-the-tower |
+| ![](https://cards.scryfall.io/art_crop/front/6/e/6e0602c9-ee32-4aa1-a6e7-3b92e3d90152.jpg) | https://scryfall.com/card/pwcs/2022-4/the-wandering-emperor |
+| ![](https://cards.scryfall.io/art_crop/front/9/d/9d521737-ee07-4387-bc07-5ced53db374d.jpg) | https://scryfall.com/card/arb/1/ardent-plea |
+| ![](https://cards.scryfall.io/art_crop/front/4/e/4ef5fb8c-ee26-464e-bc89-47b2e4c39222.jpg) | https://scryfall.com/card/afr/A-231/a-shessra-deaths-whisper |
+| ![](https://cards.scryfall.io/art_crop/front/8/a/8aed74f5-ff08-4a79-ba13-0eda973b6956.jpg) | https://scryfall.com/card/pvow/258p/investigators-journal |
+| ![](https://cards.scryfall.io/art_crop/front/9/b/9b78aff6-02c8-491b-929d-c7318d31d39b.jpg) | https://scryfall.com/card/pclb/242s/monster-manual-zoological-study |
 | ![]() | https://scryfall.com/card/pclb/167s/caves-of-chaos-adventurer |
 | ![]() | https://scryfall.com/card/pclb/35s/noble-heritage |
 | ![]() | https://scryfall.com/card/pdmu/40s/academy-loremaster |
@@ -301,12 +300,14 @@ For the marketing art use: Journal, Codex, Tome, Book, Spellbook., Script, Map, 
 | ![]() | https://scryfall.com/card/e01/8/fiendslayer-paladin |
 | ![]() | https://scryfall.com/card/bng/58/archetype-of-finality |
 | ![]() | https://scryfall.com/card/rav/231/sisters-of-stone-death |
-| ![]() |  |
-| ![]() |  |
-| ![]() |  |
-| ![]() |  |
-| ![]() |  |
-| ![]() |  |
-| ![]() |  |
-| ![]() |  |
-| ![]() |  |
+| ![]() | https://scryfall.com/card/cns/2/backup-plan |
+| ![](https://cards.scryfall.io/art_crop/front/4/8/4816d092-e34b-4397-8599-43d8e85a8f39.jpg) | https://scryfall.com/card/dtk/225/narset-transcendent |
+| ![](https://cards.scryfall.io/art_crop/front/b/f/bf1ef8ec-d915-41f2-b087-3d6d82e3db85.jpg) | https://scryfall.com/card/c20/73/akroma-angel-of-wrath |
+| ![](https://cards.scryfall.io/art_crop/front/9/4/94e2221e-60c9-4880-9513-f7223772bb0b.jpg) | https://scryfall.com/card/sld/274/ob-nixilis-reignited |
+| ![](https://cards.scryfall.io/art_crop/front/b/1/b1c6df1d-7709-41e4-a79f-0dc722600191.jpg) | https://scryfall.com/card/jmp/209/bloodbond-vampire |
+| ![](https://cards.scryfall.io/art_crop/front/4/3/432dd78b-9520-4c28-8699-d7ff9c477070.jpg) | https://scryfall.com/card/ogw/106/devour-in-flames |
+| ![](https://cards.scryfall.io/art_crop/front/5/6/567697db-8d47-404f-b0da-b00409431f28.jpg) | https://scryfall.com/card/cmm/350/queen-marchesa |
+| ![](https://cards.scryfall.io/art_crop/front/2/e/2eac0eaa-55b2-444a-863d-c66769aab4ee.jpg) | https://scryfall.com/card/cmm/876/chandra-torch-of-defiance |
+| ![](https://cards.scryfall.io/art_crop/front/3/7/37fd303a-0a51-4931-9735-704ce8179a98.jpg) | https://scryfall.com/card/mm3/190/stoic-angel |
+| ![](https://cards.scryfall.io/art_crop/front/5/7/5790dd89-2be5-4a77-9450-2d3c1422bfc9.jpg) | https://scryfall.com/card/soi/245/the-gitrog-monster |
+| ![](https://cards.scryfall.io/art_crop/front/9/6/96a9079f-8b79-4b3b-afe4-494fa5052326.jpg) | https://scryfall.com/card/pz1/106/kaalia-of-the-vast |
