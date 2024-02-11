@@ -2,6 +2,7 @@ For the marketing art use: Journal, Codex, Tome, Book, Spellbook., Script, Map, 
 
 | Art      | Url |
 | ----------- | ----------- |
+| ![](https://cards.scryfall.io/art_crop/front/6/7/67570c1a-7107-41fb-bc09-a9d0c6d79b2b.jpg) | https://scryfall.com/card/clu/62 |
 | ![](https://cards.scryfall.io/art_crop/front/2/5/2525d613-c037-4170-9b07-da6f6d9440bc.jpg) | https://scryfall.com/card/clu/53 |
 | ![](https://cards.scryfall.io/art_crop/front/5/3/536f271e-5daa-4ffe-9dd4-0ccc48d6fb66.jpg) | https://scryfall.com/card/mkm/321 |
 | ![](https://cards.scryfall.io/art_crop/front/d/2/d2ac346a-fc46-4023-aa60-4d55170697dc.jpg) | https://scryfall.com/card/mkm/240 |
