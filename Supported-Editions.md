@@ -1,11 +1,43 @@
 # Currently we support:
 
+CLU - Ravnica: Clue Edition (2024-02-23)
+ - Front Cards
+ - Other Cards
+ - Shockland Box Topper
+
+MKM - Murders at Karlov Manor (2024-02-09)
+ - "Prism" Alternate Art
+ - Borderless Cards
+ - Dossier Showcases
+ - Extended Art
+ - Invisible Ink Showcases
+ - Magnified Showcases
+ - Promos
+ - Ravnica City Showcases
+ - Tokens
+
+MKC - Murders at Karlov Manor Commander (2024-02-09)
+ - Display Commanders
+ - Extended Art
+ - Tokens
+
+RVR - Ravnica Remastered (2024-01-12)
+ - Borderless Anime Cards
+ - Borderless Cards
+ - Retro Frame Cards
+ - Serialized Cards
+ - Tokens
+
+YLCI - Alchemy: Ixalan (2023-12-05)
+
 LCI - The Lost Caverns of Ixalan (2023-11-17) (MTGO Support)
  - Art Series
  - Borderless Cards
  - Bundle Basics
+ - Datestamped Promo Cards
  - Extended Art
  - Neon Ink
+ - Planeswalker Stamped Promo Cards
  - Promo Cards
  - Showcase Cards
  - Substitute Cards
@@ -36,9 +68,11 @@ WOE - Wilds of Eldraine (2023-09-08)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
+ - Datestamped Promo Cards
  - Extended Art
  - Japanese Promo Tokens
  - Jumpstart Cards
+ - Planeswalker Stamped Promo Cards
  - Promo Cards
  - Showcase Cards
  - Tokens
@@ -47,6 +81,8 @@ WOT - Wilds of Eldraine: Enchanting Tales (2023-09-08)
 
 WOC - Wilds of Eldraine Commander (2023-09-08)
  - Tokens
+
+PMDA - Magic × Duel Masters Promos (2023-09-08)
 
 PAGL - Angels: They're Just Like Us but Cooler and with Wings (2023-08-14)
 
@@ -71,6 +107,7 @@ LTR - The Lord of the Rings: Tales of Middle-earth (2023-06-23) (MTGO Support)
  - Alternate Art Borderless Cards
  - Art Series
  - Buy a Box
+ - Datestamped Promo Cards
  - Extended Art
  - Front Cards
  - Jumpstart Cards
@@ -110,8 +147,10 @@ MOM - March of the Machine (2023-04-21) (MTGO Support)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
+ - Datestamped Promo Cards
  - Extended Art
  - Jumpstart Cards
+ - Planeswalker Stamped Promo Cards
  - Promos
  - Showcase Cards
  - Substitute Cards
@@ -149,12 +188,14 @@ ONE - Phyrexia: All Will Be One (2023-02-10) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Compleat Foils
+ - Datestamped Promo Cards
  - Extended Art
  - Jumpstart Cards
  - Jumpstart Front Cards
  - Minigames
  - Oilslick Foils
  - Other Cards
+ - Planeswalker Stamped Promo Cards
  - Promos
  - Showcase Cards
  - Tokens
@@ -195,11 +236,15 @@ BRO - The Brothers' War (2022-11-18) (MTGO Support)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
+ - Datestamped Promo Cards
  - Extended Art
  - Jumpstart Cards
  - Jumpstart Front Cards
  - Minigames
+ - Planeswalker Stamped Promo Cards
+ - Promo Tokens
  - Promos
+ - Southeast Asia Tokens
  - Substitute Cards
  - Tokens
 
@@ -207,6 +252,9 @@ BRC - The Brothers' War Commander (2022-11-18) (MTGO Support)
  - Tokens
 
 BRR - The Brothers' War Retro Artifacts (2022-11-18) (MTGO Support)
+ - Double Rainbow Foil Serialized
+ - Retro Frame Artefacts
+ - Retro Schematic Artefacts
 
 BOT - Transformers (2022-11-18) (MTGO Support)
  - Shattered Glass Cards
@@ -217,7 +265,8 @@ SLC - Secret Lair 30th Anniversary Countdown Kit (2022-11-01)
 GN3 - Game Night: Free-for-All (2022-10-14)
  - Tokens
 
-40K - Warhammer 40,000 (2022-10-07)
+40K - Warhammer 40,000 Commander (2022-10-07)
+ - Collector's Edition Surge Foils
  - Etched Foil Display Commanders
  - Foil Commanders
  - Reprints
@@ -236,13 +285,17 @@ DMU - Dominaria United (2022-09-09) (MTGO Support)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
+ - Datestamped Promo Cards
  - Extended Art
+ - Japanese Promo Tokens
  - Jumpstart Cards
  - Jumpstart Front Cards
  - Minigames
+ - Planeswalker Stamped Promo Cards
  - Promos
  - Set Extensions
  - Showcase Cards
+ - Southeast Asia Tokens
  - Textured Foil Cards
  - Tokens
 
@@ -253,12 +306,18 @@ DMC - Dominaria United Commander (2022-09-09) (MTGO Support)
  - Reprints
  - Set Booster Cards
  - Tokens
+P30A - 30th Anniversary Play Promos (2022-09-02)
+
+
+PSVC - Summer Vacation Promos 2022 (2022-08-01)
 
 HA6 - Historic Anthology 6 (2022-07-28)
 
 EA1 - Explorer Anthology 1 (2022-07-28)
 
 SCH - Store Championships (2022-07-09)
+ - 2022
+ - 2023
 
 2X2 - Double Masters 2022 (2022-07-08) (MTGO Support)
  - Alternate Art Borderless Cards
@@ -276,6 +335,7 @@ CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Commander Decks
+ - Datestamped Promo Cards
  - Etched Foil-Only Cards
  - Extended Art
  - Minigames
@@ -284,7 +344,7 @@ CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Showcase Cards
  - Tokens
 
-YSNC - Alchemy New Capenna (2022-06-02)
+YSNC - Alchemy: New Capenna (2022-06-02)
 
 SNC - Streets of New Capenna (2022-04-29)
  - Alchemy Cards
@@ -293,10 +353,12 @@ SNC - Streets of New Capenna (2022-04-29)
  - Borderless Planeswalkers
  - Boxtoppers
  - Buy a Box
+ - Datestamped Promo Cards
  - Etched Foil-Only Cards
  - Extended Art
  - Gilded Foil Cards
  - Minigames
+ - Planeswalker Stamped Promo Cards
  - Promos
  - Set Extensions
  - Showcase Cards
@@ -306,11 +368,15 @@ SNC - Streets of New Capenna (2022-04-29)
 NCC - Streets of New Capenna Commander (2022-04-29) (MTGO Support)
  - Display Commanders
  - Extended Art
+ - Planeswalker Stamped Promo Cards
  - Promos
  - Reprints
+ - Set Booster Cards
  - Tokens
 
 GDY - Game Day Promos (2022-04-08)
+
+YNEO - Alchemy: Kamigawa (2022-03-17)
 
 PL22 - Year of the Tiger (2022-02-25)
 
@@ -320,12 +386,16 @@ NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
+ - Datestamped Promo Cards
  - Etched Foil-Only Cards
  - Extended Art
  - Minigames
  - Neon Ink
+ - Planeswalker Stamped Promo Cards
  - Promos
+ - Set Extensions
  - Showcase Cards
+ - Showcase Planeswalker Stamped Promo
  - Substitute Cards
  - Tokens
 
@@ -349,6 +419,7 @@ VOW - Innistrad: Crimson Vow (2021-11-19) (MTGO Support)
  - Dracula Series
  - Extended Art
  - Minigames
+ - Planeswalker Stamped Promo Cards
  - Promos
  - Showcase Cards
  - Substitute Cards
@@ -396,12 +467,15 @@ J21 - Jumpstart: Historic Horizons (2021-08-26)
  - Jumpstart Cards
 
 AFR - Adventures in the Forgotten Realms (2021-07-23) (MTGO Support)
+ - Alchemy Cards
  - Alternate Art Borderless Cards
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
+ - Datestamped Promo Cards
  - Extended Art
  - Minigames
+ - Planeswalker Stamped Promo Cards
  - Promos
  - Showcase Cards
  - Tokens
@@ -583,59 +657,121 @@ THB - Theros: Beyond Death (2020-01-24) (MTGO Support)
 
 SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - A Box of Rocks
+ - Absolute Annihilation
+ - All Will be One What-If Walkers
+ - Angels: They're Just Like Us but Cooler
  - April Fools
+ - Artist Series: Alayna Danner
+ - Artist Series: Aleksi Briclot
  - Artist Series: Johannes Voss
+ - Artist Series: John Avon
+ - Artist Series: Kev Walker
  - Artist Series: Magali Villeneuve
  - Artist Series: Mark Poole
+ - Artist Series: Nils Hamm
+ - Artist Series: Randy Vargas
+ - Artist Series: Rebecca Guay
+ - Artist Series: Ryan Alexander Lee
+ - Artist Series: Sam Burley
  - Artist Series: Seb McKinnon
  - Artist Series: Sidharth Chaturvedi
  - Artist Series: Thomas M. Baxa
+ - Artist Series: Victor Adame Minguez
  - Artist Series: Wayne Reynolds
+ - Bad to the Bones
  - Bitterblossom Dreams
  - Black is Magic
  - Blueprint Cards
+ - Brain Dead
  - Brutal Basic Lands
+ - Bugging' Out
+ - Caling All Hydra Heads
  - Can You Feel with a Heart of Steel
+ - City Styles
+ - Cool Ocean Breeze
+ - Creepshow
  - Culture Shocks
  - Dan Frazier Allied Signets
  - Dan Frazier Enemy Signets
+ - Dan Frazier's Mox Box
+ - Dan Frazier: Allied Talismans
+ - Dan Frazier: Enemy Talismans
+ - Death is Temporary, Metal is Forever
+ - Doctor Who: Dalek Lands
+ - Doctor Who: Regeneration
+ - Doctor Who: Weeping Angels
+ - Draw Your Hand
+ - Dungens & Dragons: Honor Among Thieves
  - Eldraine Wonderland
  - Every Dog Has Its Day
+ - Evil Dead
  - Explosion Sounds
  - Extra Life 2020
  - Extra Life 2021
+ - Extra Life 2022
  - Faerie, Faerie, Faerie Rad
  - Far Out, Man
  - Fblthp: Totally Lost
+ - Featuring: Gary Baseman
+ - Featuring: The Mountain Goats
  - Finally! Left-Handed Magic Cards
  - Foil Jumpstart Lands
+ - Fortnite
+ - Fortnite Locations
+ - From Cute to Brute
  - Full Sleeves: The Tattoo Pack
+ - Gift Wrapped
+ - Goblin & Squabblin'
  - Happy Little Gathering
  - Happy Yargle Day!
  - Heads I Win, Tails You Lose
  - Hope you Like Squirrels
+ - If Looks Could Kill
+ - Imaginary Friends
+ - In memoriam: Jaya Ballard
  - International Woman's Day
  - Introducing: Kaito Shizuki
+ - Jurassic World: Dr. Ian Malcolm
+ - Jurassic World: Life Breaks Free
+ - Just Add Milk!
  - Just Some Normal Guys
  - Kaleidoscope Killers
  - Kamigawa Ink
  - Kamigawa Manga
+ - Keep Partying Hard, Shred Harder
+ - Legendary Flyers (Not That Kind)
+ - LI'L Giri Saves The Day
  - LI'L Walkers
+ - LI'L'EEST Walkers
+ - LI'L'ER Walkers
+ - Look at the Kitties
+ - Magic: the Baseballing
  - Math is for Blockers
+ - Meditation on Nature
  - Mirrodinsanity
  - Monster Anatomy 101
  - Monster Moovie Marathon
  - Monstrous Menagerie
+ - More Adventures in Middle-Earth
  - Mother's Day
  - Mountain, Go
+ - Mycosynthwave
+ - Nature is Adorable
+ - Now on VHS!
  - OMG Kitties!
  - Ornithological Studies
  - Other Cards
+ - Paradise Frost
  - Party Hard, Shred Harder
  - Persistent Petitioners
+ - Phyrexian Faves
  - Phyrexian Praetors
  - Pictures of the Floating World
+ - Pixel Lands 02.jpg
  - Pixelnowlands.jpg
+ - Ponies: The Galloping 2
+ - Post Malone: Backstage Pass
+ - Post Malone: The Lands
  - Prime Slime
  - Psychedelic Show
  - Purrfection
@@ -643,35 +779,66 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Restless in Peace
  - Saturday Morning D&D
  - Secret Lair 30th Anniversary Countdown Kit
- - Secret Lair X Arcane
- - Secret Lair X MSCHF
+ - Secret Lair × Arcane
+ - Secret Lair × Blood Bowl
+ - Secret Lair × MSCHF
  - Seeing Visions
  - Shades not Included
+ - Showcase: All Will be One
+ - Showcase: Dominaria United
  - Showcase: Kaldheim
+ - Showcase: March of the Machines Vol. 1
+ - Showcase: March of the Machines Vol. 2
+ - Showcase: March of the Machines Vol. 3
  - Showcase: Midnight Hunt
  - Showcase: Neon Dynasty
  - Showcase: Streets of New Capenna
  - Showcase: Strixhaven
+ - Showcase: The Lost Caverns of Ixalan
  - Showcase: Zendikar Revisited
  - Special Guest: Fiona Staples
  - Special Guest: Jen Bartel
+ - Special Guest: Junji Ito
+ - Special Guest: Kozundan: Another Story
+ - Special Guest: Kozundan: The Lands
  - Special Guest: Matt Jukes
+ - Special Guest: Yoji Shinkawa
  - Special Guest: Yoko Shimizu
+ - SSSSSSNAKESSSSSS
  - Stained Glass Planeswalkers
  - Stranger Things
  - Street Fighter
+ - Tales of the Time Stoppers
  - Teferi's Time Trouble
  - Thalia: Beyond the Helvault
+ - The 90's Binder Experience
+ - The Art of Frank Frazetta
  - The Godzilla Lands
+ - The Meaning of Life, Maybe
  - The Path Not Traveled
+ - The Princess Bride
+ - The Sars Gaze Back
+ - The Space Beyond the Stars
  - The Walking Dead
+ - The Weirdest Pets In The Multiverse
  - Theros Stargazing Volume I-V
  - Thrilling Tales of the Undead
+ - Through the Wormhole
+ - Time Trouble Two
  - Tokens
+ - Tomb Raider
+ - Totally Spaced Out
+ - Transformers: One Shall Fall
+ - Transformers: Optimus Prime vs Megatron
+ - Transformers: Roll Out or Rise Up
  - Universes Within
  - Valentine's Day
  - Voracious Reader
+ - Warhammer 40,000: Orks
+ - Warhammer Age of Sigmar
  - Welcome to Castle Dracula
+ - Welcome to the Fungal
+ - Wizards of the Street
  - Year of the Rat
  - Zodiac Lands
 
@@ -681,8 +848,10 @@ GN2 - Game Night 2019 (2019-11-15) (MTGO Support)
  - Tokens
 
 MB1 - Mystery Booster (2019-11-07)
+ - Card Variations
  - Mystic Booster Playtest Cards 2019
  - Mystic Booster Playtest Cards 2021
+ - Other Cards
  - Retail Edition Foils
 
 PTG - Ponies: The Galloping (2019-10-22)
@@ -698,6 +867,17 @@ ELD - Throne of Eldraine (2019-10-04) (MTGO Support)
  - Promos
  - Showcase Cards
  - Tokens
+
+PWCS - Planeswalker Championship Promos (2019-10-01)
+ - 2019-10
+ - 2020-04
+ - 2020-10
+ - 2021-03
+ - 2021-10
+ - 2022-04
+ - 2022-09
+ - 2023-04
+ - 2023-09
 
 C19 - Commander 2019 (2019-08-23) (MTGO Support)
  - Oversized Cards
@@ -750,7 +930,7 @@ PUMA - Ultimate Masters: Box Toppers (2018-12-07)
 
 GNT - Game Night (2018-11-16) (MTGO Support)
 
-G18 - Gift Pack 2018 (2018-11-16)
+G18 - M19 Gift Pack (2018-11-16)
 
 GK1 - Guilds of Ravnica Guild Kit (2018-11-02)
  - Tokens
@@ -776,6 +956,12 @@ ANA - Arena New Player Experience (2018-07-14)
  - Guay Lands
  - Unhinged Lands
 
+PANA - MTG Arena Promos (2018-07-14)
+ - Alternate Art
+ - Basic Lands
+ - Brawl
+ - Mythic Edition
+
 M19 - Core Set 2019 (2018-07-13) (MTGO Support)
  - Promos
  - Standard Showdown
@@ -792,10 +978,12 @@ BBD - Battlebond (2018-06-08) (MTGO Support)
  - Tokens
 
 DOM - Dominaria (2018-04-27) (MTGO Support)
+ - Other Cards
  - Promos
  - Tokens
 
 DDU - Elves VS Inventors (2018-04-06)
+ - Tokens
 
 A25 - Masters 25 (2018-03-16) (MTGO Support)
  - Tokens
@@ -803,6 +991,8 @@ A25 - Masters 25 (2018-03-16) (MTGO Support)
 LNY - Lunar New Year (2018-02-16)
  - Promos 2018
  - Promos 2021
+
+PNAT - Nationals Promos (2018-01-25)
 
 RIX - Rivals of Ixalan (2018-01-19) (MTGO Support)
  - Promos
@@ -822,8 +1012,8 @@ IMA - Iconic Masters (2017-11-17) (MTGO Support)
 
 DDT - Merfolk VS Goblins (2017-11-10)
  - Tokens
+G17 - 2017 Gift Pack (2017-10-20)
 
-G17 - Gift Pack 2017 (2017-10-20)
 
 XLN - Ixalan (2017-09-29) (MTGO Support)
  - Promos
@@ -912,6 +1102,7 @@ EMA - Eternal Masters (2016-06-10) (MTGO Support)
  - Tokens
 
 SOI - Shadows over Innistrad (2016-04-08) (MTGO Support)
+ - Card Variation
  - Promos
  - Tokens
 
@@ -979,6 +1170,7 @@ C14 - Commander 2014 (2014-11-07) (MTGO Support)
  - Tokens
 
 KTK - Khans of Tarkir (2014-09-26) (MTGO Support)
+ - Other Cards
  - Promos
  - Tokens
 
@@ -990,6 +1182,9 @@ M15 - Magic 2015 (2014-07-18) (MTGO Support)
  - Clash Pack
  - Promos
  - Starter Decks
+ - Tokens
+
+PPC1 - M15 Prerelease Challenge (2014-07-12)
  - Tokens
 
 VMA - Vintage Masters (2014-06-16) (MTGO Support)
@@ -1217,6 +1412,8 @@ CON - Conflux (2009-02-06) (MTGO Support)
  - Promos
  - Tokens
 
+PBOOK - Miscellaneous Book Promos (2009-01-27)
+
 JVC - Jace VS Chandra (2008-11-07) (MTGO Support)
  - Tokens
 
@@ -1398,7 +1595,7 @@ PJAS - Junior Series APAC (2006-01-01)
 P2HG - Two-Headed Giant Tournament (2005-12-09)
 
 RAV - Ravnica: City of Guilds (2005-10-07) (MTGO Support)
- - Promo
+ - Promos
  - Tokens
 
 PSAL - Salvat 2005 (2005-08-22)
@@ -1458,7 +1655,9 @@ WC03 - World Championship Decks 2003 (2003-08-06)
 
 8E - Eighth Edition (2003-07-28) (MTGO Support)
  - Alternate Art
+ - Foil-Only Booster Cards
  - Promos
+ - Starter Decks
 
 BT - Box Topper (2003-07-26)
 
@@ -1512,25 +1711,6 @@ WC02 - World Championship Decks 2002 (2002-08-14)
 PHJ - Hobby Japan Promos (2002-07-01)
 
 PRM - Magic Online Promos (2002-06-24) (MTGO Support)
- - MTG Online Promos 2003
- - MTG Online Promos 2004
- - MTG Online Promos 2005
- - MTG Online Promos 2006
- - MTG Online Promos 2008
- - MTG Online Promos 2009
- - MTG Online Promos 2010
- - MTG Online Promos 2011
- - MTG Online Promos 2012
- - MTG Online Promos 2013
- - MTG Online Promos 2014
- - MTG Online Promos 2015
- - MTG Online Promos 2016
- - MTG Online Promos 2017
- - MTG Online Promos 2018
- - MTG Online Promos 2019
- - MTG Online Promos 2020
- - MTG Online Promos 2021
- - MTG Online Promos 2022
 
 JU - Judgment (2002-05-27) (MTGO Support)
  - Promos
@@ -1589,7 +1769,7 @@ WC00 - World Championship Decks 2000 (2000-08-02)
 
 PY - Prophecy (2000-06-05) (MTGO Support)
  - Alternate Art
- - Promo
+ - Promos
 
 S2 - Starter 2000 (2000-04-24) (MTGO Support)
 
@@ -1816,24 +1996,10 @@ INT - Introductory (1996-01-02)
 
 PR - Promotional (1996-01-01)
  - 12x18 Jumbo Oversized
- - Armada Comic Book Media Inserts
  - Box Topper
- - Coro Coro Comic Book Media Inserts
- - Gotta Magazine Media Inserts
- - Hobby Japan Commemorative Cards
- - Kartefakt Magazine Media Inserts
  - Magic Game Day
- - Magic Scholarship Series Promos
- - Media Inserts
- - Player's Guide Media Inserts
- - Prerelease Stamped
- - Redemption Program Bonus Cards
  - Release Events Promos
- - Summer of Magic Promos
- - The Cardz Magazine Media Inserts
  - The Duelist Magazine Media Inserts
- - Top Deck Magazine Media Inserts
- - Worlds Cards
 
 HL - Homelands (1995-11-01) (MTGO Support)
 
@@ -1847,6 +2013,21 @@ IA - Ice Age (1995-06-01) (MTGO Support)
 
 4E - Fourth Edition (1995-04-01) (MTGO Support)
  - Card Variations
+
+PMEI - Media Inserts (1995-01-01)
+ - 1995
+ - 1996
+ - 1997
+ - 1999
+ - 2000
+ - 2001
+ - 2010
+ - 2011
+ - 2019
+ - 2020
+ - 2021
+ - 2022
+ - 2023
 
 AS - Astral (1994-12-12)
  - MicroProse Promos
@@ -1883,7 +2064,6 @@ B - Beta (1993-10-04) (MTGO Support)
 A - Alpha (1993-08-05) (MTGO Support)
 
 FL - Foreign Language (1992-01-11)
- - Eighth Edition
  - Homelands
  - Legends
  - Nemesis
