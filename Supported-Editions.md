@@ -1,11 +1,21 @@
 # Currently we support:
 
-CLU - Ravnica: Clue Edition (2024-02-23)
+PIP - Fallout (2024-03-08)
+ - Extended Art
+ - Other Cards
+ - Promos
+ - Serialized Bobbleheads
+ - Showcases
+ - Surge Foil Display Commander
+ - Surge Foils
+ - Tokens
+
+CLU - Ravnica: Clue Edition (2024-02-23) (MTGO Support)
  - Front Cards
  - Other Cards
  - Shockland Box Topper
 
-MKM - Murders at Karlov Manor (2024-02-09)
+MKM - Murders at Karlov Manor (2024-02-09) (MTGO Support)
  - "Prism" Alternate Art
  - Borderless Cards
  - Dossier Showcases
