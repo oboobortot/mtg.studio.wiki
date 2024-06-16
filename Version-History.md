@@ -6,5 +6,6 @@
 * Added Outlaws of Thunder Junction Alchemy cards.
 * Added Outlaws of Thunder Junction Art Series cards.
 * Added Outlaws of Thunder Junction Commander cards and tokens.
+* Added The Big Score cards and tokens.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
