@@ -1,5 +1,46 @@
 # Currently we support:
 
+MH3 - Modern Horizons 3 (2024-06-14)
+ - '97 Classic Prints
+ - Art Series
+ - Borderless Cards
+ - Etched Foil
+ - Extended Art
+ - Promos
+ - Ripple Foils
+ - Textured Foils
+ - Tokens
+
+M3C - Modern Horizons 3 Commander (2024-06-14)
+ - Borderless Profile
+ - Etched Foils
+ - Extended Art
+ - Ripple Foil Profiles
+ - Tokens
+
+OTJ - Outlaws of Thunder Junction (2024-04-19) (MTGO Support)
+ - Alchemy Cards
+ - Art Series
+ - Borderless Cards
+ - Extended Art
+ - Other Cards
+ - Promotional Cards
+ - Tokens
+ - Wanted Posters
+
+OTC - Outlaws of Thunder Junction Commander (2024-04-19)
+ - Extended Art
+ - Tokens
+
+BIG - The Big Score (2024-04-19)
+ - Extended Art
+ - Tokens
+ - Vault Frames
+
+OTP - Breaking News (2024-04-19)
+ - Textured Foils
+ - Tokens
+
 PIP - Fallout (2024-03-08)
  - Extended Art
  - Other Cards
@@ -61,7 +102,6 @@ REX - Jurassic World Collection (2023-11-17) (MTGO Support)
  - Tokens
 
 SPG - Special Guests (2023-11-17)
- - Other Cards
 
 WHO - Doctor Who (2023-10-13)
  - Display Commanders
