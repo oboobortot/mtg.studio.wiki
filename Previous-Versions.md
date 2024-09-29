@@ -1,7 +1,12 @@
-# Version 3.204 (September 29, 2024)
+# Version 3.205 (September 29, 2024)
 
 **Changes in application:**
 * MTG Studio is now FREE (as beer). Removed license management.
+
+# Version 3.204 (August 19, 2024)
+
+**Changes in database:**
+* Fixed missing sets from 3.203.
 
 # Version 3.203 (July 14, 2024)
 
