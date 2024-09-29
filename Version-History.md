@@ -1,6 +1,6 @@
-# Version 3.204 (under development)
+# Version 3.206 (under development)
 
-**Changes in application:**
-* MTG Studio is now FREE (as beer). Removed license management.
+**Changes in database:**
+* Added more cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
