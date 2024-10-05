@@ -1,5 +1,9 @@
 # Currently we support:
 
+MB2 - Mystery Booster 2 (2024-08-02)
+ - Alchemy Cards
+ - Playtest Cards
+
 MH3 - Modern Horizons 3 (2024-06-14)
  - '97 Classic Prints
  - Art Series
