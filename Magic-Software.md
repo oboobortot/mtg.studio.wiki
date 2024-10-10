@@ -32,6 +32,7 @@ Here is an unordered list of what I have found so far.
 * MTG Forge - https://www.slightlymagic.net/forum/viewforum.php?f=26
 * MTG News - https://github.com/djpiper28/MTG-News-App
 * MTG Online - https://magic.wizards.com/en/mtgo
+* MTG Salvation - https://www.mtgsalvation.com
 * MTG Scanner - https://mtg-scanner.fileplanet.com/apk
 * MTG Unofficial - https://mtg-unofficial.fileplanet.com/apk
 * MTG Wishlist - https://mtg-wishlist.fileplanet.com/apk
