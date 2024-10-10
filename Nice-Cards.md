@@ -1,4 +1,6 @@
-For the marketing art use: Journal, Codex, Tome, Book, Spellbook., Script, Map, Manual, Grimoire, Deck or some of the cards below.
+For the marketing art use:
+* Journal | Codex | Tome | Book | Spellbook | Script | Map | Manual | Scroll | Grimoire | Deck
+* Money| Gold
 
 | Art         | Url |
 | ----------- | ----------- |
