@@ -12,6 +12,7 @@ Here is an unordered list of what I have found so far.
 * Magarena - https://www.slightlymagic.net/forum/viewforum.php?f=82
 * Magic Album - https://www.slightlymagic.net/forum/viewforum.php?f=32
 * Magic Collection Manager - http://sourceforge.net/projects/magiccollection
+* Magic Gathering IO - https://magicthegathering.io
 * Magic Set Editor - http://magicseteditor.sourceforge.net
 * Magic the Gatherting Puzzle Quest - https://magic-the-gathering-puzzle-quest.fileplanet.com/apk
 * Manalink 3.0 - https://www.slightlymagic.net/forum/viewforum.php?f=25
