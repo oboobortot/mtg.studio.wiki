@@ -21,6 +21,7 @@ Here is an unordered list of what I have found so far.
 * MTG Cards Info - https://mtg-cards-info.fileplanet.com/apk
 * MTG Combos - https://mtgcombos.com (has Combos)
 * MTG Companion - https://magic.wizards.com/en/products/companion-app
+* MTG Deck Analyzer - https://mtg.deckanalyzer.com/#decks
 * MTG Deck Builder - http://www.mtgvault.com
 * MTG Familiar - https://mtg-familiar.fileplanet.com/apk
 * MTG Forge - https://www.slightlymagic.net/forum/viewforum.php?f=26
