@@ -1,5 +1,8 @@
 # Version 3.207 (under development)
 
+** Changes in application:**
+* Updated the Transformers expansion symbol to the correct transformers head.
+
 **Changes in database:**
 * Added more cards.
 
