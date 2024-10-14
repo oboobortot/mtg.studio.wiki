@@ -22,6 +22,7 @@ Here is an unordered list of what I have found so far.
 * Mox Diamong - https://www.moxdiamond.com (has Combos)
 * MTGATracker - https://www.softpedia.com/get/Gaming-Related/MTGATracker.shtml
 * MTG Arena - https://magic.wizards.com/en/mtgarena?source=MX_Nav2020
+* MTG Artist Connection - https://www.mtgartistconnection.com (artist contacts and signing cards)
 * MTG Cards Info - https://mtg-cards-info.fileplanet.com/apk
 * MRG Collection Builder - https://mtgcollectionbuilder.com
 * MTG Combos - https://mtgcombos.com (has Combos)
