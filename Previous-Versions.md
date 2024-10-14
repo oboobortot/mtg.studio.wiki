@@ -1,3 +1,13 @@
+# Version 3.206 (October 14, 2024)
+
+**Changes in database:**
+* Added Mystery Booster 2 set cards.
+
+**Changes in web site:**
+* Removed references to MTG Studio being paid since it is free from version 3.205.
+* Added Uptime badge and status page https://status.mtg.studio to wiki.
+* Added build badges for the Linux, Mac, Windows, Web, Android, iOS builds to wiki page.
+
 # Version 3.205 (September 29, 2024)
 
 **Changes in application:**
