@@ -3,6 +3,7 @@
 **Changes in application:**
 * Updated the Transformers expansion symbol to the correct transformers head.
 * Correctly render the mana cost for phyrexian colorless mana.
+* Updated about box with the up to date support email address.
 
 **Changes in database:**
 * Added more cards.
@@ -10,5 +11,9 @@
 **Changes in web site:**
 * Added detials on the high quality of the database in Downloads page.
 * Defaulted to Dark theme.
+
+**Fixed bugs:**
+* Fixed a regression from 3.206 when using the Card Art | Top and Card Art | Bottom menu commands raising an error.
+* Fixed the Options | Morph icon to be the correct one.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
