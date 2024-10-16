@@ -15,5 +15,8 @@
 **Fixed bugs:**
 * Fixed a regression from 3.206 when using the Card Art | Top and Card Art | Bottom menu commands raising an error.
 * Fixed the Options | Morph icon to be the correct one.
+* Fixed the checked state visualization in Card Art menu and card art popup for Card Art size, Align Left/Right, Top/Bottom.
+* Fixed Search | General Filter check states of the menus.
+* Fixed the checked state of the File | Mode menus.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
