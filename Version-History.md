@@ -2,6 +2,7 @@
 
 **Changes in application:**
 * Updated the Transformers expansion symbol to the correct transformers head.
+* Correctly render the mana cost for phyrexian colorless mana.
 
 **Changes in database:**
 * Added more cards.
