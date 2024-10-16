@@ -9,6 +9,10 @@
 **Changes in database:**
 * Added more cards.
 
+**Changes in installation:**
+* Removed the License Agreement page since we already do so upon MTG Studio start.
+* Removed sample decks from Installation.
+
 **Changes in web site:**
 * Added detials on the high quality of the database in Downloads page.
 * Defaulted to Dark theme.
