@@ -19,5 +19,6 @@
 * Fixed the checked state visualization in Card Art menu and card art popup for Card Art size, Align Left/Right, Top/Bottom.
 * Fixed Search | General Filter check states of the menus.
 * Fixed the checked state of the File | Mode menus.
+* Fixed an exception being raised when closing the application (no user impact). 
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
