@@ -24,5 +24,6 @@
 * Fixed an exception being raised when closing the application (no user impact).
 * Fixed correctly to display the shortcuts which do not have a menu image associated with them in Tools | Options | Shortcuts menu.
 * Fixed not displaying the default icon for abilities which do not have an icon assigned in Abilities tree.
+* Fixed the font of the selected mode in File | Mode to be same size as the non-selected modes.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
