@@ -4,7 +4,7 @@
 * Updated the Transformers expansion symbol to the correct transformers head.
 * Correctly render the mana cost for phyrexian colorless mana.
 * Updated about box with the up to date support email address.
-* Search | General Filter for Shandalar, Magic Interactive Encyclopedia, Magic Workstation and Shandalar are not visible in the Serarch menu by default any more (just in in Toolbars | Customization). In order this change to be in effect one must delete the mtgstudio.desk file from the Configuration folder.
+* Search | General Filter for Shandalar, Magic Interactive Encyclopedia, Magic Workstation and Shandalar are not visible in the Serarch menu by default any more (just in in Toolbars | Customization). In order this change to be in effect one must delete the mtgstudio.menus file from the Configuration folder.
 
 **Changes in database:**
 * Added more cards.
