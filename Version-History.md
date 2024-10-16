@@ -7,6 +7,9 @@
 * Search | General Filter for Shandalar, Magic Interactive Encyclopedia, Magic Workstation and Shandalar are not visible in the Serarch menu by default any more (just in in Toolbars | Customization). In order this change to be in effect one must delete the mtgstudio.menus file from the Configuration folder.
 * File | Mode | Collection from Card Pool is now the default mode in MTG Studio after a fresh install.
 
+**Changes in database:**
+* Fixed 1500+ card notes to have proper new lines.
+
 **Changes in installation:**
 * Removed the License Agreement page since we already do so upon MTG Studio start.
 * Removed sample decks from Installation.
