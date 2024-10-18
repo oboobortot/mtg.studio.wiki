@@ -7,7 +7,8 @@
 * Search | General Filter for Shandalar, Magic Interactive Encyclopedia, Magic Workstation and Shandalar are not visible in the Serarch menu by default any more (just in in Toolbars | Customization). In order this change to be in effect one must delete the mtgstudio.menus file from the Configuration folder.
 * File | Mode | Collection from Card Pool is now the default mode in MTG Studio after a fresh install.
 * Card Art is fetched from the GitHub repo https://github.com/gaddlord/mtg.studio.art
-* Added Collector No to Rules ([Issue 751](https://github.com/gaddlord/mtg.studio/issues/751))
+* Added 'Name as Printed' to Rules ([Issue 763](https://github.com/gaddlord/mtg.studio/issues/763))
+* Added 'Collector No' to Rules ([Issue 751](https://github.com/gaddlord/mtg.studio/issues/751))
 
 **Changes in database:**
 * Fixed 1500+ card notes to have proper new lines.
