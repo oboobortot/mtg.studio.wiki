@@ -9,6 +9,7 @@
 * Card Art is fetched from the GitHub repo https://github.com/gaddlord/mtg.studio.art
 * Added 'Name as Printed' to Rules ([Issue 763](https://github.com/gaddlord/mtg.studio/issues/763))
 * Added 'Collector No' to Rules ([Issue 751](https://github.com/gaddlord/mtg.studio/issues/751))
+* Artist's name in original language is displayed after the artist name in English ([Issue 749](https://github.com/gaddlord/mtg.studio/issues/749))
 
 **Changes in database:**
 * Fixed 1500+ card notes to have proper new lines.
