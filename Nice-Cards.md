@@ -4,6 +4,7 @@ For the marketing art use:
 
 | Art         | Url |
 | ----------- | ----------- |
+| ![](https://cards.scryfall.io/art_crop/front/c/6/c6440439-7178-4a97-9e18-7fdef4b02678.jpg) | https://scryfall.com/card/blb/391/flame-lash |
 | | https://scryfall.com/card/dtk/225/narset-transcendent |
 | | https://scryfall.com/card/soi/245/the-gitrog-monster |
 | | https://scryfall.com/card/mh3/290/kaalia-of-the-vast |
