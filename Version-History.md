@@ -14,6 +14,7 @@
 * Validate Card Art is removed from the Tools menu but still available in Toolbars | Customize.
 
 **Changes in database:**
+* Added Bloomburrow set cards and tokens.
 * Fixed 1500+ card notes to have proper new lines.
 * Added all alternative names of artists which have non-English characters in their original name.
 
