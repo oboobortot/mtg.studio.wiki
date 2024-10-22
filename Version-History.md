@@ -15,6 +15,7 @@
 
 **Changes in database:**
 * Added Bloomburrow set cards and tokens.
+* Added Bloomburrow Commander set cards and tokens.
 * Fixed 1500+ card notes to have proper new lines.
 * Added all alternative names of artists which have non-English characters in their original name.
 
