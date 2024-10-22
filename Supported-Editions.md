@@ -4,6 +4,27 @@ MB2 - Mystery Booster 2 (2024-08-02)
  - Alchemy Cards
  - Playtest Cards
 
+BLB - Bloomburrow (2024-08-02)
+ - Alchemy Cards
+ - Art Series
+ - Borderless Cards
+ - Date Stamped Promo Cards
+ - Deck Lands
+ - Extended Art
+ - Planeswalker Stamped Promo Cards
+ - Promotional Cards
+ - Raised Foils
+ - Showcase Cards
+ - Starter Decks
+ - Tokens
+
+BLC - Bloomburrow Commander (2024-08-02)
+ - Borderless Cards
+ - Extended Art
+ - Promotional Cards
+ - Raised Foils
+ - Tokens
+
 MH3 - Modern Horizons 3 (2024-06-14)
  - '97 Classic Prints
  - Art Series
