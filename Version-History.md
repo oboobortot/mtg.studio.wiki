@@ -12,6 +12,7 @@
 * Artist's name in original language is displayed after the artist name in English ([Issue 749](https://github.com/gaddlord/mtg.studio/issues/749))
 * Add † symbol to Artists which passed away ([Issue 767](https://github.com/gaddlord/mtg.studio/issues/767))
 * Validate Card Art is removed from the Tools menu but still available in Toolbars | Customize.
+* Removed Gatherer card art since they do not have most of the cards.
 
 **Changes in database:**
 * Added Bloomburrow set cards and tokens.
@@ -22,6 +23,7 @@
 **Changes in installation:**
 * Removed the License Agreement page since we already do so upon MTG Studio start.
 * Removed sample decks from Installation.
+* Reduced executable size with 500KB.
 
 **Changes in web site:**
 * Added detials on the high quality of the database in Downloads page.
