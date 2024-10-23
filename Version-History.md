@@ -19,6 +19,7 @@
 * Added Bloomburrow Commander set cards and tokens.
 * Fixed 1500+ card notes to have proper new lines.
 * Added all alternative names of artists which have non-English characters in their original name.
+* Updated the cards with lexicon words notes.
 
 **Changes in installation:**
 * Removed the License Agreement page since we already do so upon MTG Studio start.
