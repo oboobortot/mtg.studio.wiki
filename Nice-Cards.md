@@ -4,6 +4,7 @@ For the marketing art use:
 
 | Art         | Url |
 | ----------- | ----------- |
+| ![](https://cards.scryfall.io/art_crop/front/1/6/16f8c4e1-1d1f-4102-bd69-cf760afb58c7.jpg?1727557713) | https://scryfall.com/card/pdsk/64p/marina-vendrells-grimoire |
 | ![](https://cards.scryfall.io/art_crop/front/a/5/a54c9d18-76d7-4c24-ab19-7ad57d9a33a4.jpg?1726302100) | https://scryfall.com/card/dsk/410/niko-light-of-hope |
 | ![](https://cards.scryfall.io/art_crop/front/c/6/c6440439-7178-4a97-9e18-7fdef4b02678.jpg) | https://scryfall.com/card/blb/391/flame-lash |
 | ![](https://cards.scryfall.io/art_crop/front/4/8/4816d092-e34b-4397-8599-43d8e85a8f39.jpg?1562785614) | https://scryfall.com/card/dtk/225/narset-transcendent |
