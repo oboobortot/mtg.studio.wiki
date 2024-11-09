@@ -4,15 +4,16 @@ For the marketing art use:
 
 | Art         | Url |
 | ----------- | ----------- |
+| ![](https://cards.scryfall.io/art_crop/front/a/5/a54c9d18-76d7-4c24-ab19-7ad57d9a33a4.jpg?1726302100) | https://scryfall.com/card/dsk/410/niko-light-of-hope |
 | ![](https://cards.scryfall.io/art_crop/front/c/6/c6440439-7178-4a97-9e18-7fdef4b02678.jpg) | https://scryfall.com/card/blb/391/flame-lash |
-| | https://scryfall.com/card/dtk/225/narset-transcendent |
-| | https://scryfall.com/card/soi/245/the-gitrog-monster |
-| | https://scryfall.com/card/mh3/290/kaalia-of-the-vast |
-| | https://scryfall.com/card/afr/82/wizards-spellbook |
-| | https://scryfall.com/card/afr/241/the-deck-of-many-things |
-| | https://scryfall.com/card/jou/60/aspect-of-gorgon |
-| | https://scryfall.com/card/jmp/343/lightning-diadem |
-| | https://scryfall.com/card/gtc/118/disciple-of-the-old-ways |
+| ![](https://cards.scryfall.io/art_crop/front/4/8/4816d092-e34b-4397-8599-43d8e85a8f39.jpg?1562785614) | https://scryfall.com/card/dtk/225/narset-transcendent |
+| ![](https://cards.scryfall.io/art_crop/front/5/7/5790dd89-2be5-4a77-9450-2d3c1422bfc9.jpg?1576385351) | https://scryfall.com/card/soi/245/the-gitrog-monster |
+| ![](https://cards.scryfall.io/art_crop/front/e/7/e71c8c39-3fbb-4a42-9cf6-b3224f5a56fc.jpg?1717013745) | https://scryfall.com/card/mh3/290/kaalia-of-the-vast |
+| ![](https://cards.scryfall.io/art_crop/front/b/6/b6ed0a4c-0234-4341-8dcb-5eea6a9632e7.jpg?1627704085) | https://scryfall.com/card/afr/82/wizards-spellbook |
+| ![](https://cards.scryfall.io/art_crop/front/f/e/feddbdc6-0757-43cb-bb41-dc83c6cf42ea.jpg?1627709701) | https://scryfall.com/card/afr/241/the-deck-of-many-things |
+| ![](https://cards.scryfall.io/art_crop/front/b/e/be8956d0-5502-415d-bead-d8bbddf9871d.jpg?1593095628) | https://scryfall.com/card/jou/60/aspect-of-gorgon |
+| ![](https://cards.scryfall.io/art_crop/front/9/2/9223ac16-e6fc-4ba6-91d9-7ff27cc17271.jpg?1601078293) | https://scryfall.com/card/jmp/343/lightning-diadem |
+| ![](https://cards.scryfall.io/art_crop/front/3/c/3c62b3ee-db2b-45c3-87d5-5d917ea4baeb.jpg?1561823419) | https://scryfall.com/card/gtc/118/disciple-of-the-old-ways |
 | | https://scryfall.com/card/2xm/160/conclave-naturalists |
 | | https://scryfall.com/card/ori/92/demonic-pact |
 | | https://scryfall.com/card/bfz/177/lifespring-druid |
