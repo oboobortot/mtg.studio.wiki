@@ -1,10 +1,32 @@
 # Currently we support:
 
+DSK - Duskmourn: House of Horror (2024-09-27) (MTGO Support)
+ - Alchemy Cards
+ - Art Series
+ - Borderless Cards
+ - Date Stamped Promo Cards
+ - Double Exposures Cards
+ - Extended Art Cards
+ - Fracture Foil Cards
+ - Japanese Showcase Cards
+ - Lurking Evil Art Variants
+ - Planeswalker Stamped Promo Cards
+ - Promos
+ - Showcase Cards
+ - Textured Finishes
+ - Tokens
+
+DSC - Duskmourn: House of Horror Commander (2024-09-27)
+ - Extended Art
+ - Promos
+ - Schemes
+ - Tokens
+
 MB2 - Mystery Booster 2 (2024-08-02)
  - Alchemy Cards
  - Playtest Cards
 
-BLB - Bloomburrow (2024-08-02)
+BLB - Bloomburrow (2024-08-02) (MTGO Support)
  - Alchemy Cards
  - Art Series
  - Borderless Cards
