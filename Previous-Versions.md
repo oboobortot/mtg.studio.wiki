@@ -1,3 +1,9 @@
+# Version 3.208 (November 13, 2024)
+
+**Changes in database:**
+* Added Duskmourn: House of Horror cards and tokens.
+* Added Duskmourn: House of Horror Commander cards and tokens.
+
 # Version 3.207 (October 24, 2024)
 
 **Changes in application:**
