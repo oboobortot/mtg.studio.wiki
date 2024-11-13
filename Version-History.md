@@ -1,7 +1,6 @@
-# Version 3.208 (under development)
+# Version 3.209 (under development)
 
 **Changes in database:**
-* Added Duskmourn: House of Horror cards and tokens.
-* Added Duskmourn: House of Horror Commander cards and tokens.
+* Added more cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
