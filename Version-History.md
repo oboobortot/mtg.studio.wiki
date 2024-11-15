@@ -2,5 +2,7 @@
 
 **Fixed bugs:**
 * Fixed restoring the app when File | Minimize and Lock is used.
+* Fixed link Version History in the update.exe to point to this wiki page.
+* Fixed the hit for the Version History link in update.exe to have the correct content.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
