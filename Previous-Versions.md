@@ -6,6 +6,7 @@
 * Fixed a small memory lead and an error of application exit.
 * Fixed an error when the application is closing but there are still running processes to download card prices from Internet.
 * Updated the SSL certificate of the web site.
+
 # Version 3.208 (November 13, 2024)
 
 **Changes in database:**
