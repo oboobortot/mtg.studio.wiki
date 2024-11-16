@@ -1,3 +1,8 @@
+# Version 3.211 (November 16, 2024)
+
+**Fixed bugs:**
+* Fixed Drag and Drop from Card Pool to Collection to not raise an error.
+
 # Version 3.209 (November 15, 2024)
 
 **Fixed bugs:**
