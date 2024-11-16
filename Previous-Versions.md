@@ -3,6 +3,17 @@
 **Fixed bugs:**
 * Fixed Drag and Drop from Card Pool to Collection to not raise an error.
 
+# Version 3.210 (November 15, 2024)
+
+**Fixed bugs:**
+* Fixed restoring the app when File | Minimize and Lock is used.
+* Fixed link Version History in the update.exe to point to this wiki page.
+* Fixed the hit for the Version History link in update.exe to have the correct content.
+* Fixed update.exe to be shown only once in the Windows Taskbar (instead of twice).
+
+**Changes in Installation:**
+* Reduced the size of the update.exe with 400+ KB.
+
 # Version 3.209 (November 15, 2024)
 
 **Fixed bugs:**
