@@ -1,6 +1,20 @@
 # Version 3.212 (under development)
 
+**Changes in application:**
+* Added Turn Over button to card art to display dual face cards and cards with Transform ability.
+* Added Flip and Turn Over menus to Card Art menu.
+* Added Flip and Turn Over to the popup of the Card Art menu.
+* MTG Studio now downloads the card art of dual face cards and cards with Transform ability.
+* Uploaded the card art for all dual face cards and cards with Transform ability.
+* Added "Show Turn Over" setting to Tools | Options | Morph.
+
+**Changes in database:**
+* Added the "Split Card" ability to 123 cards.
+* Added the "Multisplit Card" ability to 1 card.
+* Fixed call cards with "Flip Card" ability to have their card name in the form of X/Y (instead of only X).
+
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
+* Fixed some cards' abilities so they are visible in search.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
