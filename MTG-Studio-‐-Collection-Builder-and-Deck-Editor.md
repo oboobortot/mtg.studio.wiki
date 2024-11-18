@@ -38,7 +38,7 @@ Latest version: 3.211 (November. 2024)
 ## What I am getting?
 * All future set updates are free of charge and automatically updatable.
 * You get both installable and portable version for free.
-* Read the complete [Prices and Registration guide](https://github.com/gaddlord/mtg.studio/wiki/Price-and-Registration).
+* Read the complete [Prices and Registration guide](Price-and-Registration).
 * [Download MTG Studio](https://s3.amazonaws.com/mtg.studio/stable/MTG_Studio_3.211.exe) completely free and with all features enabled.
 
 ## Roadmap
