@@ -7,7 +7,7 @@
 /portable - Start the program as portable application. MTG Studio will create all its configuration files under 
 the startup folder.
 
-# Command line keys and parameters for Auto Updater (kicker.exe):
+# Command line keys and parameters for Auto Updater (update.exe):
 
 /auth basic - Specify that basic authentication will be used during the download of a newer version.
 
@@ -16,3 +16,5 @@ the startup folder.
 /p [password] - Provide the [password] to be used in basic authentication.
 
 Note that instead of "/" character for parameters the "-" character can also be used. (i.e. "-ns" is equivalent to "/ns")
+
+Previous to 3.211 versions had the update.exe being called kicker.exe.
