@@ -67,7 +67,7 @@ I am making the new set addition as automated as possible but yet it is not a pr
 
 * We manually update the Banned and Restricted rules. We also keep information if the card is Legal or has a Legal reprint
 * We manually add new game formats
-* The process for automated updating legality cache takes 10 minutes performing ~76'565'753 operations.
+* The process for automated updating legality cache takes 10 minutes performing ~90 million operations.
 * We add manually Card of the Day details
 * We add manually Release Notes for cards
 * We add manually Lexicon for cards
@@ -87,10 +87,10 @@ I am making the new set addition as automated as possible but yet it is not a pr
 * We manually add theme decks and sample decks in various deck file formats
 * We perform spell checking against a very custom own developed Magic dictionary
 * We mostly manually added 50 000+ combos
-* If user interface is built for all those tasks the final distribution would be 100 instead of 30 MB
-* We run a customly written spell checker and support a custom Magic dictionary of more than 13'000 terms. The spell check itself runs for over an hour.
+* If user interface is built for all those tasks the final distribution would be 200 instead of 50 MB
+* We run a customly written spell checker and support a custom Magic dictionary of more than 15'000+ terms. The spell check itself runs for over an hour.
 
-...and it is not only about data. Whenever a new set comes along Wizards constantly introduce new stuff such as: Guild Mana, Hybrid Mana, 1/2 Power, toughness, new special symbols such as Chaos or Untap. They are really inventive and come with lots of custom stuff which needs to be coded in various areas of thee application.
+...and it is not only about data. Whenever a new set comes along Wizards constantly introduce new stuff such as: Guild Mana, Hybrid Mana, Phyrexian Mana, 1/2 Power/Toughness, new special symbols such as Chaos, Orb, Snow or Untap. They are really inventive and come with lots of custom stuff which needs to be coded in various areas of thee application.
 
 * Last but not least - the most valuable asset of MTG Studio is its rich content and we are not willing to open source or sell our proprietary database.
 
