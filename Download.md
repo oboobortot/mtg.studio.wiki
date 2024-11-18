@@ -70,16 +70,10 @@ MTG Studio is compatibple with whose out of Microsoft support Windows versions:
 * Windows 2000 Professional, Server, Advanced Server
 
 MTG Studio is not tested but reported to be compatible with:
-* Windows 2012 Foundation
-* Windows 2012 Essentials
-* Windows 2012 Standard
-* Windows 2012 Data Center
-* Windows 2008 Standard
-* Windows 2008 Enterprise
-* Windows 2008 Data Center
-* Windows 2000 Datacenter
-* Windows 2003 Datacenter
-* Windows XP Mediacenter
+* Windows 2012 Standard, Essentials, Foundation, Data Center
+* Windows 2008 Standard, Enterprise, Data Center
+* Windows 2003 Data Center
+* Windows 2000 Data Center
 * Windows NT 4.0 with Service Pack 6
 
 Windows 95, Windows 98, ME are no longer supported.
