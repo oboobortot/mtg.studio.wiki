@@ -9,4 +9,4 @@ The window can be dragged around with the mouse, hidden, or loading being interr
 
 If you wish to start MTG Studio without seeing the splash screen run MTG Studio with "-ns" parameter from command prompt.
 
-Version 4.0 or higher of MTG Studio won't have a splash screen since the loading time is less than a second.
+Version 4.0 or higher of MTG Studio might have a splash screen since the loading time is less than a second.
