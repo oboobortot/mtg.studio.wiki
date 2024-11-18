@@ -67,26 +67,27 @@ I am making the new set addition as automated as possible but yet it is not a pr
 
 * We manually update the Banned and Restricted rules. We also keep information if the card is Legal or has a Legal reprint
 * We manually add new game formats
-* The process for automated updating legality cache takes 10 minutes performing ~90 million operations.
+* The process for automated updating legality cache takes 10 minutes performing ~90 million operations for pre-caching results.
 * We add manually Card of the Day details
-* We add manually Release Notes for cards
+* We add manually Release Notes/FAQ for cards
 * We add manually Lexicon for cards
-* We add manually Functional Reprints, Mana Cost Reprints, Mirrored Pairs, Cycle cards
+* We add manually Cycle cards, Trivia
+* We add manually Similar Cards - strictly better/worst, functional reprints, mana cost reprints, mirrored Pairs
 * We have automated procedures for adding latest Oracle rules
-* We spell check every single card rules and flavor text
-* We have semi automated procedures for adding the latest MTG Online, TCG Player, Multiverse and Wagic card identifiers
+* We spell check every single card rules and flavor text against an internally developed MTG custom dictionary
+* We have semi automated procedures for adding the latest MTG Online, TCG Player, Multiverse, Forge, and Wagic card identifiers
 * We have semi automated procedures for "linking" our cards to external card stores for fetching prices
-* We have lots of automated data quality checks which run for more than 10 minutes
+* We have over 100 automated data quality checks which run for more than 10 minutes
 * We manually add artist contact details
 * We manually add the set expansion symbols
+* We draw the abilities images as SVG files and export to PNG
 * We manually add more than 50 attributes for new editions such as border color, product type, copyright message, card breakdows, popular third party Magic software set abbreviations, set description, recommended market price, design team, development team, codename, expansion symbol description, plane
 * We manually add new mechanics, and keyword abilities and Magic terms and link them to cards. This 350+ abilities linked to 52 000+ cards. Which is 18.2+ million cached values.
-* We manually add strictly better, strictly worst, functional reprints, and color shifted cards, cycle cards.
 * We manually assign the watermark for each card
 * We semi-manually mark mana producing cards
 * We manually add theme decks and sample decks in various deck file formats
-* We perform spell checking against a very custom own developed Magic dictionary
-* We mostly manually added 50 000+ combos
+* We mostly manually added 50'000+ combos
+* We check the content for profanity words
 * If user interface is built for all those tasks the final distribution would be 200 instead of 50 MB
 * We run a customly written spell checker and support a custom Magic dictionary of more than 15'000+ terms. The spell check itself runs for over an hour.
 
