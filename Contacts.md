@@ -5,8 +5,6 @@ You can post your suggestions for [enhacements](https://github.com/gaddlord/mtg.
 
 You can submit a [bugs](https://github.com/gaddlord/mtg.studio/labels/bug) or report [missing cards](https://github.com/gaddlord/mtg.studio/labels/cards).
 
-For restoring lost registration key please send your registration name and email address to gad@mtg.studio.
-
 # Who we are?
 _I am Gad D Lord._
 
