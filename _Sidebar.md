@@ -1,4 +1,4 @@
-* [👋 Welcome to MTG Studio](MTG-Studio-%E2%80%90-Collection-Builder-and-Deck-Editor)
+* [👋 Welcome to MTG Studio](Home)
 * [😍 Download](Download)
 * [🖥️ Screenshots](Screenshots)
 * [🛣️ Roadmap](Roadmap)
