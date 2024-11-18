@@ -1,5 +1,5 @@
 1. MTG Studio support any Magic deck format
-2. has the most complete card database ever (over 70'000 cards from all editions)
+2. has the most complete card database ever (over 90'000 cards from all editions)
 3. place your deck comments, email address and version info in any of your decks
 
 ![image](https://github.com/user-attachments/assets/94b0d7df-dcc8-4e8e-92f5-6ff39229d6a2)
