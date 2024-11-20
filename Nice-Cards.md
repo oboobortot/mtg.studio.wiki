@@ -4,6 +4,7 @@ For the marketing art use:
 
 | Art         | Url |
 | ----------- | ----------- |
+| | https://scryfall.com/card/dka/98 |
 | | https://scryfall.com/card/mh3/261 |
 | ![](https://cards.scryfall.io/art_crop/front/f/7/f7a4e365-922c-4499-a865-a37c73f96962.jpg?1726285751) | https://scryfall.com/card/dsc/354 |
 | ![](https://cards.scryfall.io/art_crop/front/1/2/1230be09-8436-4023-bb8b-d325456c0914.jpg?1726285142) | https://scryfall.com/card/dsc/202 |
