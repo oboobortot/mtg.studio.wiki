@@ -9,6 +9,7 @@
 * MTG Studio now downloads the card art of dual face cards and cards with Transform ability.
 * Uploaded the card art for all dual face cards and cards with Transform ability.
 * Added "Show Turn Over" setting to Tools | Options | Morph.
+* The text which shows the progress of loading the application on the splash screen is now moved to the bottom of the window.
 
 **Changes in database:**
 * Added the "Split Card" ability to 123 cards.
