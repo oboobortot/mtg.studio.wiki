@@ -1,6 +1,8 @@
 # Version 3.212 (under development)
 
 **Changes in application:**
+* Added Card Art | Download All Art menu.
+* Added Help | Report Missing card menu.
 * Added Turn Over button to card art to display dual face cards and cards with Transform ability.
 * Added Flip and Turn Over menus to Card Art menu.
 * Added Flip and Turn Over to the popup of the Card Art menu.
