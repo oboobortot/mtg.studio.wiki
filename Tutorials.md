@@ -6,7 +6,9 @@ MTG Studio is not a complex software to use. You can watch here our 5 minute tut
 
 ## How to Create your First Collection
 
-## How to Import a Collection from another Magic softare
+## How to Import a Collection from another Magic software
+
+## How to Work with Card Prices
 
 ## How to Create your First Deck
 
