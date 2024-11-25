@@ -24,6 +24,7 @@
 * Added Modern Horizons 3 substitute card.
 * Added 13 Wizards Play Network 2024 cards.
 * Added 13 Secret Lair Showdown cards.
+* Added 4 Tales of Middle-earth Deluxe Commander Kit cards.
 
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
