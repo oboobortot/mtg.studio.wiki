@@ -27,6 +27,7 @@
 * Added 4 Tales of Middle-earth Deluxe Commander Kit cards.
 * Added 6 Commander Legends Planeswalker Stamped Promo cards.
 * Added 12 Store Championships 2024 cards.
+* Added 1 Multiverse Legends alchemy card.
 
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
