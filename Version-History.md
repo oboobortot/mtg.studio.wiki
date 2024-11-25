@@ -25,7 +25,8 @@
 * Added 13 Wizards Play Network 2024 cards.
 * Added 13 Secret Lair Showdown cards.
 * Added 4 Tales of Middle-earth Deluxe Commander Kit cards.
-* Added 6 Commander Legends Planeswalker Stamped Promo cardd.
+* Added 6 Commander Legends Planeswalker Stamped Promo cards.
+* Added 12 Store Championships 2024 cards.
 
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
