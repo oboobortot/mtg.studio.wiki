@@ -32,5 +32,6 @@
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
 * Fixed some cards' abilities so they are visible in search.
+* Sorting cards with toughness 4/5, 4/6, ..4/9 is now fixed.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
