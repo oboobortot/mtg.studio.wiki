@@ -17,6 +17,7 @@
 * Fixed call cards with "Flip Card" ability to have their card name in the form of X/Y (instead of only X).
 * Added the "Dual Face Card" ability to 88 cards.
 * Added the "Transform Card" ability to 346 cards.
+* Added 30 FDN, DSK, BLB Special Guests cards.
 
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
