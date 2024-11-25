@@ -19,6 +19,10 @@
 * Added the "Transform Card" ability to 346 cards.
 * Added 30 FDN, DSK, BLB Special Guests cards.
 * Added 30 Murders at Karlov Manov Alchemy cards.
+* Added 1 DSK alchemy card.
+* Added 1 BLB alchemy card.
+* Added Modern Horizons 3 substitute card.
+* Added 13 Wizards Play Network 2024 cards.
 
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
