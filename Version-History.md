@@ -18,6 +18,7 @@
 * Added the "Dual Face Card" ability to 88 cards.
 * Added the "Transform Card" ability to 346 cards.
 * Added 30 FDN, DSK, BLB Special Guests cards.
+* Added 30 Murders at Karlov Manov Alchemy cards.
 
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
