@@ -28,6 +28,7 @@
 * Added 6 Commander Legends Planeswalker Stamped Promo cards.
 * Added 12 Store Championships 2024 cards.
 * Added 1 Multiverse Legends alchemy card.
+* Added 506 Secret Lair Drop cards.
 
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
