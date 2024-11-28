@@ -10,6 +10,7 @@
 * Uploaded the card art for all dual face cards and cards with Transform ability.
 * Added "Show Turn Over" setting to Tools | Options | Morph.
 * The text which shows the progress of loading the application on the splash screen is now moved to the bottom of the window.
+* Reduced the cache size for mtgstudio.prices file with 500KB.
 
 **Changes in database:**
 * Added the "Split Card" ability to 123 cards.
