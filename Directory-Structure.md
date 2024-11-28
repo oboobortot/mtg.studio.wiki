@@ -97,6 +97,6 @@ in this case the folder for settings will be "C:\Users\Osvaldo\AppData\Roaming\M
 
 - [[https://user-images.githubusercontent.com/279005/164545402-e3ecf58a-ccc6-4d0c-a377-2ab099b0c621.png]] mtgstudio.cardpool.notes - This file stores cards from the card pool which are marked as Favorite.
 
-- [[https://user-images.githubusercontent.com/279005/164545402-e3ecf58a-ccc6-4d0c-a377-2ab099b0c621.png]] mtgstudio.prices - cache of batch and online card prices.
+- [[https://user-images.githubusercontent.com/279005/164545402-e3ecf58a-ccc6-4d0c-a377-2ab099b0c621.png]] tcgplayer.prices - cache of batch and online card prices.
 
 - [[https://user-images.githubusercontent.com/279005/164545402-e3ecf58a-ccc6-4d0c-a377-2ab099b0c621.png]] mtgstudio.printer - stored printer preferences. In case you install new printers or remove existing ones you can delete this file and it will be recreated.
