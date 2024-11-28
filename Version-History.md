@@ -35,7 +35,7 @@
 * Clicking Online Wiki in About window to open the wiki link.
 * Fixed some cards' abilities so they are visible in search.
 * Sorting cards with toughness 4/5, 4/6, ..4/9 is now fixed.
-* Fixed 12'534 cards which were missing card prices.
+* Fixed 3'000+ cards which were missing card prices.
 * Fixed Market Price to be updated when selecting File | Update Prices.
 * Fixed Market Price to use the Foil Mid price when the card in collection is marked as Foil.
 
