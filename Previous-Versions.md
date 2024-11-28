@@ -11,6 +11,7 @@
 * Added "Show Turn Over" setting to Tools | Options | Morph.
 * The text which shows the progress of loading the application on the splash screen is now moved to the bottom of the window.
 * Reduced the cache size for tcgplayer.prices file with 500KB.
+* Application installation reduced with 28.2 MB (~50%)
 
 **Changes in database:**
 * Added the "Split Card" ability to 123 cards.
@@ -30,7 +31,6 @@
 * Added 12 Store Championships 2024 cards.
 * Added 1 Multiverse Legends alchemy card.
 * Added 506 Secret Lair Drop cards.
-* Application installation reduced with 28.2 MB (~50%)
 
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
