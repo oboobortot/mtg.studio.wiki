@@ -40,6 +40,7 @@
 * Fixed 3'000+ cards which were missing card prices.
 * Fixed Market Price to be updated when selecting File | Update Prices.
 * Fixed Market Price to use the Foil Mid price when the card in collection is marked as Foil.
+* Uninstaller removes now the tcgplayer.prices cache file.
 
 # Version 3.211 (November 16, 2024)
 
