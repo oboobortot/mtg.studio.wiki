@@ -12,6 +12,7 @@
 * The text which shows the progress of loading the application on the splash screen is now moved to the bottom of the window.
 * Reduced the cache size for tcgplayer.prices file with 500KB.
 * Application installation reduced with 28.2 MB (~50%)
+* "MTG Studio on the Web.url" and "MTG Studio Forum.url" are removed from installation since those are accesible from the Help menu.
 
 **Changes in database:**
 * Added the "Split Card" ability to 123 cards.
