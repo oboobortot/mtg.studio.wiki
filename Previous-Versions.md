@@ -30,6 +30,7 @@
 * Added 12 Store Championships 2024 cards.
 * Added 1 Multiverse Legends alchemy card.
 * Added 506 Secret Lair Drop cards.
+* Application installation reduced with 28.2 MB (~50%)
 
 **Fixed bugs:**
 * Clicking Online Wiki in About window to open the wiki link.
