@@ -1,5 +1,6 @@
 # Currently we support:
 
+
 DSK - Duskmourn: House of Horror (2024-09-27) (MTGO Support)
  - Alchemy Cards
  - Art Series
@@ -55,6 +56,7 @@ MH3 - Modern Horizons 3 (2024-06-14)
  - Extended Art
  - Promos
  - Ripple Foils
+ - Substitute Cards
  - Textured Foils
  - Tokens
 
@@ -105,6 +107,7 @@ CLU - Ravnica: Clue Edition (2024-02-23) (MTGO Support)
 
 MKM - Murders at Karlov Manor (2024-02-09) (MTGO Support)
  - "Prism" Alternate Art
+ - Alchemy Cards
  - Borderless Cards
  - Dossier Showcases
  - Extended Art
@@ -219,6 +222,7 @@ LTR - The Lord of the Rings: Tales of Middle-earth (2023-06-23) (MTGO Support)
 
 LTC - Tales of Middle-earth Commander (2023-06-23)
  - Borderless Flavor Cards
+ - Deluxe Commander Kit
  - Extended Art
  - Fancy Sol Rings
  - Holiday Collector Boosters
@@ -261,6 +265,7 @@ MUL - Multiverse Legends (2023-04-21)
  - Double Rainbow Foil Serialized
  - Foil Etched Cards
  - Halo Foil Cards
+ - Other Cards
  - Showcase Cards
  - Tokens
 
@@ -277,6 +282,11 @@ SLP - Secret Lair Showdown (2023-02-17)
  - 2024-01
  - 2024-02
  - 2024-05
+ - 2024-06
+ - 2024-08
+ - 2024-09
+ - 2024-11
+ - 2025-01
 
 ONE - Phyrexia: All Will Be One (2023-02-10) (MTGO Support)
  - Alchemy Cards
@@ -415,6 +425,7 @@ EA1 - Explorer Anthology 1 (2022-07-28)
 SCH - Store Championships (2022-07-09)
  - 2022
  - 2023
+ - 2024
 
 2X2 - Double Masters 2022 (2022-07-08) (MTGO Support)
  - Alternate Art Borderless Cards
@@ -593,6 +604,7 @@ MH2 - Modern Horizons 2 (2021-06-01) (MTGO Support)
  - Promos
  - Showcase Cards
  - Timeshifts
+ - Timeshifts Old-Frame Bonus Sheet
  - Tokens
 
 HA5 - Historic Anthology 5 (2021-05-27)
@@ -652,6 +664,7 @@ CMR - Commander Legends (2020-10-01) (MTGO Support)
  - Commander Decks
  - Etched Foil-Only Cards
  - Extended Art
+ - Planeswalker Stamped Promo Cards
  - Promos
  - Tokens
 
@@ -768,6 +781,7 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Artist Series: Nils Hamm
  - Artist Series: Randy Vargas
  - Artist Series: Rebecca Guay
+ - Artist Series: Rovina Kai
  - Artist Series: Ryan Alexander Lee
  - Artist Series: Sam Burley
  - Artist Series: Seb McKinnon
@@ -775,25 +789,38 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Artist Series: Thomas M. Baxa
  - Artist Series: Victor Adame Minguez
  - Artist Series: Wayne Reynolds
+ - Assassin's Creed: Da Vinci's Designs
+ - Assassin's Creed: Lethal Legends
  - Bad to the Bones
  - Bitterblossom Dreams
  - Black is Magic
  - Blueprint Cards
  - Brain Dead
+ - Brain Dead Bonus Cards
+ - Brain Dead: Creatures
+ - Brain Dead: Lands
+ - Brain Dead: Staples
  - Brutal Basic Lands
  - Bugging' Out
  - Caling All Hydra Heads
  - Can You Feel with a Heart of Steel
+ - Chucky
  - City Styles
  - Cool Ocean Breeze
  - Creepshow
  - Culture Shocks
+ - D&D: An Exhibition of Adventure
+ - D&D: Astarion's Thirst
+ - D&D: Death Is In The Eyes of the Beholder I
+ - D&D: Death Is In The Eyes of the Beholder II
+ - D&D: Karlach's Rage
  - Dan Frazier Allied Signets
  - Dan Frazier Enemy Signets
  - Dan Frazier's Mox Box
  - Dan Frazier: Allied Talismans
  - Dan Frazier: Enemy Talismans
  - Death is Temporary, Metal is Forever
+ - Deceptive Divination
  - Doctor Who: Dalek Lands
  - Doctor Who: Regeneration
  - Doctor Who: Weeping Angels
@@ -806,10 +833,19 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Extra Life 2020
  - Extra Life 2021
  - Extra Life 2022
+ - Extra Life 2024: Pixel Perfect
  - Faerie, Faerie, Faerie Rad
+ - Fallout: Points of Interest
+ - Fallout: S.P.E.C.I.A.L.
+ - Fallout: Vault Boy
  - Far Out, Man
  - Fblthp: Totally Lost
+ - Featuring: Andrew MacLean
  - Featuring: Gary Baseman
+ - Featuring: Julie Bell
+ - Featuring: Not a Wolf
+ - Featuring: Peach Momoko
+ - Featuring: Phoebe Wahl
  - Featuring: The Mountain Goats
  - Finally! Left-Handed Magic Cards
  - Foil Jumpstart Lands
@@ -817,10 +853,16 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Fortnite Locations
  - From Cute to Brute
  - Full Sleeves: The Tattoo Pack
+ - Ghostbusters: Slimer
  - Gift Wrapped
  - Goblin & Squabblin'
+ - Goblingram
  - Happy Little Gathering
  - Happy Yargle Day!
+ - Hard-Boiled Thrillers
+ - Hatsune Miku: Digital Sensation
+ - Hatsune Miku: Electric Entourage
+ - Hatsune Miku: Sakura Superstar
  - Heads I Win, Tails You Lose
  - Hope you Like Squirrels
  - If Looks Could Kill
@@ -831,24 +873,36 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Jurassic World: Dr. Ian Malcolm
  - Jurassic World: Life Breaks Free
  - Just Add Milk!
+ - Just Add Milk: Second Helpings
  - Just Some Normal Guys
  - Kaleidoscope Killers
  - Kamigawa Ink
  - Kamigawa Manga
  - Keep Partying Hard, Shred Harder
+ - Laura Plansker's Diabolical Dioramas
  - Legendary Flyers (Not That Kind)
  - LI'L Giri Saves The Day
+ - Li'l Legends
  - LI'L Walkers
  - LI'L'EEST Walkers
  - LI'L'ER Walkers
  - Look at the Kitties
  - Magic: the Baseballing
+ - MagicCon 2024
+ - Marvel's Black Panther
+ - Marvel's Captain America
+ - Marvel's Iron Man
+ - Marvel's Storm
+ - Marvel's Wolverine
  - Math is for Blockers
  - Meditation on Nature
  - Mirrodinsanity
  - Monster Anatomy 101
  - Monster Moovie Marathon
+ - Monstrous Magazine
  - Monstrous Menagerie
+ - Monty Python and the Holy Grail: Vol. 1
+ - Monty Python and the Holy Grail: Vol. 2
  - More Adventures in Middle-Earth
  - Mother's Day
  - Mountain, Go
@@ -858,6 +912,8 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - OMG Kitties!
  - Ornithological Studies
  - Other Cards
+ - Outlaw Anthology Vol. 1: Rebellious Renegades
+ - Outlaw Anthology Vol. 2: Sinister Scoundrels
  - Paradise Frost
  - Party Hard, Shred Harder
  - Persistent Petitioners
@@ -866,14 +922,19 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Pictures of the Floating World
  - Pixel Lands 02.jpg
  - Pixelnowlands.jpg
+ - Poker Faces
  - Ponies: The Galloping 2
  - Post Malone: Backstage Pass
  - Post Malone: The Lands
  - Prime Slime
+ - Prints of Darkness
+ - Prismatic Nightmares
  - Psychedelic Show
  - Purrfection
+ - Raining Cats and Dogs
  - Read the Fine Print
  - Restless in Peace
+ - sAnS mERcY
  - Saturday Morning D&D
  - Secret Lair 30th Anniversary Countdown Kit
  - Secret Lair × Arcane
@@ -881,14 +942,19 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Secret Lair × MSCHF
  - Seeing Visions
  - Shades not Included
+ - Sheldon's Spellbook
  - Showcase: All Will be One
+ - Showcase: Bloomburrow
  - Showcase: Dominaria United
+ - Showcase: Duskmourn
  - Showcase: Kaldheim
  - Showcase: March of the Machines Vol. 1
  - Showcase: March of the Machines Vol. 2
  - Showcase: March of the Machines Vol. 3
  - Showcase: Midnight Hunt
+ - Showcase: Murders at Karlov Manor
  - Showcase: Neon Dynasty
+ - Showcase: Outlaws of Thunder Junction
  - Showcase: Streets of New Capenna
  - Showcase: Strixhaven
  - Showcase: The Lost Caverns of Ixalan
@@ -910,10 +976,12 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Thalia: Beyond the Helvault
  - The 90's Binder Experience
  - The Art of Frank Frazetta
+ - The Beauty of the Beasts
  - The Godzilla Lands
  - The Meaning of Life, Maybe
  - The Path Not Traveled
  - The Princess Bride
+ - The Real Ghostbusters
  - The Sars Gaze Back
  - The Space Beyond the Stars
  - The Walking Dead
@@ -924,6 +992,7 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Time Trouble Two
  - Tokens
  - Tomb Raider
+ - Tome of Astral Sorceries
  - Totally Spaced Out
  - Transformers: One Shall Fall
  - Transformers: Optimus Prime vs Megatron
