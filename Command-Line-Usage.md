@@ -1,11 +1,13 @@
 # Command line keys and parameters for MTG Studio (mtgstudio.exe and mtgstudio_portable.exe):
 
-[deck filename] - Open deck by providing its [deck filename] as first parameter.
+mtgstudio.exe [deck filename] - Open deck by providing its [deck filename] as first parameter.
 
-/ns - Start the program without splash screen
+mtgstudio.exe /ns - Start the program without splash screen
 
-/portable - Start the program as portable application. MTG Studio will create all its configuration files under 
+mtgstudio.exe /portable - Start the program as portable application. MTG Studio will create all its configuration files under 
 the startup folder.
+
+mtgstudio.exe exception - Start the program with a dummy exception being raised.
 
 # Command line keys and parameters for Auto Updater (update.exe):
 
