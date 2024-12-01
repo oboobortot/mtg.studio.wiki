@@ -5,9 +5,9 @@ MTG Studio runs on Windows 11, Windows 10, Windows 8, Windows 7, Vista, and XP. 
 
 You can download it as Installer or download a portable version which does not require installation and runs from cloud drive (such as Dropbox and OneDrive) or traveler's disk (such as USB drive).
 
-![download_24dp_8B1A10](https://github.com/user-attachments/assets/dad90119-d33f-48df-9324-76c4e3afd3b5) [MTG Studio 3.211 Installer (November 2024) - 47 MB](https://s3.amazonaws.com/mtg.studio/stable/MTG_Studio_3.212.exe)
+![download_24dp_8B1A10](https://github.com/user-attachments/assets/dad90119-d33f-48df-9324-76c4e3afd3b5) [MTG Studio 3.212 Installer (November 2024) - 47 MB](https://s3.amazonaws.com/mtg.studio/stable/MTG_Studio_3.212.exe)
 
-![folder_zip_24dp_8B1A10](https://github.com/user-attachments/assets/a321807d-f146-4902-bfd8-00086c1ce52f) [MTG Studio 3.211 Portable (November 2024) - 68 MB](https://s3.amazonaws.com/mtg.studio/stable/MTG_Studio_3.212_Portable.zip)
+![folder_zip_24dp_8B1A10](https://github.com/user-attachments/assets/a321807d-f146-4902-bfd8-00086c1ce52f) [MTG Studio 3.212 Portable (November 2024) - 68 MB](https://s3.amazonaws.com/mtg.studio/stable/MTG_Studio_3.212_Portable.zip)
 
 ![image](https://github.com/user-attachments/assets/8883c3c2-82b6-43d3-956d-8cfa4e4efb14)
 
