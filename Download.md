@@ -1,7 +1,7 @@
 MTG Studio is Windows based MTG Deck and Collection editor with a great number of supported features. With its intuitive interface and various capabilities MTG Studio has become a mature and professional Magic product. MTG Studio is a fully functional free Magic application.
 
 ## MTG Studio
-MTG Studio runs on Windows 11, Windows 10, Windows 8, Windows 7, Vista, and XP. Windows 2012, 2008, and 2003 are also supported.
+MTG Studio runs on Windows 11, Windows 10, Windows 8, Windows 7, Vista, and XP. Windows 2022, 2019, 2016, 2012, 2008, and 2003 are also supported.
 
 You can download it as Installer or download a portable version which does not require installation and runs from cloud drive (such as Dropbox and OneDrive) or traveler's disk (such as USB drive).
 
