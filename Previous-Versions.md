@@ -1,4 +1,4 @@
-# Version 3.212 (November 29, 2024)
+# Version 3.212 (December 1, 2024)
 
 **Changes in application:**
 * Added Card Art | Download All Art menu.
