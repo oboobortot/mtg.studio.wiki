@@ -1,3 +1,12 @@
+# Version 3.213 (December 4, 2024)
+
+**Changes in application:**
+* Rebuilt the application with another version on the compiler since 3.212 was emitting AV warnings (Avira for update.exe).
+
+**Fixed bugs:**
+* Made the Flip button visible only when the card can be flipped.
+* Made the Turn Over button invisible since we do not support this feature fully.
+
 # Version 3.212 (December 1, 2024)
 
 **Changes in application:**
