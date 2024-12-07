@@ -1,5 +1,10 @@
 # Version 3.214 (under development)
 
+**Changes in application:**
+* Update the look and feel of the Tools | Options navigation bar. See [Issue 782](https://github.com/gaddlord/mtg.studio/issues/782) for details.
+* Added shortkeys (F2..F12) and tooltips for the categories of the Tools | Options.
+* Merged the General and Card Art category items of the Tools | Options screen.
+
 **Changes in database:**
 * Added more cards.
 
