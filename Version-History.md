@@ -14,5 +14,6 @@
 * Splash screen is showing the correct application version.
 * Splash screen is showing correctly its white border.
 * Fixed an error when using Reports | Deck Registration Sheet.
+* Fixed regression from previous version when using File | Imprort | Card Prices raising an error.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
