@@ -13,5 +13,6 @@
 **Fixed bugs:**
 * Splash screen is showing the correct application version.
 * Splash screen is showing correctly its white border.
+* Fixed an error when using Reports | Deck Registration Sheet.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
