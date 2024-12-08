@@ -27,4 +27,6 @@ Note that instead of "/" character for parameters the "-" character can also be 
 
 # Here is an example of how to start MTG Studio with the parameter `/log` from a shortcut
 
+![Start with /log parameter](https://github.com/gaddlord/mtg.studio/blob/main/images/start-with-log-parameter.gif)
+
 Previous to 3.211 versions had the update.exe being called kicker.exe.
