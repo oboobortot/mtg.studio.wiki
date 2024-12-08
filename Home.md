@@ -5,7 +5,7 @@ MTG Studio is Magic: the Gathering deck editor and ollection builder with integr
 | ![timmy](https://github.com/user-attachments/assets/226eb162-56e1-413e-b139-516ff946394a) | ![johnny](https://github.com/user-attachments/assets/8c5026e3-90f2-4d4b-8af2-9978c6217712) | ![spike](https://github.com/user-attachments/assets/850d9a9f-c190-462d-9443-243015e5aba8) |
 |---|---|---|
 
-Latest version: 3.212 (November, 2024)
+Latest version: 3.213 (December, 2024)
 
 [![Download a fully functional free application](https://github.com/user-attachments/assets/0064086b-b424-486d-83bc-1a401d5a01a8)](https://s3.amazonaws.com/mtg.studio/stable/MTG_Studio_3.212.exe)
 
@@ -39,7 +39,7 @@ Latest version: 3.212 (November, 2024)
 * All future set updates are free of charge and automatically updatable.
 * You get both installable and portable version for free.
 * Read the complete [Prices and Registration guide](Price-and-Registration).
-* [Download MTG Studio](https://s3.amazonaws.com/mtg.studio/stable/MTG_Studio_3.211.exe) completely free and with all features enabled.
+* [Download MTG Studio](https://s3.amazonaws.com/mtg.studio/stable/MTG_Studio_3.213.exe) completely free and with all features enabled.
 
 ## Roadmap
 * Multi-platform version with Web, Windows, Android, iOS, Mac OS, Linux all supported.
