@@ -4,6 +4,8 @@
 * Update the look and feel of the Tools | Options navigation bar. See [Issue 782](https://github.com/gaddlord/mtg.studio/issues/782) for details.
 * Added shortkeys (F2..F12) and tooltips for the categories of the Tools | Options.
 * Merged the General and Card Art category items of the Tools | Options screen.
+* Added `/log` optional command line parameter to display logs. Read more at [🤖 Command Line Usage](Command-Line-Usage)
+* Changed the command line parameter `exception` to `/exception` for consitentcy with the other command line parameters.
 
 **Changes in database:**
 * Added more cards.
