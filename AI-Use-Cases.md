@@ -93,9 +93,11 @@ newocr.com
 
 ## UC30: Image to Video
 Taking an image such as:
+
 ![angel](https://github.com/user-attachments/assets/82ba19be-7c54-458e-932d-af3dbb4700f0)
 
 we can generate a video such as:
+
 https://github.com/user-attachments/assets/779c4cfe-12d5-4dc9-83f1-b178b890f5d8
 
 ## UC31: Digitally Clone a Voice
