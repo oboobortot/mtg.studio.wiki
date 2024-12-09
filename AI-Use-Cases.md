@@ -27,6 +27,8 @@ suggest you comments for class/method/function
 
 ### UC 8.4 Obfuscate code
 
+### UC 8.5 Suggest Shorter/Longer Version of the Source Code
+
 ### UC 8.5 Ask AI to Security Verify a Piece of Code
 
 ## UC9: Explain Complex Code in Plain English
@@ -96,3 +98,7 @@ newocr.com
 ## UC32: TTS (Text to Speech)
 
 ## UC32: Facilitated Generation of Prose, Poetry
+
+## UC33: Compute software metrics such as Cyclomatic Complexity in the form of "V(G) = E - N + 2P"
+
+## UC34: Use Chat as a Generic Prompt-Answering Machine
