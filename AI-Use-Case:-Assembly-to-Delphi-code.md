@@ -9,3 +9,7 @@ Turned out that the Smart CodeInsight of Delphi 12 (Alexandria) can convert my A
 Btw, if you are not on latest Delphi version you can achieve the same with cnWizards IDE extension which supports even more AI vendors and models:
 
 ![image](https://github.com/user-attachments/assets/55000b0d-40bb-4519-b42c-5a792f65e2d1)
+
+or consider using the GetIt plugin "Delphi AI Developer"
+
+![image](https://github.com/user-attachments/assets/9bb9476b-6706-4317-a15c-9d7d54290f25)
