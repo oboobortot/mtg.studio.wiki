@@ -10,6 +10,6 @@ Btw, if you are not on latest Delphi version you can achieve the same with cnWiz
 
 ![image](https://github.com/user-attachments/assets/55000b0d-40bb-4519-b42c-5a792f65e2d1)
 
-or consider using the GetIt plugin "Delphi AI Developer"
+or consider using the GetIt plugin "Delphi AI Developer" https://github.com/Code4Delphi/Delphi-AI-Developer
 
 ![image](https://github.com/user-attachments/assets/9bb9476b-6706-4317-a15c-9d7d54290f25)
