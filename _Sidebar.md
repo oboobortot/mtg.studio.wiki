@@ -60,6 +60,8 @@
 * [Shortcuts](Shortcuts)
 * [🤖 Command Line Usage](Command-Line-Usage)
 * [Magic Software](Magic-Software)
+* Technology Articles
+    * [AI Use Case: Assembly to Delphi code]
 * [🤝 End User License Agreement](End-User-License-Agreement)
 * [📜 Privacy Policy](Privacy-Policy)
 * [❤️ Donate](Donate)
