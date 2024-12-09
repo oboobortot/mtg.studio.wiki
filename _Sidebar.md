@@ -61,6 +61,8 @@
 * [🤖 Command Line Usage](Command-Line-Usage)
 * [Magic Software](Magic-Software)
 * Technology Articles
+    * [AI Use Cases](AI-Use-Cases)
+    * [Delphi 10.4 Sydney Release Notes](https://www.linkedin.com/pulse/delphi-104-sydney-release-notes-ivelin-nikolaev)
     * [Build Flutter for all Platforms with GitHub Actions](https://www.linkedin.com/pulse/build-flutter-all-platforms-github-actions-ivelin-nikolaev-9lcrf)
     * [Lessons Learned after 21 years devloping a product](https://www.linkedin.com/pulse/lessons-learned-after-21-years-developing-product-ivelin-nikolaev-z5ozf)
     * [Dart and GitHub Copilot](https://www.linkedin.com/pulse/dart-github-copilot-ivelin-nikolaev)
