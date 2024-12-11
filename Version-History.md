@@ -7,6 +7,8 @@
 * Added `/log` optional command line parameter to display logs. Read more at [🤖 Command Line Usage](Command-Line-Usage)
 * Changed the command line parameter `exception` to `/exception` for consitentcy with the other command line parameters.
 * Changed About box logo with a new AI generted image of a 6-fingers hand (each finger is a color, Colorless is now the sixth color).
+* Slightly impproved sorting by Power and Toughness order of non-numeric values.
+* Improved performance of sorting Power and Toughness (from O(n) time complexity to O(1)). 
 
 **Changes in database:**
 * Added more cards.
