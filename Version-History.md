@@ -10,9 +10,6 @@
 * Slightly impproved sorting by Power and Toughness order of non-numeric values.
 * Improved performance of sorting Power and Toughness (from O(n) time complexity to O(1)). 
 
-**Changes in database:**
-* Added more cards.
-
 **Fixed bugs:**
 * Splash screen is showing the correct application version.
 * Splash screen is showing correctly its white border.
