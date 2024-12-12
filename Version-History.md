@@ -12,6 +12,7 @@
 
 **Changes in database:**
 * Added support for Nemesis set cards' prices.
+* Added support for Alliances set cards' prices.
 
 **Fixed bugs:**
 * Splash screen is showing the correct application version.
