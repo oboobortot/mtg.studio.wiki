@@ -13,6 +13,7 @@
 **Changes in database:**
 * Added support for Nemesis set cards' prices.
 * Added support for Alliances set cards' prices.
+* Recent TCG Player prices for 84'391 cards.
 
 **Fixed bugs:**
 * Splash screen is showing the correct application version.
