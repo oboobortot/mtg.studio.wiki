@@ -5,5 +5,7 @@
 
 **Fixed bugs:**
 * Fixed the File | Import | Card Prices to show the actual number of card prices downloaded.
+* Fixed View | Conditional Formatting now shows the rules window.
+* Fixed behaviour. If the app was closed on a wider screen but opened on a smaller one it will reduce the main window size to the current window width/height and position it at (0,0) coordinates. Before the main form was possible to be shown outside of the smaller screen visible area.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
