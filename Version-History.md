@@ -4,6 +4,7 @@
 * Improved error handling when importing prices and there is no Internet connection.
 
 **Changes in database:**
+* Added Modern Horizons 3 Datestamped promo cards.
 * Added Murders at Karlov Manor Art Series cards.
 * Added Murders at Karlov Manor Standard Showdown promo cards.
 * Recent TCG Player prices for 84'391 cards.
