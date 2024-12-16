@@ -5,6 +5,7 @@
 
 **Changes in database:**
 * Added Murders at Karlov Manor Art Series cards.
+* Added Murders at Karlov Manor Standard Showdown promo cards.
 * Recent TCG Player prices for 84'391 cards.
 
 **Fixed bugs:**
