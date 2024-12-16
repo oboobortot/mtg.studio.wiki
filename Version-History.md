@@ -4,6 +4,7 @@
 * Improved error handling when importing prices and there is no Internet connection.
 
 **Changes in database:**
+* Added Murders at Karlov Manor Art Series cards.
 * Recent TCG Player prices for 84'391 cards.
 
 **Fixed bugs:**
