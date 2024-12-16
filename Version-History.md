@@ -6,6 +6,7 @@
 **Changes in database:**
 * Added Outlaws of Thunder Junction Planeswalker stamped and Datestamped promo cards.
 * Added Modern Horizons 3 Datestamped promo cards.
+* Added Murders at Karlov Manor Datestamped and Planeswalker Stamped promo cards.
 * Added Murders at Karlov Manor Art Series cards.
 * Added Murders at Karlov Manor Standard Showdown promo cards.
 * Recent TCG Player prices for 84'391 cards.
