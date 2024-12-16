@@ -9,6 +9,7 @@
 * Added Murders at Karlov Manor Datestamped and Planeswalker Stamped promo cards.
 * Added Murders at Karlov Manor Art Series cards.
 * Added Murders at Karlov Manor Standard Showdown promo cards.
+* Fixed a dozen cards' collector number spelling.
 * Recent TCG Player prices for 84'391 cards.
 
 **Fixed bugs:**
