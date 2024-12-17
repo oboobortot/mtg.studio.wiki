@@ -10,6 +10,7 @@
 * Added Murders at Karlov Manor Art Series cards.
 * Added Murders at Karlov Manor Standard Showdown promo cards.
 * Fixed a dozen cards' collector number spelling.
+* Fixed Throne of Eldraine cards' collector numbers to exactly match the physical cards.
 * Recent TCG Player prices for 84'391 cards.
 
 **Fixed bugs:**
