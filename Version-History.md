@@ -10,7 +10,7 @@
 * Added Murders at Karlov Manor Art Series cards.
 * Added Murders at Karlov Manor Standard Showdown promo cards.
 * Fixed the spelling of hundred+ collector numbers.
-* Fixed Throne of Eldraine, Magic Origins, Commander Anthology Volume II cards' collector numbers to exactly match the physical cards.
+* Fixed Throne of Eldraine, Magic Origins, Commander Anthology Volume II, Commander 2018 cards' collector numbers to exactly match the physical cards.
 * Recent TCG Player prices for 84'391 cards.
 
 **Fixed bugs:**
