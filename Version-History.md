@@ -11,6 +11,7 @@
 * Added Murders at Karlov Manor Standard Showdown promo cards.
 * Fixed the spelling of hundred+ collector numbers.
 * Fixed Throne of Eldraine, Magic Origins, Commander Anthology Volume II, Commander 2018, Rivals of Ixalan, Core Set 2019, Ravnica Allegiance cards' collector numbers to exactly match the physical cards.
+* We are now spell checking the Collector No column before every release in automation.
 * Recent TCG Player prices for 84'391 cards.
 
 **Fixed bugs:**
