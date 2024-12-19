@@ -16,6 +16,7 @@ Here is an unordered list of what I have found so far.
 * Magic Gathering IO - https://magicthegathering.io
 * Magic Set Editor - http://magicseteditor.sourceforge.net
 * Magic the Gatherting Puzzle Quest - https://magic-the-gathering-puzzle-quest.fileplanet.com/apk
+* Mana Box - https://manabox.app
 * Mana Stack - https://manastack.com
 * Manalink 3.0 - https://www.slightlymagic.net/forum/viewforum.php?f=25
 * Mindless Automation - http://mindless.sourceforge.net
