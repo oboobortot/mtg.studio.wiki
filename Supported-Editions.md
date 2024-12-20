@@ -1,13 +1,12 @@
 # Currently we support:
 
-
 DSK - Duskmourn: House of Horror (2024-09-27) (MTGO Support)
  - Alchemy Cards
  - Art Series
  - Borderless Cards
- - Date Stamped Promo Cards
+ - Datestamped Promo Cards
  - Double Exposures Cards
- - Extended Art Cards
+ - Extended Art
  - Fracture Foil Cards
  - Japanese Showcase Cards
  - Lurking Evil Art Variants
@@ -31,9 +30,10 @@ BLB - Bloomburrow (2024-08-02) (MTGO Support)
  - Alchemy Cards
  - Art Series
  - Borderless Cards
- - Date Stamped Promo Cards
+ - Datestamped Promo Cards
  - Deck Lands
  - Extended Art
+ - Planeswalker Stamped Promo Cards
  - Planeswalker Stamped Promo Cards
  - Promotional Cards
  - Raised Foils
@@ -48,10 +48,25 @@ BLC - Bloomburrow Commander (2024-08-02)
  - Raised Foils
  - Tokens
 
+ACR - Assassin's Creed (2024-07-05) (MTGO Support)
+ - Art Series
+ - Borderless Cards
+ - Etched Foil
+ - Extended Art
+ - Minigames
+ - Promos
+ - Scene Cards
+ - Serialized Cards
+ - Showcase Cards
+ - Starter Kit
+ - Textured Foils
+ - Tokens
+
 MH3 - Modern Horizons 3 (2024-06-14)
  - '97 Classic Prints
  - Art Series
  - Borderless Cards
+ - Datestamped Promo Cards
  - Etched Foil
  - Extended Art
  - Promos
@@ -62,7 +77,7 @@ MH3 - Modern Horizons 3 (2024-06-14)
 
 M3C - Modern Horizons 3 Commander (2024-06-14)
  - Borderless Profile
- - Etched Foils
+ - Etched Foil
  - Extended Art
  - Ripple Foil Profiles
  - Tokens
@@ -71,8 +86,10 @@ OTJ - Outlaws of Thunder Junction (2024-04-19) (MTGO Support)
  - Alchemy Cards
  - Art Series
  - Borderless Cards
+ - Datestamped Promo Cards
  - Extended Art
  - Other Cards
+ - Planeswalker Stamped Promo Cards
  - Promotional Cards
  - Tokens
  - Wanted Posters
@@ -108,13 +125,17 @@ CLU - Ravnica: Clue Edition (2024-02-23) (MTGO Support)
 MKM - Murders at Karlov Manor (2024-02-09) (MTGO Support)
  - "Prism" Alternate Art
  - Alchemy Cards
+ - Art Series
  - Borderless Cards
+ - Datestamped Promo Cards
  - Dossier Showcases
  - Extended Art
  - Invisible Ink Showcases
  - Magnified Showcases
+ - Planeswalker Stamped Promo Cards
  - Promos
  - Ravnica City Showcases
+ - Standard Showdown Promo Cards
  - Tokens
 
 MKC - Murders at Karlov Manor Commander (2024-02-09)
@@ -190,7 +211,7 @@ CMM - Commander Masters (2023-08-04)
  - Art Series
  - Borderless Cards
  - Display Commanders
- - Eched Foils
+ - Etched Foil
  - Extended Art
  - Profile Cards
  - Promos
@@ -233,7 +254,7 @@ LTC - Tales of Middle-earth Commander (2023-06-23)
 
 MAT - March of the Machine: The Aftermath (2023-05-12) (MTGO Support)
  - Buy a Box
- - Etched Foil-Only Cards
+ - Etched Foil-Only
  - Extended Art
  - Halo Foil Cards
  - Jumpstart Front Cards
@@ -263,7 +284,7 @@ MOC - March of the Machine Commander (2023-04-21) (MTGO Support)
 
 MUL - Multiverse Legends (2023-04-21)
  - Double Rainbow Foil Serialized
- - Foil Etched Cards
+ - Etched Foil
  - Halo Foil Cards
  - Other Cards
  - Showcase Cards
@@ -325,7 +346,7 @@ J22 - Jumpstart 2022 (2022-12-02)
  - Promos
 
 SCD - Starter Commander Decks (2022-12-02) (MTGO Support)
- - Etched Foil-Only Cards
+ - Etched Foil-Only
  - Tokens
 30A - 30th Anniversary Edition (2022-11-28)
 
@@ -430,7 +451,7 @@ SCH - Store Championships (2022-07-09)
 2X2 - Double Masters 2022 (2022-07-08) (MTGO Support)
  - Alternate Art Borderless Cards
  - Borderless Planeswalkers
- - Etched Foil-Only Cards
+ - Etched Foil-Only
  - Promos
  - Textured Foil Cards
  - Tokens
@@ -444,7 +465,7 @@ CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Buy a Box
  - Commander Decks
  - Datestamped Promo Cards
- - Etched Foil-Only Cards
+ - Etched Foil-Only
  - Extended Art
  - Minigames
  - Other Cards
@@ -462,7 +483,7 @@ SNC - Streets of New Capenna (2022-04-29)
  - Boxtoppers
  - Buy a Box
  - Datestamped Promo Cards
- - Etched Foil-Only Cards
+ - Etched Foil-Only
  - Extended Art
  - Gilded Foil Cards
  - Minigames
@@ -495,7 +516,7 @@ NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Datestamped Promo Cards
- - Etched Foil-Only Cards
+ - Etched Foil-Only
  - Extended Art
  - Minigames
  - Neon Ink
@@ -662,7 +683,7 @@ CMR - Commander Legends (2020-10-01) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Commander Decks
- - Etched Foil-Only Cards
+ - Etched Foil-Only
  - Extended Art
  - Planeswalker Stamped Promo Cards
  - Promos
