@@ -4,7 +4,7 @@
 * Added Assassin's Creed set cards, tokens, and promos.
 * Recent TCG Player prices for 84'406 cards.
 
-**Bug Fixes:**
+**Fixed Bugs:**
 * Fixed "no such column: sCardId." when opening Price dialog.
 * Fixeed Turn Over button not to be shown.
 
