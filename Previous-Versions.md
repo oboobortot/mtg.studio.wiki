@@ -6,7 +6,7 @@
 
 **Fixed Bugs:**
 * Fixed "no such column: sCardId." when opening Price dialog.
-* Fixeed Turn Over button not to be shown.
+* Fixed Turn Over button not to be shown.
 
 # Version 3.215 (December 19, 2024)
 
