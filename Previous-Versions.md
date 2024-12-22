@@ -1,3 +1,13 @@
+# Version 3.216 (December 22, 2024)
+
+**Changes in database:**
+* Added Assassin's Creed set cards, tokens, and promos.
+* Recent TCG Player prices for 84'406 cards.
+
+**Fixed Bugs:**
+* Fixed "no such column: sCardId." when opening Price dialog.
+* Fixeed Turn Over button not to be shown.
+
 # Version 3.215 (December 19, 2024)
 
 **Changes in application:**
