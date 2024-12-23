@@ -5,7 +5,7 @@
 * Recent TCG Player prices for 84'406 cards.
 
 **Fixed Bugs:**
-* Fixed "no such column: sCardId." when opening Price dialog.
+* Fixed "no such column: sCardId." when opening Price dialog. [Issue 786](https://github.com/gaddlord/mtg.studio/issues/786)
 * Fixed Turn Over button not to be shown.
 
 # Version 3.215 (December 19, 2024)
