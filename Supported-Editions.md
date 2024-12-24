@@ -1,5 +1,22 @@
 # Currently we support:
 
+
+FDN - Foundations (2025-11-15) (MTGO Support)
+ - Art Series
+ - Beginner Box
+ - Borderless Cards
+ - Commander
+ - Datestamped Promo Cards
+ - Extended Art
+ - Fracture Foils
+ - Front Cards
+ - Full Art Basics
+ - Japanese Showcases
+ - Mana Foils
+ - Promos
+ - Starter Collection
+ - Tokens
+
 DSK - Duskmourn: House of Horror (2024-09-27) (MTGO Support)
  - Alchemy Cards
  - Art Series
@@ -787,6 +804,7 @@ THB - Theros: Beyond Death (2020-01-24) (MTGO Support)
  - Tokens
 
 SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
+ - 20 Ways to Win
  - A Box of Rocks
  - Absolute Annihilation
  - All Will be One What-If Walkers
@@ -998,6 +1016,7 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - The 90's Binder Experience
  - The Art of Frank Frazetta
  - The Beauty of the Beasts
+ - The Fairest Drop of All
  - The Godzilla Lands
  - The Meaning of Life, Maybe
  - The Path Not Traveled
