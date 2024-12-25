@@ -1,3 +1,17 @@
+# Version 3.217 (December 24, 2024)
+
+**Changes in application:**
+* Added machine fingerprint to the crash reports. [Read more](https://github.com/gaddlord/mtg.studio/issues/787)
+
+**Changes in database:**
+* Added Foundations cards, promos, and tokens.
+* Added SLD 20 Ways to Win and The Fairest Drop of All cards.
+* Aded Favored Hoplite in Explorer Anthology 1.
+* Added 5 missing cards from Histroic Anthology 2.
+* Added 25 Historic Anthology 3 missing cards.
+* Updated legality.
+* Recent TCG Player prices for 84'406 cards.
+
 # Version 3.216 (December 22, 2024)
 
 **Changes in database:**
