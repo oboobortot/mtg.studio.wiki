@@ -1,9 +1,7 @@
-# Version 3.218 (under development)
+# Version 3.219 (under development)
 
 **Changes in database:**
-* Added Foundations Jumpstart cards.
-* Added Foundations Jumpstart Front cards.
-* Small fixes of card art, collector number and rarity. [Read more](https://github.com/gaddlord/mtg.studio/issues/777)
+* Added PIO set.
 * Recent TCG Player prices for 84'412 cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
