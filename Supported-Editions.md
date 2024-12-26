@@ -1,6 +1,5 @@
 # Currently we support:
 
-
 FDN - Foundations (2025-11-15) (MTGO Support)
  - Art Series
  - Beginner Box
@@ -16,6 +15,9 @@ FDN - Foundations (2025-11-15) (MTGO Support)
  - Promos
  - Starter Collection
  - Tokens
+
+J25 - Foundations Jumpstart (2024-11-15)
+ - Front Cards
 
 DSK - Duskmourn: House of Horror (2024-09-27) (MTGO Support)
  - Alchemy Cards
