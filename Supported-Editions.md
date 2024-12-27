@@ -16,6 +16,8 @@ FDN - Foundations (2025-11-15) (MTGO Support)
  - Starter Collection
  - Tokens
 
+PIO - Pioneer Masters (2024-12-10)
+
 J25 - Foundations Jumpstart (2024-11-15)
  - Front Cards
 
@@ -694,8 +696,6 @@ KHC - Kaldheim Commander (2021-02-05) (MTGO Support)
  - Tokens
 
 PL21 - Year of the Ox (2021-01-25)
-
-PIO - Pioneer Masters (2020-12-10)
 
 KLR - Kaladesh Remastered (2020-11-12)
  - Buy a Box
