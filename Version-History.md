@@ -14,4 +14,7 @@
 * Added Duel Decks Anthology: Garruk VS Liliana set cards and tokens.
 * Recent TCG Player prices for 84'413 cards.
 
+**Fixed bugs:**
+* Fixed Total Cards, New Cards, and Reprinted Cards counts for all editions.
+
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
