@@ -1,5 +1,8 @@
 # Version 3.220 (under development)
 
+**Breaking changes:**
+* Elspeth VS Kiora's abbreviation is changed from EVK to DDO. Update your *.deck files.
+
 **Changes in database:**
 * Fixing Duel Decks to have Anthologies sets cards added.
 * Recent TCG Player prices for 84'413 cards.
