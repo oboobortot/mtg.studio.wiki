@@ -5,6 +5,8 @@
 * Ajani VS Nicol Bolas abbreviation is changed from AVN to DDH. Update your *.deck files.
 * Phyrexia VS The Coalition abbreviation is changed from PVC to DDE. Update your *.deck files.
 * Elves VS Goblin abbreviation is changed from EVG to DD1. Update your *.deck files.
+* Jace VS Chandra abbreviation is changed from JVC to DD2. Update your *.deck files.
+
 
 **Changes in database:**
 * Fixing Duel Decks to have Anthologies sets cards added.
