@@ -9,8 +9,9 @@
 
 
 **Changes in database:**
-* Added Duel Decks Anthology: Elves vs. Goblins set cards and tokens.
-* Added Duel Decks Anthology: Jace vs. Chandra set cards and token.
+* Added Duel Decks Anthology: Elves VS Goblins set cards and tokens.
+* Added Duel Decks Anthology: Jace VS Chandra set cards and token.
+* Added Duel Decks Anthology: Divine VS Demonic set cards and tokens.
 * Recent TCG Player prices for 84'413 cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
