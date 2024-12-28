@@ -1,7 +1,7 @@
-# Version 3.219 (under development)
+# Version 3.220 (under development)
 
 **Changes in database:**
-* Added Pioneer Masters set cards.
+* Fixing Duel Decks to have Anthologies sets cards added.
 * Recent TCG Player prices for 84'413 cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
