@@ -1,3 +1,9 @@
+# Version 3.219 (December 28, 2024)
+
+**Changes in database:**
+* Added Pioneer Masters set cards.
+* Recent TCG Player prices for 84'413 cards.
+
 # Version 3.218 (December 27, 2024)
 
 **Changes in database:**
