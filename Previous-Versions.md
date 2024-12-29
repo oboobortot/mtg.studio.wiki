@@ -1,4 +1,4 @@
-# Version 3.220 (December 29, 2024)
+# Version 3.220 (December 30, 2024)
 
 **Breaking changes:**
 * Elspeth VS Kiora's abbreviation is changed from EVK to DDO. Update your *.deck files if needed.
@@ -17,6 +17,7 @@
 **Fixed bugs:**
 * Fixed Total Cards, New Cards, and Reprinted Cards counts for all editions.
 * Update the DC and FL pseudo sets release dates to match the first foreign language card printed and the release of MTG Online.
+* Fixed a couple of typos in error messages and UI.
 
 # Version 3.219 (December 28, 2024)
 
