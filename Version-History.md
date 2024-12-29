@@ -12,7 +12,7 @@
 * Added Duel Decks Anthology: Jace VS Chandra set cards and token.
 * Added Duel Decks Anthology: Divine VS Demonic set cards and tokens.
 * Added Duel Decks Anthology: Garruk VS Liliana set cards and tokens.
-* Recent TCG Player prices for 84'413 cards.
+* Recent TCG Player prices for 84'423 cards.
 
 **Fixed bugs:**
 * Fixed Total Cards, New Cards, and Reprinted Cards counts for all editions.
