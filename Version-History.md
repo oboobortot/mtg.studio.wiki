@@ -17,5 +17,6 @@
 **Fixed bugs:**
 * Fixed Total Cards, New Cards, and Reprinted Cards counts for all editions.
 * Update the DC and FL pseudo sets release dates to match the first foreign language card printed and the release of MTG Online.
+* Fixed a couple of typos in error messages and UI.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
