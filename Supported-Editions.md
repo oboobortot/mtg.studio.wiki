@@ -1,6 +1,9 @@
 # Currently we support:
 
-FDN - Foundations (2025-11-15) (MTGO Support)
+PIO - Pioneer Masters (2024-12-10)
+ - Bonus Sheet
+
+FDN - Foundations (2024-11-15) (MTGO Support)
  - Art Series
  - Beginner Box
  - Borderless Cards
@@ -15,8 +18,6 @@ FDN - Foundations (2025-11-15) (MTGO Support)
  - Promos
  - Starter Collection
  - Tokens
-
-PIO - Pioneer Masters (2024-12-10)
 
 J25 - Foundations Jumpstart (2024-11-15)
  - Front Cards
@@ -1362,7 +1363,7 @@ DTK - Dragons of Tarkir (2015-03-27) (MTGO Support)
  - Promos
  - Tokens
 
-EVK - Elspeth VS Kiora (2015-02-27)
+DDO - Elspeth VS Kiora (2015-02-27)
  - Tokens
 
 FRF - Fate Reforged (2015-01-23) (MTGO Support)
@@ -1374,6 +1375,18 @@ FRF - Fate Reforged (2015-01-23) (MTGO Support)
 UGF - Ugin's Fate (2015-01-18)
 
 DD3 - Duel Decks Anthology (2014-12-05)
+
+EVG - Anthologies: Elves VS Goblins (2014-12-05)
+ - Tokens
+
+JVC - Anthologies: Jace VS Chandra (2014-12-05)
+ - Tokens
+
+DVD - Anthologies: Divine VS Demonic (2014-12-05)
+ - Tokens
+
+GVL - Anthologies: Garruk VS Liliana (2014-12-05)
+ - Tokens
 
 C14 - Commander 2014 (2014-11-07) (MTGO Support)
  - Oversized Cards
@@ -1519,7 +1532,7 @@ ISD - Innistrad (2011-09-30) (MTGO Support)
  - Promos
  - Tokens
 
-AVN - Ajani VS Nicol Bolas (2011-09-02) (MTGO Support)
+DDH - Ajani VS Nicol Bolas (2011-09-02) (MTGO Support)
  - Tokens
 
 V11 - From the Vault: Legends (2011-08-26) (MTGO Support)
@@ -1581,7 +1594,7 @@ ROE - Rise of the Eldrazi (2010-04-23) (MTGO Support)
  - Promos
  - Tokens
 
-PVC - Phyrexia VS The Coalition (2010-03-19) (MTGO Support)
+DDE - Phyrexia VS The Coalition (2010-03-19) (MTGO Support)
  - Tokens
 
 WWK - Worldwake (2010-02-05) (MTGO Support)
@@ -1590,7 +1603,7 @@ WWK - Worldwake (2010-02-05) (MTGO Support)
 
 PDS - Premium Deck Series: Slivers (2009-11-20) (MTGO Support)
 
-GVL - Garruk VS Liliana (2009-10-30) (MTGO Support)
+DDD - Garruk VS Liliana (2009-10-30) (MTGO Support)
  - Tokens
 
 ZEN - Zendikar (2009-10-02) (MTGO Support)
@@ -1613,7 +1626,7 @@ ARB - Alara Reborn (2009-04-30) (MTGO Support)
  - Promos
  - Tokens
 
-DVD - Divine VS Demonic (2009-04-10) (MTGO Support)
+DDC - Divine VS Demonic (2009-04-10) (MTGO Support)
  - Tokens
 
 URL - URL-Convention Promos (2009-02-08)
@@ -1624,7 +1637,7 @@ CON - Conflux (2009-02-06) (MTGO Support)
 
 PBOOK - Miscellaneous Book Promos (2009-01-27)
 
-JVC - Jace VS Chandra (2008-11-07) (MTGO Support)
+DD2 - Jace VS Chandra (2008-11-07) (MTGO Support)
  - Tokens
 
 ALA - Shards of Alara (2008-10-03) (MTGO Support)
@@ -1661,7 +1674,7 @@ WPN - Wizards Play Network (2008-01-01)
  - Promos 2023
  - Promos 2024
 
-EVG - Elves VS Goblins (2007-11-16) (MTGO Support)
+DD1 - Elves VS Goblins (2007-11-16) (MTGO Support)
  - Tokens
 
 LRW - Lorwyn (2007-10-12) (MTGO Support)
@@ -1917,6 +1930,20 @@ WC02 - World Championship Decks 2002 (2002-08-14)
  - Carlos Romao
  - Raphael Levy
  - Sim Han How
+
+DC - Digital Cards (2002-07-24)
+ - Dreamcast
+ - MTG Online Champions of Kamigawa Tokens
+ - MTG Online Invasion Tokens
+ - MTG Online Mirrodin Tokens
+ - MTG Online Odyssey Tokens
+ - MTG Online Onslaught Tokens
+ - MTG Online Promotional
+ - MTG Online Tokens
+ - MTG Online Vanguard
+ - MTG Online Vanguard Tokens
+ - Shandalar Astral
+ - Shandalar Tokens
 
 PHJ - Hobby Japan Promos (2002-07-01)
 
@@ -2254,6 +2281,13 @@ SM - Summer Magic (1994-06-01)
 
 LG - Legends (1994-06-01) (MTGO Support)
 
+FL - Foreign Language (1994-04-11)
+ - Homelands
+ - Legends
+ - Nemesis
+ - Ninth Edition
+ - Planar Chaos
+
 R - Revised (1994-04-01) (MTGO Support)
 
 FBB - Foreign Black Border (1994-04-01)
@@ -2272,27 +2306,6 @@ U - Unlimited (1993-12-01) (MTGO Support)
 B - Beta (1993-10-04) (MTGO Support)
 
 A - Alpha (1993-08-05) (MTGO Support)
-
-FL - Foreign Language (1992-01-11)
- - Homelands
- - Legends
- - Nemesis
- - Ninth Edition
- - Planar Chaos
-
-DC - Digital Cards (1992-01-10)
- - Dreamcast
- - MTG Online Champions of Kamigawa Tokens
- - MTG Online Invasion Tokens
- - MTG Online Mirrodin Tokens
- - MTG Online Odyssey Tokens
- - MTG Online Onslaught Tokens
- - MTG Online Promotional
- - MTG Online Tokens
- - MTG Online Vanguard
- - MTG Online Vanguard Tokens
- - Shandalar Astral
- - Shandalar Tokens
 
 # Unsupported Editions:
 * 1999 Duelist Invitational Sealed
