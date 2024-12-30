@@ -1,5 +1,8 @@
 # Version 3.221 (under development)
 
+**Changes in application:**
+* Fixed a few hundred small typos in error messages and UI.
+
 **Changes in database:**
 * Database size is reduced by 30 MB by dropping some unused indexes.
 * Recent TCG Player prices for 84'423 cards.
