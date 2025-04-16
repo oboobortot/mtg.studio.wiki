@@ -4,6 +4,7 @@
 * Fixed a few hundred small typos in error messages and UI.
 
 **Changes in database:**
+* Added Wizards Play Network 2025 (PW25) cards.
 * Database size is reduced by 30 MB by dropping some unused indexes.
 * Recent TCG Player prices for 84'423 cards.
 
