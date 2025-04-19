@@ -9,6 +9,7 @@
 * Added innistrad Remastered tokens.
 * Added innistrad Remastered Art Series cards.
 * Added Love Your LGS 2025 cards.
+* Added Love Your LGS 2024 cards.
 * Added MagicFest 2025 (PF25) cards.
 * Added Wizards Play Network 2025 (PW25) cards.
 * Database size is reduced by 30 MB by dropping some unused indexes.
