@@ -4,6 +4,7 @@
 * Fixed a few hundred small typos in error messages and UI.
 
 **Changes in database:**
+* Added Aetherdrift cards and tokens.
 * Added Innistrad Remastered cards.
 * Added Innistrad Remastered Borderless, Remastered Showcase, Classic Frames, Movie Poster, Serialized Headliner cards.
 * Added innistrad Remastered tokens.
