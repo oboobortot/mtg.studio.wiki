@@ -5,6 +5,7 @@
 
 **Changes in database:**
 * Added Aetherdrift cards and tokens.
+* Added Aetherdrift Commander cards and tokens.
 * Added Innistrad Remastered cards.
 * Added Innistrad Remastered Borderless, Remastered Showcase, Classic Frames, Movie Poster, Serialized Headliner cards.
 * Added Innistrad Remastered tokens.
