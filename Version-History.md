@@ -7,8 +7,8 @@
 * Added Aetherdrift cards and tokens.
 * Added Innistrad Remastered cards.
 * Added Innistrad Remastered Borderless, Remastered Showcase, Classic Frames, Movie Poster, Serialized Headliner cards.
-* Added innistrad Remastered tokens.
-* Added innistrad Remastered Art Series cards.
+* Added Innistrad Remastered tokens.
+* Added Innistrad Remastered Art Series cards.
 * Added Love Your LGS 2025 cards.
 * Added Love Your LGS 2024 cards.
 * Added MKM Japanese Promo tokens.
