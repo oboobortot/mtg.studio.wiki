@@ -1,5 +1,38 @@
 # Currently we support:
 
+DFT - Aetherdrift (2025-02-14) (MTGO Support)
+ - Alchemy
+ - Art Series
+ - Borderless Cards
+ - Borderless First Place Foils
+ - Datestamped Promo Cards
+ - Extended Art
+ - Finish Line Bundle
+ - First Place Foils
+ - Fracture Foil
+ - Graffiti Giants
+ - Japanese Showcase
+ - Planeswalker Stamped Promo Cards
+ - Promos
+ - Revved Up
+ - Rude Riders
+ - Serialized Headliner
+ - Tokens
+
+DRC - Aetherdrift Commander (2025-02-14)
+ - Extended Art
+ - Tokens
+
+INR - Innistrad Remastered (2025-01-24) (MTGO Support)
+ - Art Series
+ - Borderless Cards
+ - Classic Frame Cards
+ - Moveie Posters Cards
+ - Promos
+ - Serialized Headliner
+ - Showcase Cards
+ - Tokens
+
 PIO - Pioneer Masters (2024-12-10)
  - Bonus Sheet
 
@@ -153,6 +186,7 @@ MKM - Murders at Karlov Manor (2024-02-09) (MTGO Support)
  - Dossier Showcases
  - Extended Art
  - Invisible Ink Showcases
+ - Japanese Promo Tokens
  - Magnified Showcases
  - Planeswalker Stamped Promo Cards
  - Promos
@@ -768,6 +802,8 @@ LGS - Love Your LGS (2020-06-05)
  - 2022 Promos
  - Godzilla Series Monsers 2020 Promos
  - Japan-Exclusive Riceball Promos 2021
+ - Love Your LGS 2024 Promos
+ - Love Your LGS 2025
  - Other 2021 Promos
  - Promos
  - Retro Frame Promos 2021
@@ -1133,6 +1169,7 @@ FEST - MagicFest (2019-01-01)
  - 2020
  - 2023
  - 2024
+ - 2025
 
 UMA - Ultimate Masters (2018-12-07) (MTGO Support)
  - Tokens
@@ -1673,6 +1710,7 @@ WPN - Wizards Play Network (2008-01-01)
  - Promos 2022
  - Promos 2023
  - Promos 2024
+ - Promos 2025
 
 DD1 - Elves VS Goblins (2007-11-16) (MTGO Support)
  - Tokens
