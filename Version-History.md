@@ -3,5 +3,6 @@
 **Changes in database:**
 * Added 2 missing Love Your LGS 2024 cartds.
 * Added Punchcard from Duskmourn: House of Horror.
+* Added 7 Wizards Play Network 2025 cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
