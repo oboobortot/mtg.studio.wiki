@@ -1,6 +1,7 @@
 # Version 3.222 (under development)
 
 **Changes in database:**
+* Added Pioneer Anthology 1 cards.
 * Added Pioneer Anthology cards.
 * Added Tarkir: Dragonstorm Commander cards and tokens.
 * Added Tarkir: Dragonstorm cards and tokens.
