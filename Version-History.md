@@ -1,6 +1,7 @@
 # Version 3.222 (under development)
 
 **Changes in database:**
+* Added Tarkir: Dragonstorm Commander cards.
 * Added Tarkir: Dragonstorm cards and tokens.
 * Added 2 missing Love Your LGS 2024 cartds.
 * Added Punchcard from Duskmourn: House of Horror.
