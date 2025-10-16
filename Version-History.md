@@ -2,6 +2,7 @@
 
 **Changes in database:**
 * Added Marvel Universe cards.
+* Added Through the Omenpaths Bonus Sheet cards.
 * Added 2023 Heroes of the Realm card.
 * Added Pioneer Anthology 1, Arena Anthology 2, Arena Anthology 3 cards.
 * Added Pioneer Anthology cards.
