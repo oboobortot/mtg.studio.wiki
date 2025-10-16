@@ -1,6 +1,7 @@
 # Version 3.222 (under development)
 
 **Changes in database:**
+* Added 2023 Heroes of the Realm card.
 * Added Pioneer Anthology 1, Arena Anthology 2, Arena Anthology 3 cards.
 * Added Pioneer Anthology cards.
 * Added Tarkir: Dragonstorm Commander cards and tokens.
