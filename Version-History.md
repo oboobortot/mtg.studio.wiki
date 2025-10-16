@@ -3,6 +3,7 @@
 **Changes in database:**
 * Added Tarkir: Dragonstorm Commander cards and tokens.
 * Added Tarkir: Dragonstorm cards and tokens.
+* Added Alchemy: Tarkir cards.
 * Added 2 missing Love Your LGS 2024 cartds.
 * Added Punchcard from Duskmourn: House of Horror.
 * Added 7 Wizards Play Network 2025 cards.
