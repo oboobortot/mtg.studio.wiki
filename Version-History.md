@@ -16,4 +16,7 @@
 * Added 11 MagicFest 2025 cards.
 * Added Secret Lair Showcase Planes.
 
+**Fixed Bugs:**
+* Fixed  no such column: Formats.MtgArena in TMtgStudioDatabase.GetFormatFilterDetails bug.
+
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
