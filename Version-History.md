@@ -2,6 +2,7 @@
 
 **Changes in database:**
 * Added Final Fantasy cards and tokens.
+* Added Final Fantasy Commander cards and tokens.
 * Added Marvel Universe cards.
 * Added Through the Omenpaths Bonus Sheet cards.
 * Added Through the Omenpaths Bonus Sheet cards.
