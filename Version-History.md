@@ -1,6 +1,7 @@
 # Version 3.222 (under development)
 
 **Changes in database:**
+* Added Edge of Eternities cards.
 * Added Final Fantasy cards and tokens.
 * Added Final Fantasy Commander cards and tokens.
 * Added Marvel Universe cards.
