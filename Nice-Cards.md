@@ -5,6 +5,7 @@ For the marketing art use:
 
 | Art         | Url |
 | ----------- | ----------- |
+| | https://scryfall.com/card/eoc/111 |
 | | https://scryfall.com/card/eoe/8 |
 | | https://scryfall.com/card/fic/188 |
 | | https://scryfall.com/card/fic/74 |
