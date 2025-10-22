@@ -2,7 +2,7 @@
 
 **Changes in database:**
 * Added Edge of Eternities cards and tokens.
-* Added Edge of Eternities Commander cards.
+* Added Edge of Eternities Commander cards and tokens.
 * Added Final Fantasy cards and tokens.
 * Added Final Fantasy Commander cards and tokens.
 * Added Marvel Universe cards.
