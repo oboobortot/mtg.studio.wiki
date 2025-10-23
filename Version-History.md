@@ -1,6 +1,7 @@
 # Version 3.222 (under development)
 
 **Changes in database:**
+* Added Marvel's Spider-Man cards and tokens.
 * Added Edge of Eternities cards and tokens.
 * Added Edge of Eternities Commander cards and tokens.
 * Added Final Fantasy cards and tokens.
