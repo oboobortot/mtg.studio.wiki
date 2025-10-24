@@ -1,5 +1,104 @@
 # Currently we support:
 
+MAR - Marvel Universe (2025-09-26)
+ - Marvel Legends Series Inserts
+ - Through the Omenpaths Bonus Sheet
+
+SPM - Marvel's Spider-Man (2025-09-26)
+ - Alternate Art Borderless Cards
+ - Borderless Classic Comic Cards
+ - Borderless Panel Cards
+ - Borderless Scene Cards
+ - Borderless Web-Slinger Cards
+ - Datestamped Promos
+ - Eternal
+ - Extended Art
+ - Full-Art Spiderweb Basic Lands
+ - Promos
+ - Textured Foil Borderless Costume Change Cards
+ - The Soul Stone
+ - Through the Omenpaths
+ - Tokens
+
+AA3 - Arena Anthology 3 (2025-09-23)
+
+AA4 - Arena Anthology 4 (2025-09-23)
+
+PH23 - 2023 Heroes of the Realm (2025-08-24)
+
+AA1 - Arena Anthology 1 (2025-08-19)
+
+AA2 - Arena Anthology 2 (2025-08-19)
+
+EOE - Edge of Eternities (2025-08-01)
+ - Alchemy
+ - Art Series
+ - Borderless Stellar Sights
+ - Datestamped Promos
+ - Extended Art
+ - Fracture Foil Japan Showcase
+ - Galaxy Foil Borderless Stellar Sights
+ - Galaxy Foil Celestial Basic Lands
+ - Galaxy Foil Poster Stellar Sights
+ - Galaxy Foil Viewport Lands
+ - Headliner
+ - Japan Showcase
+ - Poster Stellar Sights
+ - Promos
+ - Stamped Promos
+ - Surreal Space Cards
+ - Tokens
+ - Triumphant Cards
+ - Viewport Lands
+
+EOC - Edge of Eternities Commander (2025-08-01)
+ - Extended Art
+ - Tokens
+
+FIN - Final Fantasy (2025-06-13) (MTGO Support)
+ - Alternate Art Cids
+ - Alternative Art Towns
+ - Art Series
+ - Borderless Alternative Arts
+ - Chocobo Track Bundle Foils
+ - Datestamped Promo Cards
+ - Extended Art
+ - Neon Ink & Serialized Chocobo
+ - Promos
+ - Regional Promos
+ - Standard Showdown
+ - Starter Kit
+ - Surce Foil Borderless Alternate Art
+ - Surge Foil Full Art Lands
+ - Surge Foils
+ - Through the Ages Alchemy
+ - Through the Ages Alternate Art Borderless Cards
+ - Token
+
+PA1 - Pioneer Anthology 1 (2025-05-05)
+
+YTDM - Alchemy: Tarkir (2025-04-29)
+
+TDM - Tarkir: Dragonstorm (2025-04-11) (MTGO Support)
+ - Alchemy
+ - Alternate Art
+ - Borderless Alternative Art Cards
+ - Borderless Clan Showcases
+ - Datestamped Promo
+ - Draconic Showcases
+ - Dragon's Eye Lands
+ - Ghostfire Showcases
+ - Halo Foil Ghostfire
+ - Promos
+ - Reversible Dragons
+ - Serialized Headliner
+ - Stamped Promos
+ - Tokens
+
+TDC - Tarkir: Dragonstorm Commander (2025-04-11)
+ - Extended Art
+ - Tokens
+
 DFT - Aetherdrift (2025-02-14) (MTGO Support)
  - Alchemy
  - Art Series
@@ -90,7 +189,7 @@ BLB - Bloomburrow (2024-08-02) (MTGO Support)
  - Extended Art
  - Planeswalker Stamped Promo Cards
  - Planeswalker Stamped Promo Cards
- - Promotional Cards
+ - Promos
  - Raised Foils
  - Showcase Cards
  - Starter Decks
@@ -99,7 +198,7 @@ BLB - Bloomburrow (2024-08-02) (MTGO Support)
 BLC - Bloomburrow Commander (2024-08-02)
  - Borderless Cards
  - Extended Art
- - Promotional Cards
+ - Promos
  - Raised Foils
  - Tokens
 
@@ -145,7 +244,7 @@ OTJ - Outlaws of Thunder Junction (2024-04-19) (MTGO Support)
  - Extended Art
  - Other Cards
  - Planeswalker Stamped Promo Cards
- - Promotional Cards
+ - Promos
  - Tokens
  - Wanted Posters
 
@@ -216,7 +315,7 @@ LCI - The Lost Caverns of Ixalan (2023-11-17) (MTGO Support)
  - Extended Art
  - Neon Ink
  - Planeswalker Stamped Promo Cards
- - Promo Cards
+ - Promos
  - Showcase Cards
  - Substitute Cards
  - Tokens
@@ -234,7 +333,7 @@ WHO - Doctor Who (2023-10-13)
  - Display Commanders
  - Extended Art
  - Planar Cards
- - Promo Cards
+ - Promos
  - Surge Foils
  - Tardis Showcases
  - Tokens
@@ -250,7 +349,7 @@ WOE - Wilds of Eldraine (2023-09-08)
  - Japanese Promo Tokens
  - Jumpstart Cards
  - Planeswalker Stamped Promo Cards
- - Promo Cards
+ - Promos
  - Showcase Cards
  - Tokens
 
@@ -404,8 +503,8 @@ J22 - Jumpstart 2022 (2022-12-02)
 SCD - Starter Commander Decks (2022-12-02) (MTGO Support)
  - Etched Foil-Only
  - Tokens
-30A - 30th Anniversary Edition (2022-11-28)
 
+30A - 30th Anniversary Edition (2022-11-28)
  - Celebration Tokyo
  - Etched Foil
  - History Promos
@@ -490,8 +589,8 @@ DMC - Dominaria United Commander (2022-09-09) (MTGO Support)
  - Reprints
  - Set Booster Cards
  - Tokens
-P30A - 30th Anniversary Play Promos (2022-09-02)
 
+P30A - 30th Anniversary Play Promos (2022-09-02)
 
 PSVC - Summer Vacation Promos 2022 (2022-08-01)
 
@@ -959,13 +1058,13 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Kamigawa Ink
  - Kamigawa Manga
  - Keep Partying Hard, Shred Harder
- - Laura Plansker's Diabolical Dioramas
- - Legendary Flyers (Not That Kind)
  - LI'L Giri Saves The Day
- - Li'l Legends
  - LI'L Walkers
  - LI'L'EEST Walkers
  - LI'L'ER Walkers
+ - Laura Plansker's Diabolical Dioramas
+ - Legendary Flyers (Not That Kind)
+ - Li'l Legends
  - Look at the Kitties
  - Magic: the Baseballing
  - MagicCon 2024
@@ -1014,7 +1113,7 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Raining Cats and Dogs
  - Read the Fine Print
  - Restless in Peace
- - sAnS mERcY
+ - SSSSSSNAKESSSSSS
  - Saturday Morning D&D
  - Secret Lair 30th Anniversary Countdown Kit
  - Secret Lair × Arcane
@@ -1023,6 +1122,7 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Seeing Visions
  - Shades not Included
  - Sheldon's Spellbook
+ - Showcase Planes
  - Showcase: All Will be One
  - Showcase: Bloomburrow
  - Showcase: Dominaria United
@@ -1047,7 +1147,6 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Special Guest: Matt Jukes
  - Special Guest: Yoji Shinkawa
  - Special Guest: Yoko Shimizu
- - SSSSSSNAKESSSSSS
  - Stained Glass Planeswalkers
  - Stranger Things
  - Street Fighter
@@ -1088,6 +1187,7 @@ SLD - Secret Lair Drop (2019-12-02) (MTGO Support)
  - Wizards of the Street
  - Year of the Rat
  - Zodiac Lands
+ - sAnS mERcY
 
 HA1 - Historic Anthology 1 (2019-11-29)
 
@@ -1260,8 +1360,8 @@ IMA - Iconic Masters (2017-11-17) (MTGO Support)
 
 DDT - Merfolk VS Goblins (2017-11-10)
  - Tokens
-G17 - 2017 Gift Pack (2017-10-20)
 
+G17 - 2017 Gift Pack (2017-10-20)
 
 XLN - Ixalan (2017-09-29) (MTGO Support)
  - Promos
@@ -1693,8 +1793,8 @@ EVE - Eventide (2008-07-25) (MTGO Support)
 SHM - Shadowmoor (2008-05-02) (MTGO Support)
  - Promos
  - Tokens
-P15A - 15th Anniversary Cards (2008-04-01)
 
+P15A - 15th Anniversary Cards (2008-04-01)
 
 MOR - Morningtide (2008-01-19) (MTGO Support)
  - Promos
