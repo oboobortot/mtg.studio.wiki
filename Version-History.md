@@ -21,6 +21,7 @@
 * Added 7 Wizards Play Network 2025 cards.
 * Added 11 MagicFest 2025 cards.
 * Added Secret Lair Showcase Planes.
+* Updated Comprehensive Rules to latest from 2025-09-19.
 
 **Fixed Bugs:**
 * Fixed  no such column: Formats.MtgArena in TMtgStudioDatabase.GetFormatFilterDetails bug.
