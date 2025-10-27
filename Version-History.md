@@ -8,4 +8,7 @@
 **Changes in database:**
 * Added The List latest cards.
 
+**Fixed bugs:**
+* Fixed error "Invalid argument to date encode." when selecting FIN cards from card pool.
+
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
