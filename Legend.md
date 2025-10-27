@@ -1,3 +1,3 @@
-Explanation Required
+<img width="517" height="772" alt="image" src="https://github.com/user-attachments/assets/68413477-d6c7-4920-bc6e-9f380ff2111f" />
 
-[[https://user-images.githubusercontent.com/279005/164432037-60a5811f-0724-466c-b2c6-8f721c67af5c.png]]
+Shows the symbols used in the rules panel as well as the colors used in the grids to show cards in different rarity.
