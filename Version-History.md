@@ -1,7 +1,8 @@
 # Version 3.223 (under development)
 
 **Changes in application:**
-* If Dark mode is selected in Windows settings, MTG Studio will display balck title bar and borders 
+* If Dark mode is selected in Windows settings, MTG Studio will display balck title bar and borders.
+* Implemented double buffered rendering of forms.
 
 **Changes in database:**
 * Added The List latest cards.
