@@ -1,4 +1,4 @@
-# Version 3.223 (under development)
+# Version 3.223 (October, 28 2025)
 
 **Changes in application:**
 * If Dark mode is selected in Windows settings, MTG Studio will display balck title bar and borders.
@@ -6,7 +6,10 @@
 * View | Legend redirects to wiki help page instead of a dialog being displayed.
 
 **Changes in database:**
-* Added The List latest cards.
+* Added The List\Everyone's Invited cards.
+* Added The List\Tarkir: Draonstorm cards.
+* Added The List\2024 Welcome Decks cards.
+* Added The List\20 Ways to Win cards.
 
 **Fixed bugs:**
 * Fixed error "Invalid argument to date encode." when selecting FIN cards from card pool.
