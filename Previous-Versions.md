@@ -10,6 +10,7 @@
 * Added The List\Tarkir: Draonstorm cards.
 * Added The List\2024 Welcome Decks cards.
 * Added The List\20 Ways to Win cards.
+* Updated card legality to latest B&R rules.
 
 **Fixed bugs:**
 * Fixed error "Invalid argument to date encode." when selecting FIN cards from card pool.
