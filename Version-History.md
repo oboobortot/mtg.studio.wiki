@@ -1,7 +1,7 @@
 # Version 3.224 (under development)
 
 **Changes in application:**
-* Collector No column is now sorted by the X (as number part of "prefix X/Y suffix". For example we take 12 for the "U 012/350 Story Spotlight".
+* Collector No column is now sorted by the X (as number part of "prefix X/Y suffix". For example we take 12 for the "U 012/350 Story Spotlight". [Issue 14](https://github.com/gaddlord/mtg.studio/issues/14)
 * Reduced slightly the application size due to removal of some unsed code.
 
 **Changes in database:**
