@@ -6,6 +6,7 @@
 * View | Legend redirects to wiki help page instead of a dialog being displayed.
 
 **Changes in database:**
+* Switched tyto using the official abbreviations in line with the Scryfall ones.
 * Added The List\Everyone's Invited cards.
 * Added The List\Tarkir: Draonstorm cards.
 * Added The List\2024 Welcome Decks cards.
