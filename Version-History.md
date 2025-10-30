@@ -6,11 +6,13 @@
 * Reduced slightly the application size due to removal of some unsed code.
 * Removed display of preview of a deck in the File | Open.
 * Selecting a deck in File | Open now is super fast (since we do not display a preview).
+* Removed Anti-boss Icon feature from Tools | Options | Interface.
 
 **Changes in database:**
 * Switched to using the official abbreviations in line with the Scryfall ones.
-* Added The List cards
+* Added The List cards.
 
 **Fixed bugs:**
+* Fixed a small bug of Tools | Options | Collection's Condition layout.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
