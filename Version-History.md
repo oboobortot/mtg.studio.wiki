@@ -2,6 +2,7 @@
 
 **Changes in application:**
 * Collector No column is now sorted by the X (as number part of "prefix X/Y suffix". For example we take 12 for the "U 012/350 Story Spotlight".
+* Reduced slightly the application size due to removal of some unsed code.
 
 **Changes in database:**
 * Switched to using the official abbreviations in line with the Scryfall ones.
