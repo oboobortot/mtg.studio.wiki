@@ -7,6 +7,7 @@
 * Removed display of preview of a deck in the File | Open.
 * Selecting a deck in File | Open now is super fast (since we do not display a preview).
 * Removed Anti-boss Icon feature from Tools | Options | Interface.
+* Added Help | Discord Channel menu to havigate to the support channel.
 
 **Changes in database:**
 * Switched to using the official abbreviations in line with the Scryfall ones.
