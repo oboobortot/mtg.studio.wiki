@@ -2,7 +2,7 @@
 
 **Changes in application:**
 * Added support for Arena deck format.
-* Collector No column is now sorted by the X (as number part of "prefix X/Y suffix". For example we take 12 for the "U 012/350 Story Spotlight". [Issue 14](https://github.com/gaddlord/mtg.studio/issues/14)
+* Collector No column is now sorted by the X (as number part of "prefix X/Y suffix". For example we take 12 for the "U 012/350 Story Spotlight". [Issue 529](https://github.com/gaddlord/mtg.studio/issues/529)
 * Reduced slightly the application size due to removal of some unsed code.
 * Removed display of preview of a deck in the File | Open.
 * Selecting a deck in File | Open now is super fast (since we do not display a preview).
@@ -10,7 +10,7 @@
 * Added Help | Discord Channel menu to havigate to the support channel.
 
 **Changes in database:**
-* Switched to using the official abbreviations in line with the Scryfall ones. [Issue #14](https://github.com/gaddlord/mtg.studio/issues/14)
+* Switched to using the official abbreviations in line with the Scryfall ones. [Issue 14](https://github.com/gaddlord/mtg.studio/issues/14)
 * Added The List cards.
 
 **Fixed bugs:**
