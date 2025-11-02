@@ -9,6 +9,7 @@
 * Removed Anti-boss Icon feature from Tools | Options | Interface.
 * Added Help | Discord Channel menu to havigate to the support channel.
 * The Event and Timestamp columns in Messages dialog do not auto-resize when the Messages dialog is resized.
+* Removed useless Total CMC and Avg CMC from edition details displayed in Filter dialog.
 
 **Changes in database:**
 * Switched to using the official abbreviations in line with the Scryfall ones. [Issue 14](https://github.com/gaddlord/mtg.studio/issues/14)
