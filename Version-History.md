@@ -8,6 +8,7 @@
 * Selecting a deck in File | Open now is super fast (since we do not display a preview).
 * Removed Anti-boss Icon feature from Tools | Options | Interface.
 * Added Help | Discord Channel menu to havigate to the support channel.
+* The Event and Timestamp columns in Messages dialog do not auto-resize when the Messages dialog is resized.
 
 **Changes in database:**
 * Switched to using the official abbreviations in line with the Scryfall ones. [Issue 14](https://github.com/gaddlord/mtg.studio/issues/14)
