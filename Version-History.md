@@ -3,7 +3,7 @@
 **Changes in application:**
 * Added support for Arena deck format. [Issue 588](https://github.com/gaddlord/mtg.studio/issues/588) [Issue 810](https://github.com/gaddlord/mtg.studio/issues/810)
 * Collector No column is now sorted by the X (as number part of "prefix X/Y suffix". For example we take 12 for the "U 012/350 Story Spotlight". [Issue 529](https://github.com/gaddlord/mtg.studio/issues/529)
-* Reduced application size due to removal of some unsed code and 2.3 MB of PNG resources replaced with SVG expansion symbols.
+* Reduced application size with 1 MB due to removal of some unsed code PNG resources replaced with SVG expansion symbols.
 * Removed display of preview of a deck in the File | Open.
 * Selecting a deck in File | Open now is super fast (since we do not display a preview).
 * Removed Anti-boss Icon feature from Tools | Options | Interface.
