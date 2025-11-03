@@ -14,6 +14,7 @@
 
 **Changes in database:**
 * Switched to using the official abbreviations in line with the Scryfall ones. [Issue 14](https://github.com/gaddlord/mtg.studio/issues/14)
+* Fixed card names for EOE [Galaxy Foil Borderless Stellar Sights] previously listed as [Flaxy...].
 * Added The List cards.
 
 **Fixed bugs:**
