@@ -10,7 +10,8 @@
 * Added Help | Discord Channel menu to havigate to the support channel.
 * The Event and Timestamp columns in Messages dialog do not auto-resize when the Messages dialog is resized.
 * Removed useless Total CMC and Avg CMC from edition details displayed in Filter dialog.
-* Adde "Add Foil to Collection" to the popup menu in Card Pool and Deck.
+* Added "Add Foil to Collection" to the popup menu in Card Pool and Deck.
+* Reimplemented the machine fingerprint generation to not use WMI and only native API and registry for speed and reliability.
 
 **Changes in database:**
 * Switched to using the official abbreviations in line with the Scryfall ones. [Issue 14](https://github.com/gaddlord/mtg.studio/issues/14)
