@@ -78,5 +78,4 @@
     * [AI Use Case: Assembly to Delphi code](AI-Use-Case%3A-Assembly-to-Delphi-code)
 * [🤝 End User License Agreement](End-User-License-Agreement)
 * [📜 Privacy Policy](Privacy-Policy)
-* [❤️ Donate](Donate)
 * [✉ Contacts](Contacts)
