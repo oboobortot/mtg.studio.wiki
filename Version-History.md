@@ -21,5 +21,6 @@
 
 **Fixed bugs:**
 * Fixed a small bug of Tools | Options | Collection's Condition layout.
+* Fixed a bug where some of the Edition descriptions not having proper line ending.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
