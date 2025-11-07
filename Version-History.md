@@ -14,6 +14,7 @@
 * Reimplemented the machine fingerprint generation to not use WMI and only native API and registry for speed and reliability.
 * Removed Donate page from the wiki and web site interface.
 * Added Cards | Export | CSV with ability to export the collection to CSV with MTG Studio, Scryfall, TCG Player and MTG Online 3/Arena identifiers.
+* Added ability to set a shortcut for Cards | Export | PDF and Cards | Export | CSV.
 
 **Changes in database:**
 * Switched to using the official abbreviations in line with the Scryfall ones. [Issue 14](https://github.com/gaddlord/mtg.studio/issues/14)
