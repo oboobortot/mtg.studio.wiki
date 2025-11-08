@@ -55,6 +55,24 @@ EOC - Edge of Eternities Commander (2025-08-01)
  - Extended Art
  - Tokens
 
+FIC - Final Fantasy Commander (2025-06-23)
+ - Borderless Commanders
+ - Borderless Sagas
+ - Borderless Surgefoil Commanders
+ - Buy-a-Box Promo
+ - Chocobo Track Bundle Basic Lands
+ - Chocobo Track Bundle Foils
+ - Command Tower Variants
+ - Extended Art
+ - Final Fantasy IX - The Siege of Alexandria
+ - Final Fantasy VIII - Children of Fate
+ - Final Fantasy XV - Camp Comrades
+ - Garland at the Chaos Shrine
+ - Promos
+ - Secret Randezvous Variants
+ - Surgefoil Commanders
+ - Tokens
+
 FIN - Final Fantasy (2025-06-13) (MTGO Support)
  - Alternate Art Cids
  - Alternative Art Towns
@@ -692,7 +710,7 @@ DBL - Innistrad: Double Feature (2022-01-28)
 CC2 - Commander Collection: Black (2022-01-28)
  - Tokens
 
-A22 - Alchemy: Innistrad (2021-12-09)
+YMID - Alchemy: Innistrad (2021-12-09)
 
 VOW - Innistrad: Crimson Vow (2021-11-19) (MTGO Support)
  - Alchemy Cards
@@ -845,6 +863,14 @@ CMR - Commander Legends (2020-10-01) (MTGO Support)
  - Tokens
 
 PLIST - The List (2020-09-26)
+ - 20 Ways to Win
+ - 2024 Welcome Decks
+ - Everyone's Invited!
+ - Murders at Karlov Manor
+ - Mystery Booster 2
+ - Raining Cats and Dogs
+ - Tarkir: Dragonstorm
+ - Tokens
  - Unfinity Foil Edition
 
 ZNC - Zendikar Rising Commander (2020-09-25) (MTGO Support)
@@ -897,7 +923,7 @@ JMP - Jumpstart (2020-07-17) (MTGO Support)
 
 SS3 - Signature Spellbook: Chandra (2020-06-26)
 
-LGS - Love Your LGS (2020-06-05)
+PLG21 - Love Your LGS (2020-06-05)
  - 2022 Promos
  - Godzilla Series Monsers 2020 Promos
  - Japan-Exclusive Riceball Promos 2021
@@ -1264,7 +1290,7 @@ RNA - Ravnica Allegiance (2019-01-25) (MTGO Support)
 RMED - Ravnica Allegiance Mythic Edition (2019-01-24)
  - Tokens
 
-FEST - MagicFest (2019-01-01)
+PF20 - MagicFest (2019-01-01)
  - 2019
  - 2020
  - 2023
@@ -1297,7 +1323,7 @@ C18 - Commander 2018 (2018-08-10) (MTGO Support)
 
 SS1 - Signature Spellbook: Jace (2018-07-15)
 
-ANA - Arena New Player Experience (2018-07-14)
+OANA - Arena New Player Experience (2018-07-14)
  - APAC Lands
  - Euro Lands
  - Extras
@@ -1336,7 +1362,7 @@ DDU - Elves VS Inventors (2018-04-06)
 A25 - Masters 25 (2018-03-16) (MTGO Support)
  - Tokens
 
-LNY - Lunar New Year (2018-02-16)
+PLNY - Lunar New Year (2018-02-16)
  - Promos 2018
  - Promos 2021
 
@@ -1369,7 +1395,7 @@ XLN - Ixalan (2017-09-29) (MTGO Support)
  - Tokens
  - Treasure Chest Cards
 
-HTR - Heroes of the Realm (2017-09-20)
+HTR16 - Heroes of the Realm (2017-09-20)
  - 2016
  - 2017
  - 2018
@@ -1509,7 +1535,7 @@ FRF - Fate Reforged (2015-01-23) (MTGO Support)
  - Promos
  - Tokens
 
-UGF - Ugin's Fate (2015-01-18)
+UGIN - Ugin's Fate (2015-01-18)
 
 DD3 - Duel Decks Anthology (2014-12-05)
 
@@ -1574,7 +1600,7 @@ BTH - Battle the Horde (2014-02-07)
 C13 - Commander (2013 Edition) (2013-11-01) (MTGO Support)
  - Oversized Cards
 
-FTH - Face the Hydra (2013-09-28)
+TFTH - Face the Hydra (2013-09-28)
 
 THS - Theros (2013-09-27) (MTGO Support)
  - Hero's Path
@@ -1597,7 +1623,7 @@ DGM - Dragon's Maze (2013-05-03) (MTGO Support)
  - Promos
  - Tokens
 
-WMCQ - World Magic Cup Qualifiers (2013-04-06)
+PWCQ - World Magic Cup Qualifiers (2013-04-06)
 
 DDK - Sorin VS Tibalt (2013-03-15) (MTGO Support)
  - Tokens
@@ -1658,7 +1684,7 @@ LT - League Tokens (2012-01-01)
  - 2016
  - 2017
 
-IDW - IDW Comics (2012-01-01)
+PIDW - IDW Comics (2012-01-01)
  - 2012 Promos
  - 2013 Promos
  - 2014 Promos
@@ -1697,7 +1723,7 @@ ME4 - Masters Edition IV (2011-01-10) (MTGO Support)
 
 PS11 - Salvat 2011 (2011-01-01)
 
-LGC - Legacy Championship (2011-01-01)
+OLGC - Legacy Championship (2011-01-01)
 
 PD2 - Premium Deck Series: Fire & Lightning (2010-11-19) (MTGO Support)
 
@@ -1710,7 +1736,7 @@ SOM - Scars of Mirrodin (2010-10-01) (MTGO Support)
 DDF - Elspeth VS Tezzeret (2010-09-03) (MTGO Support)
  - Tokens
 
-FVR - From the Vault: Relics (2010-08-27) (MTGO Support)
+V10 - From the Vault: Relics (2010-08-27) (MTGO Support)
 
 M11 - Magic 2011 (2010-07-16) (MTGO Support)
  - Promos
@@ -1738,7 +1764,7 @@ WWK - Worldwake (2010-02-05) (MTGO Support)
  - Promos
  - Tokens
 
-PDS - Premium Deck Series: Slivers (2009-11-20) (MTGO Support)
+H09 - Premium Deck Series: Slivers (2009-11-20) (MTGO Support)
 
 DDD - Garruk VS Liliana (2009-10-30) (MTGO Support)
  - Tokens
@@ -1749,11 +1775,11 @@ ZEN - Zendikar (2009-10-02) (MTGO Support)
 
 ME3 - Masters Edition III (2009-09-07) (MTGO Support)
 
-PCH - Planechase (2009-09-04) (MTGO Support)
+HOP - Planechase (2009-09-04) (MTGO Support)
  - Planes
  - Promotional Planes
 
-FVE - From the Vault: Exiled (2009-08-28) (MTGO Support)
+V09 - From the Vault: Exiled (2009-08-28) (MTGO Support)
 
 M10 - Magic 2010 (2009-07-17) (MTGO Support)
  - Promos
@@ -1766,7 +1792,7 @@ ARB - Alara Reborn (2009-04-30) (MTGO Support)
 DDC - Divine VS Demonic (2009-04-10) (MTGO Support)
  - Tokens
 
-URL - URL-Convention Promos (2009-02-08)
+PURL - URL-Convention Promos (2009-02-08)
 
 CON - Conflux (2009-02-06) (MTGO Support)
  - Promos
@@ -1800,7 +1826,7 @@ MOR - Morningtide (2008-01-19) (MTGO Support)
  - Promos
  - Tokens
 
-WPN - Wizards Play Network (2008-01-01)
+PW23 - Wizards Play Network (2008-01-01)
  - Promos 2008
  - Promos 2009
  - Promos 2010
@@ -1819,7 +1845,7 @@ LRW - Lorwyn (2007-10-12) (MTGO Support)
  - Promos
  - Tokens
 
-MED - Masters Edition (2007-09-10) (MTGO Support)
+ME1 - Masters Edition (2007-09-10) (MTGO Support)
 
 10E - Tenth Edition (2007-07-13) (MTGO Support)
  - Foil-Only Booster Cards
@@ -1831,7 +1857,7 @@ FUT - Future Sight (2007-05-04) (MTGO Support)
  - Promos
  - Tokens
 
-GPP - Grand Prix (2007-02-24)
+PGPX - Grand Prix (2007-02-24)
  - 2007
  - 2008
  - 2009
@@ -1961,7 +1987,7 @@ RAV - Ravnica: City of Guilds (2005-10-07) (MTGO Support)
 
 PSAL - Salvat 2005 (2005-08-22)
 
-9E - Ninth Edition (2005-07-29) (MTGO Support)
+9ED - Ninth Edition (2005-07-29) (MTGO Support)
  - Alternate Art
  - Foil-Only Booster Cards
  - Intro Pack
@@ -1981,11 +2007,11 @@ PJSE - Junior Series Europe (2005-01-01)
  - 2007
  - 2008
 
-UH - Unhinged (2004-11-19)
+UNH - Unhinged (2004-11-19)
  - Foil-Only Booster Cards
  - Promos
 
-COK - Champions of Kamigawa (2004-10-01) (MTGO Support)
+CHK - Champions of Kamigawa (2004-10-01) (MTGO Support)
  - Promos
  - Tokens
 
@@ -1995,16 +2021,16 @@ WC04 - World Championship Decks 2004 (2004-09-01)
  - Julien Nuijten
  - Manuel Bevand
 
-FD - Fifth Dawn (2004-06-04) (MTGO Support)
+5DN - Fifth Dawn (2004-06-04) (MTGO Support)
  - Promos
  - Tokens
 
-DS - Darksteel (2004-02-06) (MTGO Support)
+DST - Darksteel (2004-02-06) (MTGO Support)
  - Alternate Art
  - Promos
  - Tokens
 
-MR - Mirrodin (2003-10-03) (MTGO Support)
+MRD - Mirrodin (2003-10-03) (MTGO Support)
  - Promos
  - Tokens
 
@@ -2014,7 +2040,7 @@ WC03 - World Championship Decks 2003 (2003-08-06)
  - Peer Kroger
  - Wolfgang Eder
 
-8E - Eighth Edition (2003-07-28) (MTGO Support)
+8ED - Eighth Edition (2003-07-28) (MTGO Support)
  - Alternate Art
  - Foil-Only Booster Cards
  - Promos
@@ -2022,10 +2048,10 @@ WC03 - World Championship Decks 2003 (2003-08-06)
 
 BT - Box Topper (2003-07-26)
 
-SC - Scourge (2003-05-17) (MTGO Support)
+SCG - Scourge (2003-05-17) (MTGO Support)
  - Promos
 
-LE - Legions (2003-02-03) (MTGO Support)
+LGN - Legions (2003-02-03) (MTGO Support)
  - Promos
 
 OVNT - Vintage Championship (2003-01-01)
@@ -2060,7 +2086,7 @@ PJJT - Japan Junior Tournament (2003-01-01)
 
 PMOA - Magic Online Avatars (2003-01-01)
 
-ON - Onslaught (2002-10-07) (MTGO Support)
+ONS - Onslaught (2002-10-07) (MTGO Support)
  - Promos
 
 WC02 - World Championship Decks 2002 (2002-08-14)
@@ -2087,18 +2113,18 @@ PHJ - Hobby Japan Promos (2002-07-01)
 
 PRM - Magic Online Promos (2002-06-24) (MTGO Support)
 
-JU - Judgment (2002-05-27) (MTGO Support)
+JUD - Judgment (2002-05-27) (MTGO Support)
  - Promos
 
-TO - Torment (2002-02-04) (MTGO Support)
+TOR - Torment (2002-02-04) (MTGO Support)
  - Promos
 
-OD - Odyssey (2001-10-01) (MTGO Support)
+ODY - Odyssey (2001-10-01) (MTGO Support)
  - Alternate Art
  - Card Variations
  - Promos
 
-DM - Deckmasters (2001-09-17)
+DKM - Deckmasters (2001-09-17)
 
 WC01 - World Championship Decks 2001 (2001-08-08)
  - Alex Borteh
@@ -2106,14 +2132,14 @@ WC01 - World Championship Decks 2001 (2001-08-08)
  - Jan Tomcani
  - Tom Van de Logt
 
-AP - Apocalypse (2001-06-04) (MTGO Support)
+APC - Apocalypse (2001-06-04) (MTGO Support)
  - Promos
 
-7E - Seventh Edition (2001-04-11) (MTGO Support)
+7ED - Seventh Edition (2001-04-11) (MTGO Support)
  - Alternate Art
  - Foil-Only Booster Cards
 
-PS - Planeshift (2001-01-05) (MTGO Support)
+PLS - Planeshift (2001-01-05) (MTGO Support)
  - Alternate Art
  - Promos
 
@@ -2130,9 +2156,9 @@ MPR - Magic Player Rewards (2001-01-01)
  - 2010
  - 2011
 
-BD - Beatdown (2000-12-01) (MTGO Support)
+BTD - Beatdown (2000-12-01) (MTGO Support)
 
-IN - Invasion (2000-10-02) (MTGO Support)
+INV - Invasion (2000-10-02) (MTGO Support)
  - Promos
  - Simplified Chinese Alternate Art
 
@@ -2142,13 +2168,13 @@ WC00 - World Championship Decks 2000 (2000-08-02)
  - Nicolas Labarre
  - Tom Van de Logt
 
-PY - Prophecy (2000-06-05) (MTGO Support)
+PCY - Prophecy (2000-06-05) (MTGO Support)
  - Alternate Art
  - Promos
 
-S2 - Starter 2000 (2000-04-24) (MTGO Support)
+S00 - Starter 2000 (2000-04-24) (MTGO Support)
 
-NE - Nemesis (2000-02-14) (MTGO Support)
+NEM - Nemesis (2000-02-14) (MTGO Support)
  - Promos
 
 PELP - European Land Program (2000-02-05)
@@ -2187,7 +2213,7 @@ PSUS - Junior Super Series (1999-12-01)
  - 2007
  - 2008
 
-BR - Battle Royale (1999-11-12) (MTGO Support)
+BRB - Battle Royale (1999-11-12) (MTGO Support)
  - Mirage
  - Portal
  - Portal Second Age
@@ -2196,7 +2222,7 @@ BR - Battle Royale (1999-11-12) (MTGO Support)
  - Tempest
  - Urza's Saga
 
-MM - Mercadian Masques (1999-10-04) (MTGO Support)
+MMQ - Mercadian Masques (1999-10-04) (MTGO Support)
  - Promos
 
 PWOS - Wizards of the Coast Online Store (1999-09-04)
@@ -2213,30 +2239,30 @@ UG2 - Unglued 2 (1999-08-01)
 
 PGRU - Guru (1999-07-12)
 
-S1 - Starter 1999 (1999-07-01) (MTGO Support)
+S99 - Starter 1999 (1999-07-01) (MTGO Support)
 
-UD - Urza's Destiny (1999-06-07) (MTGO Support)
+UDS - Urza's Destiny (1999-06-07) (MTGO Support)
  - Promos
 
-P3 - Portal Three Kingdoms (1999-05-01) (MTGO Support)
+PTK - Portal Three Kingdoms (1999-05-01) (MTGO Support)
  - Promos
 
-6E - Sixth Edition (1999-04-28) (MTGO Support)
+6ED - Sixth Edition (1999-04-28) (MTGO Support)
  - Alternate Art
 
-UL - Urza's Legacy (1999-02-15) (MTGO Support)
+ULG - Urza's Legacy (1999-02-15) (MTGO Support)
  - Promos
 
-AT - Anthologies (1998-11-01)
+ATH - Anthologies (1998-11-01)
  - Tokens
 
-US - Urza's Saga (1998-10-12) (MTGO Support)
+USG - Urza's Saga (1998-10-12) (MTGO Support)
  - Alternate Art
  - Promos
 
 PALP - Asia Pacific Land Program (1998-09-01)
 
-UG - Unglued (1998-08-17)
+UGL - Unglued (1998-08-17)
  - Tokens
 
 WC98 - World Championship Decks 1998 (1998-08-12)
@@ -2245,16 +2271,16 @@ WC98 - World Championship Decks 1998 (1998-08-12)
  - Brian Selden
  - Randy Buehler
 
-P2 - Portal Second Age (1998-06-24) (MTGO Support)
+P02 - Portal Second Age (1998-06-24) (MTGO Support)
  - Alternate Art
 
-EX - Exodus (1998-06-15) (MTGO Support)
+EXO - Exodus (1998-06-15) (MTGO Support)
  - Promos
 
-SH - Stronghold (1998-03-02) (MTGO Support)
+STH - Stronghold (1998-03-02) (MTGO Support)
  - Promos
 
-PJ23 - Judge Gift Cards (1998-01-01)
+PJ21 - Judge Gift Cards (1998-01-01)
  - 1998
  - 1999
  - 2000
@@ -2282,7 +2308,7 @@ PJ23 - Judge Gift Cards (1998-01-01)
  - 2022
  - 2023
 
-TE - Tempest (1997-10-13) (MTGO Support)
+TMP - Tempest (1997-10-13) (MTGO Support)
  - Promos
 
 WC97 - World Championship Decks 1997 (1997-08-13)
@@ -2291,9 +2317,9 @@ WC97 - World Championship Decks 1997 (1997-08-13)
  - Paul McCabe
  - Sven Geertsen
 
-WL - Weatherlight (1997-06-09) (MTGO Support)
+WTH - Weatherlight (1997-06-09) (MTGO Support)
 
-PT - Portal (1997-06-01) (MTGO Support)
+POR - Portal (1997-06-01) (MTGO Support)
  - Alternate Art
  - Demogame
  - Intro Pack
@@ -2315,11 +2341,11 @@ OLEP - Oversized League Prizes (1997-05-30)
  - 1999-04
  - 1999-05
 
-5E - Fifth Edition (1997-03-24) (MTGO Support)
+5ED - Fifth Edition (1997-03-24) (MTGO Support)
  - Alternate Art
  - Card Variations
 
-VI - Visions (1997-02-03) (MTGO Support)
+VIS - Visions (1997-02-03) (MTGO Support)
  - Alternate Art
 
 VG - Vanguard (1997-01-09) (MTGO Support)
@@ -2330,7 +2356,7 @@ VG - Vanguard (1997-01-09) (MTGO Support)
 
 MV - Multiverse (1996-11-01)
 
-MI - Mirage (1996-10-07) (MTGO Support)
+MIR - Mirage (1996-10-07) (MTGO Support)
  - Card Variations
  - Tokens
 
@@ -2354,7 +2380,7 @@ RQS - Rivals Quick Start Set (1996-07-01)
 
 PLGM - DCI Legend Membership (1996-07-01)
 
-AL - Alliances (1996-06-10) (MTGO Support)
+ALL - Alliances (1996-06-10) (MTGO Support)
 
 PTC - Pro Tour Collector Set (1996-05-01)
  - Bertrand Lestree
@@ -2367,7 +2393,7 @@ PTC - Pro Tour Collector Set (1996-05-01)
  - Preston Poulter
  - Shawn "Hammer" Regnier
 
-INT - Introductory (1996-01-02)
+ITP - Introductory (1996-01-02)
 
 PR - Promotional (1996-01-01)
  - 12x18 Jumbo Oversized
@@ -2376,17 +2402,17 @@ PR - Promotional (1996-01-01)
  - Release Events Promos
  - The Duelist Magazine Media Inserts
 
-HL - Homelands (1995-11-01) (MTGO Support)
+HML - Homelands (1995-11-01) (MTGO Support)
 
 REN - Renaissance (1995-08-01)
 
 RIN - Rinascimento (1995-08-01)
 
-CH - Chronicles (1995-07-01) (MTGO Support)
+CHR - Chronicles (1995-07-01) (MTGO Support)
 
-IA - Ice Age (1995-06-01) (MTGO Support)
+ICE - Ice Age (1995-06-01) (MTGO Support)
 
-4E - Fourth Edition (1995-04-01) (MTGO Support)
+4ED - Fourth Edition (1995-04-01) (MTGO Support)
  - Card Variations
 
 PMEI - Media Inserts (1995-01-01)
@@ -2407,17 +2433,17 @@ PMEI - Media Inserts (1995-01-01)
 AS - Astral (1994-12-12)
  - MicroProse Promos
 
-FE - Fallen Empires (1994-11-01) (MTGO Support)
+FEM - Fallen Empires (1994-11-01) (MTGO Support)
 
 PHPR - Harper Prism Book Promos (1994-11-01)
 
-DK - The Dark (1994-08-01) (MTGO Support)
+DRK - The Dark (1994-08-01) (MTGO Support)
  - Card Variations
  - In Boosters
 
-SM - Summer Magic (1994-06-01)
+SUM - Summer Magic (1994-06-01)
 
-LG - Legends (1994-06-01) (MTGO Support)
+LEG - Legends (1994-06-01) (MTGO Support)
 
 FL - Foreign Language (1994-04-11)
  - Homelands
@@ -2426,24 +2452,24 @@ FL - Foreign Language (1994-04-11)
  - Ninth Edition
  - Planar Chaos
 
-R - Revised (1994-04-01) (MTGO Support)
+3ED - Revised (1994-04-01) (MTGO Support)
 
 FBB - Foreign Black Border (1994-04-01)
 
-AQ - Antiquities (1994-03-04) (MTGO Support)
+ATQ - Antiquities (1994-03-04) (MTGO Support)
  - Card Variations
 
-AN - Arabian Nights (1993-12-17) (MTGO Support)
+ARN - Arabian Nights (1993-12-17) (MTGO Support)
 
 CED - Collector's Edition (1993-12-10)
 
 CEI - Collector's Edition - International (1993-12-10)
 
-U - Unlimited (1993-12-01) (MTGO Support)
+2ED - Unlimited (1993-12-01) (MTGO Support)
 
-B - Beta (1993-10-04) (MTGO Support)
+LEB - Beta (1993-10-04) (MTGO Support)
 
-A - Alpha (1993-08-05) (MTGO Support)
+LEA - Alpha (1993-08-05) (MTGO Support)
 
 # Unsupported Editions:
 * 1999 Duelist Invitational Sealed
