@@ -104,7 +104,7 @@ Here is an unordered list of what I have found so far.
 # 🛒 Online Stores
 * [TCG Player](https://www.tcgplayer.com)
 * [MTG Mint Card](http://www.mtgmintcard.com)
-* [Card Shark](http://www.cardshark.com/)
+* [Card Shark](http://www.cardshark.com/) - (out of business)
 * [ABU Games](https://abugames.com)
 * [Miracle Games](https://www.miraclegames.de/Magic)
 * [Troll & Toad](https://www.trollandtoad.com)
