@@ -111,6 +111,6 @@ Here is an unordered list of what I have found so far.
 * [Hastur Games](https://www.hasturgames.com)
 * [Card Hoarder](http://www.cardhoarder.com)
 * [MTGO Traders](http://www.mtgotraders.com)
-* [Gamer's Inn](https://www.gamersinn.com)
+* [Gamer's Inn](https://www.gamersinn.com) - (out of business)
 * [Hot Sauce Games](https://www.hotsaucegames.com)
 * [adventuresOn](https://adventureson.tcgplayerpro.com)
