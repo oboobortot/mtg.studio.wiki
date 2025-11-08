@@ -1,6 +1,6 @@
 # Collect more, earn more, win more!
 
-MTG Studio is Magic: the Gathering deck editor and ollection builder with integrated prices.
+MTG Studio is Magic: the Gathering deck editor and collection builder with integrated prices.
 
 | ![timmy](https://github.com/user-attachments/assets/226eb162-56e1-413e-b139-516ff946394a) | ![johnny](https://github.com/user-attachments/assets/8c5026e3-90f2-4d4b-8af2-9978c6217712) | ![spike](https://github.com/user-attachments/assets/850d9a9f-c190-462d-9443-243015e5aba8) |
 |---|---|---|
