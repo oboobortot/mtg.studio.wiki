@@ -8,7 +8,7 @@ Card Pool size: 110'039 cards
 |-------------|-----|------|-----|-----------------|----------------------|------------------------|----------------------------------|----------|
 | x64         | Win | 32   | VCL | Mormot 3.40.0   | value4               | value5                 | value6                           | Default driver |
 | x64         | Win | 32   | VCL | Mormot 3.7.2    | value1               | value2                 | value3                           |
-| x64         | Win | 32   | VCL | DBExpress ?     | | | | |
+| x64         | Win | 32   | VCL | DBExpress 3.8.10.2 | | | | |
 | x64         | Win | 32   | VCL | FireDAC 3.42.0  | | | | |
 | x64         | Win | 64   | VCL | DBExpress ?     | | | | |
 | x64         | Win | 64   | VCL | FireDAC ?       | | | | |
