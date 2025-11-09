@@ -5,7 +5,7 @@ The tests are executed on
 Machine: Asus ROG Flow Z13 16GB ram, i5-125000H (2.5 GHz), 12 Cores, 16 Logical Processors
 Card Pool size: 110'024 cards
 All builds were compiled in Release mode.
-All builds had decug symbols excluded.
+All builds had debug symbols excluded.
 All builds had stripped reallocation table.
 Load time was computed by taking the averageg of 10 consequitive starts of the application.
 ```
