@@ -1,4 +1,4 @@
-# Version 3.224 (November 9, 2025)
+# Version 3.225 (November 9, 2025)
 
 **Changes in application:**
 * Reduced executable size by 200 KB by not linking unused database drivers.
