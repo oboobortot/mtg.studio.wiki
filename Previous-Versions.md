@@ -1,5 +1,8 @@
 # Version 3.224 (November 9, 2025)
 
+**Changes in application:**
+* Reduced executable size by 200 KB by not linking unused database drivers.
+
 **Fixed bugs:**
 * Fixed error in repainting when Filter Row option is enabled.
 * Fixed Desktop.ini to be created in the correct folder.
