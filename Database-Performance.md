@@ -7,12 +7,12 @@ Card Pool size: 110'024 cards
 The application was run 10 in Release mode without debug symbols with UPX compression and stripped reallocation table.
 ```
 
-| Target Platform | Lib | Database Driver    | Executable Size (KB) | Memory Footprint (MB)  | AvgTime to Load All Cards (seconds) | Commment |
-|-----------------|-----|--------------------|----------------------|------------------------|-------------------------------------|----------|
-| Windows 32-bit  | VCL | Mormot 3.40.0      | 15281                | 284.9                  | 1.029                               | Default driver |
-| Windows 32-bit  | VCL | Mormot 3.7.2       | 15009 (-272)         | 284.7 (-0.200)        | 1.100 (+0.071 slower)            | 200 KB memory gain but 71 msec slower and lacks latest SQL features |
-| Windows 32-bit  | VCL | DBExpress 3.8.10.2 | 15132 (-149)         | 285.0 (+0.100)        | 1.912 (+0.883 slower)           | significantly slower |
-| Windows 32-bit  | VCL | FireDAC 3.42.0     | 15718 (+437)         | 284.2 (-0.700)        | 1.728 (+0.699 slower) | memory is decreased, slow start |
+| Target Platform | Lib | Database Driver    | Executable Size (KB) | Memory Footprint (MB)   | AvgTime to Load All Cards (seconds) | Commment |
+|-----------------|-----|--------------------|----------------------|-------------------------|-------------------------------------|----------|
+| Windows 32-bit  | VCL | Mormot 3.40.0      | 15281                | 284.9                   | 1.029                               | Default driver |
+| Windows 32-bit  | VCL | Mormot 3.7.2       | 15009 (-272)         | 284.7 (-  0.200)        | 1.100 (+0.071 slower)            | 200 KB memory gain but 71 msec slower and lacks latest SQL features |
+| Windows 32-bit  | VCL | DBExpress 3.8.10.2 | 15132 (-149)         | 285.0 (+  0.100)        | 1.912 (+0.883 slower)           | significantly slower |
+| Windows 32-bit  | VCL | FireDAC 3.42.0     | 15718 (+437)         | 403.1 (+118.200)        | 1.728 (+0.699 slower) | memory is increased significantly, slow start |
 | Windows 64-bit  | VCL | DBExpress ?        | | | | |
 | Windows 64-bit  | VCL | FireDAC ?          | | | | |
 | Windows 64-bit  | FMX | DBExpress ?        | | | | |
