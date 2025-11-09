@@ -7,67 +7,31 @@ Card Pool size: 110'024 cards
 The application was run 10 in Release mode without debug symbols with UPX compression and stripped reallocation table.
 ```
 
-| Target Platform | Lib | Database Driver    | Executable Size (KB) | Memory Footprint (MB)   | AvgTime to Load All Cards (seconds) | Commment |
-|-----------------|-----|--------------------|----------------------|-------------------------|-------------------------------------|----------|
-| Windows 32-bit  | VCL | Mormot 3.40.0      | 15281                | 284.9                   | 1.029                               | Default driver |
-| Windows 32-bit  | VCL | Mormot 3.7.2       | 15009 (-272)         | 284.7 (-  0.200)        | 1.100 (+0.071 slower)            | 200 KB memory gain but 71 msec slower and lacks latest SQL features |
-| Windows 32-bit  | VCL | DBExpress 3.8.10.2 | 15132 (-149)         | 285.0 (+  0.100)        | 1.912 (+0.883 slower)           | significantly slower |
-| Windows 32-bit  | VCL | FireDAC 3.42.0     | 15718 (+437)         | 403.1 (+118.200)        | 1.728 (+0.699 slower) | memory is increased significantly, slow start |
-| Windows 64-bit  | VCL | DBExpress ?        | | | | |
-| Windows 64-bit  | VCL | FireDAC ?          | | | | |
-| Windows 64-bit  | FMX | DBExpress ?        | | | | |
-| Windows 64-bit  | FMX | FireDAC ?          | | | | |
-| Windows 64-bit  | FMX | DBExpress ?        | | | | |
-| Windows 64-bit  | FMX | FireDAC ?          | | | | |
+| Target Platform | Lib | Database Driver    | EXE Size (KB)  | UPX | Memory  (MB)   | Load Time (sec) | Commment             |
+|-----------------|-----|--------------------|----------------|-----|----------------|-----------------|----------------------|
+| Windows 32-bit  | VCL | Mormot 3.40.0      | 15281          | Yes | 284.9          | 1.029           | version ≤ 3.225      |
+| Windows 32-bit  | VCL | Mormot 3.7.2       | 15009 (-  272) | Yes | 284.7 (-  0.2) | 1.100 (+.071)   |                      |
+| Windows 32-bit  | VCL | DBExpress 3.8.10.2 | 15132 (-  149) | Yes | 285.0 (+  0.1) | 1.912 (+.883)   |                      |
+| Windows 32-bit  | VCL | FireDAC 3.42.0     | 15718 (+  437) | Yes | 403.1 (+118.2) | 1.728 (+.699)   |                      |
+| Windows 32-bit  | VCL | Mormot 3.40.0      | 45699 (+30418) | No  | 240.7 (- 44.2) | 1.024 (-.005)   | version ≥ 3.226      |
+| Windows 32-bit  | VCL | Mormot 3.7.2       | 45699 (+30418) | No  | 240.5 (- 44.4) | 1.045 (+.016)   |                      |
+| Windows 32-bit  | VCL | DBExpress 3.8.10.2 | 45867 (+30586) | No  | 240.4 (- 44.5) | 1.949 (+.929)   |                      |
+| Windows 32-bit  | VCL | FireDAC 3.42.0     | 46990 (+31709) | No  | 357.1 (+ 72.2) | 1.733 (+.605)   |                      |
+| Windows 64-bit  | VCL | DBExpress ?        | 66595 (+51314) | No  | n/a            | n/a             | runtime error        |
+| Windows 64-bit  | VCL | FireDAC ?          | 68514 (+53233) | No  | n/a            | n/a             | runtime error        |
+| Windows 32-bit  | FMX | FireDAC 3.31.1     | 20287 (+ 5006) | No  | 232.4 (- 52.5) | 0.680 (-.349)   | loads 1000 records   |
+| Windows 64-bit  | FMX | FireDAC 3.31.1     | 30592 (+15311) | No  | 318.9 (+ 34.0) | 0.560 (-.469)   | loads 1000 records   |
 
-| Windows 32-bit - VCL - Mormot 3.40.0 |
-|--------------------------------------|
-| Run 01 - 1.06 sec |
-| Run 02 - 1.09 sec |
-| Run 03 - 1.03 sec |
-| Run 04 - 1.02 sec |
-| Run 05 - 1.02 sec |
-| Run 06 - 1.00 sec |
-| Run 07 - 1.03 sec |
-| Run 08 - 1.02 sec |
-| Run 09 - 1.00 sec |
-| Run 10 - 1.02 sec |
+## Observations
+* The fastest driver is Mormot 3.40.2 in VCL 32-bit without UPX compression
+* UPX compressed executables are 3 times smaller as disk size but occupy 20% more memory
+* FireDAC significantly increases the memory footprint
+* DBExpress is alsmost twice slower compared to Mormot
+* UPX compression does not affect load time
+* Although FireDAC with FMX is faster it only loads 1000 records and slows down on scoll and grouping
 
-| Windows 32-bit - VCL - Mormot 3.7.2 |
-|------------------------------------|
-| Run 01 - 1.13 sec |
-| Run 02 - 1.11 sec |
-| Run 03 - 1.11 sec |
-| Run 04 - 1.11 sec |
-| Run 05 - 1.08 sec |
-| Run 06 - 1.09 sec |
-| Run 07 - 1.09 sec |
-| Run 08 - 1.11 sec |
-| Run 09 - 1.08 sec |
-| Run 10 - 1.09 sec |
+## Status Quo
+Upto version 3.225 (included) we have been releasing in RELASE mode, VCL, with Mormot 3.40.0 and UPX compression.
 
-| Windows 32-bit - VCL - DBExpress 3.8.10.2 |
-|------------------------------------|
-| Run 01 - 1.94 sec |
-| Run 02 - 1.89 sec |
-| Run 03 - 1.86 sec |
-| Run 04 - 1.89 sec |
-| Run 05 - 1.94 sec |
-| Run 06 - 1.88 sec |
-| Run 07 - 1.97 sec |
-| Run 08 - 1.89 sec |
-| Run 09 - 1.91 sec |
-| Run 10 - 1.95 sec |
-
-| Windows 32-bit - VCL - FireDAC 3.42.0 |
-|---------------------------------------|
-| Run 01 - 1.72 sec |
-| Run 02 - 1.72 sec |
-| Run 03 - 1.74 sec |
-| Run 04 - 1.72 sec |
-| Run 05 - 1.72 sec |
-| Run 06 - 1.73 sec |
-| Run 07 - 1.72 sec |
-| Run 08 - 1.72 sec |
-| Run 09 - 1.74 sec |
-| Run 10 - 1.75 sec |
+## Decission
+ From version 3.226 onwards we will be releasing without UPX compression for 20% smaller memory footprint and double digits load time in milliseconds.
