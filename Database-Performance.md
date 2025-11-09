@@ -8,8 +8,8 @@ The application was run 10 in Release mode without debug symbols with UPX compre
 | Target Platform | Lib | Database Driver    | Executable Size (KB) | Memory Footprint (MB)  | AvgTime to Load All Cards (seconds) | Commment |
 |-----------------|-----|--------------------|----------------------|------------------------|-------------------------------------|----------|
 | Windows 32-bit  | VCL | Mormot 3.40.0      | 15281                | 284.9                  | 1.029                               | Default driver |
-| Windows 32-bit  | VCL | Mormot 3.7.2       | 15009 (-272)         | 284.7 (-0.200)         |                                     |          |
-| Windows 32-bit  | VCL | DBExpress 3.8.10.2 |                      |                        |                                     |          |
+| Windows 32-bit  | VCL | Mormot 3.7.2       | 15009 (-272)         | 284.7 (-0.200)         | 1.100 (-71 milleseconds)            | 200 KB memory gain but 71 msec slower and lacks latest SQL features |
+| Windows 32-bit  | VCL | DBExpress 3.8.10.2 | 15132 (-149)         |                        |                                     |          |
 | Windows 32-bit  | VCL | FireDAC 3.42.0     | | | | |
 | Windows 64-bit  | VCL | DBExpress ?        | | | | |
 | Windows 64-bit  | VCL | FireDAC ?          | | | | |
@@ -34,6 +34,19 @@ The application was run 10 in Release mode without debug symbols with UPX compre
 | Windows 32-bit - VCL - Mormot 3.7.2 |
 |------------------------------------|
 | Run 01 - 1.13 sec |
+| Run 02 - 1.11 sec |
+| Run 03 - 1.11 sec |
+| Run 04 - 1.11 sec |
+| Run 05 - 1.08 sec |
+| Run 06 - 1.09 sec |
+| Run 07 - 1.09 sec |
+| Run 08 - 1.11 sec |
+| Run 09 - 1.08 sec |
+| Run 10 - 1.09 sec |
+
+| Windows 32-bit - VCL - DBExpress 3.8.10.2 |
+|------------------------------------|
+| Run 01 - 1. sec |
 | Run 02 - 1. sec |
 | Run 03 - 1. sec |
 | Run 04 - 1. sec |
