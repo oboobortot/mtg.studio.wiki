@@ -51,7 +51,6 @@
     * [Combos from Collection](Combos-from-Collection)
     * [Card Quantities](Card-Quantities)
 * Tools Menu
-    * [Validate Card Art](Validate-Card-Art)
     * [Options](Options)
 * Help Menu
     * [Register](Register)
