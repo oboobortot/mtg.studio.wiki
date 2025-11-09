@@ -23,12 +23,13 @@ The application was run 10 in Release mode without debug symbols with UPX compre
 | Windows 64-bit  | FMX | FireDAC 3.31.1     | 30592 (+15311) | No  | 318.9 (+ 34.0) | 0.560 (-.469)   | loads 1000 records   |
 
 ## Observations
-* The fastest driver is Mormot 3.40.2 in VCL 32-bit without UPX compression
-* UPX compressed executables are 3 times smaller as disk size but occupy 20% more memory
-* FireDAC significantly increases the memory footprint
-* DBExpress is alsmost twice slower compared to Mormot
-* UPX compression does not affect load time
-* Although FireDAC with FMX is faster it only loads 1000 records and slows down on scoll and grouping
+* The fastest driver is Mormot 3.40.2 in VCL 32-bit without UPX compression.
+* UPX compressed executables are 3 times smaller as disk size but occupy 20% more memory.
+* FireDAC significantly increases the memory footprint.
+* DBExpress is alsmost twice slower compared to Mormot.
+* UPX compression does not affect load time.
+* Although FireDAC with FMX is faster it only loads 1000 records and slows down on scoll and grouping.
+* Using the card with WAL (Write-Ahead Logging) does not affect the loading speed.
 
 ## Status Quo
 Upto version 3.225 (included) we have been releasing in RELASE mode, VCL, with Mormot 3.40.0 and UPX compression.
