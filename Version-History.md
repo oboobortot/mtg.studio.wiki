@@ -5,6 +5,7 @@
 * MTG Studio will not be UPX compressed any more which would lead smaller memory footprint, slightly faster load time, bigger executable file on disk, less oftten being reported false positevely by malware and anti-virus sscanners. [Details](https://github.com/gaddlord/mtg.studio/wiki/Database-Performance).
 * Update.exe will download the new installation of a new version in AppData\MTG Studio folder instead of Windows Temp folder since Malware and Anti-virus software report it false positevely.
 * Added Cards | Lock Collection menu which allows to put your collection in read-only mode to prevent accidental changes.
+* Added back "Last Card Id" property to the crash reports for easier troubleshooting.
 
 **Fixed bugs:**
 
