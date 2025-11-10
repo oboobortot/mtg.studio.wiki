@@ -6,6 +6,8 @@
 * Update.exe will download the new installation of a new version in AppData\MTG Studio folder instead of Windows Temp folder since Malware and Anti-virus software report it false positevely.
 * Added Cards | Lock Collection menu which allows to put your collection in read-only mode to prevent accidental changes.
 * Added back "Last Card Id" property to the crash reports for easier troubleshooting.
+* Selecting View | Show Columns shows the list of columns (not baands) by deafult to avoid extra click.
+* Added Tools | Options | Grids | Incremental Search setting to control if the incremental search in the grids should be performed with "Starts with" or "Contains within" mode.
 
 **Fixed bugs:**
 
