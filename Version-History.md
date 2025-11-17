@@ -3,6 +3,11 @@
 **Changes in application:**
 * Added: Pressing Esc closes the Options form.
 * Added feature in Tools | Options | Grid to select the behavior of the Enter button in decks and collection grids weather it should go to next column or next row.
+* Added Proof card condition to cards in collection.
+
+**Changes in database:**
+* Added Mountain Mage links to the Artist profiles
+* Added 6000+ artist details such as emails, addresses, social media links.
 
 **Fixed bugs:**
 * Fixed searching for non-existing set in the Edition filter row of the card pool to raise an error. [Issue 885](https://github.com/gaddlord/mtg.studio/issues/815)
