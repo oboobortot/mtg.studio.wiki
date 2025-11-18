@@ -14,5 +14,7 @@
 * Fixed searching for non-existing set in the Edition filter row of the card pool to raise an error. [Issue 885](https://github.com/gaddlord/mtg.studio/issues/815)
 * When Cards | Lock Collection is used the grid should not be editable with the mouse clicks over Qty spin edits.
 * Resolved an access violation error when quickly increasing quantities in collection and switching rows.
+* Fixed expanding of combos in rules.
+* Fixed the selected card in card pool to show always as bold in the list of combo cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
