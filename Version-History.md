@@ -4,6 +4,7 @@
 * Added: Pressing Esc closes the Options form.
 * Added feature in Tools | Options | Grid to select the behavior of the Enter button in decks and collection grids weather it should go to next column or next row.
 * Added Proof card condition to cards in collection.
+* Abilities tab on the left is hidden from UI.
 
 **Changes in database:**
 * Added Mountain Mage links to the Artist profiles
