@@ -5,6 +5,7 @@
 * Added feature in Tools | Options | Grid to select the behavior of the Enter button in decks and collection grids weather it should go to next column or next row.
 * Added Proof card condition to cards in collection.
 * Abilities tab on the left is hidden from UI.
+* Added ability to switch tooltips on/off from Tools | Options | Interface dialog. [Issue 229](https://github.com/gaddlord/mtg.studio/issues/299)
 
 **Changes in database:**
 * Added Mountain Mage links to the Artist profiles
