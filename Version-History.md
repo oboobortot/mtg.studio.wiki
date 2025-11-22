@@ -6,6 +6,7 @@
 * Added Proof card condition to cards in collection.
 * Abilities tab on the left is hidden from UI.
 * Added ability to switch tooltips on/off from Tools | Options | Interface dialog. [Issue 229](https://github.com/gaddlord/mtg.studio/issues/299)
+* Reduced executable size by 100KB by using Randy Gallegos's authorized artwork in the About dialog.
 
 **Changes in database:**
 * Added Mountain Mage links to the Artist profiles
