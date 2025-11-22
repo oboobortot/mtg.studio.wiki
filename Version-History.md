@@ -8,6 +8,7 @@
 * Added ability to switch tooltips on/off from Tools | Options | Interface dialog. [Issue 229](https://github.com/gaddlord/mtg.studio/issues/299)
 * Reduced executable size by 100KB by using Randy Gallegos's authorized artwork in the About dialog.
 * Reports | Deck Registration Sheet report now shows "Mountain" instead of "Mountain (2) [Showcase JP Foil]" since this is the right way to report a deck. [Issue 342](https://github.com/gaddlord/mtg.studio/issues/342)
+* Reports | Missing Set Cards sorts the cards by card name now instead of collector number.
 
 **Changes in database:**
 * Added Mountain Mage links to the Artist profiles
