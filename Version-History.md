@@ -22,5 +22,6 @@
 * Fixed the selected card in card pool to show always as bold in the list of combo cards.
 * Fixed About dialog's details to show the correct version instead of "version.dll". Now it shows 3.226.
 * Fixed a small rare bug when the Country is not selected in Reports | Deck Registration Sheet.
+* Fixed some settings not being save during restarts.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
