@@ -13,6 +13,7 @@
 * Splash screen image has changed.
 * Reports | Deck Registration Sheet report now shows "Mountain" instead of "Mountain (2) [Showcase JP Foil]" since this is the right way to report a deck. [Issue 342](https://github.com/gaddlord/mtg.studio/issues/342)
 * Reports | Missing Set Cards sorts the cards by card name now instead of collector number.
+* Deck Registration settings are saved now in mtrgstudio.conf file instead of separate DeckRegistrationSheet.desk file.
 
 **Changes in database:**
 * Added Mountain Mage links to the Artist profiles
