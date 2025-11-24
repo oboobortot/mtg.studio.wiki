@@ -1,6 +1,9 @@
 # Version 3.227 (under development)
 
 **Changes in application:**
+* Added new template for Deck Registration Sheet. [Issue 342](https://github.com/gaddlord/mtg.studio/issues/342)
+* Cards in the Deck Registration Sheets are shown without variation suffix. [Issue 342](https://github.com/gaddlord/mtg.studio/issues/342)
+* Cards in the Deck Registration Sheet are sorted non-lands in alphabetical order and than lands. [Issue 342](https://github.com/gaddlord/mtg.studio/issues/342)
 * Added: Pressing Esc closes the Options form.
 * Added feature in Tools | Options | Grid to select the behavior of the Enter button in decks and collection grids weather it should go to next column or next row.
 * Added Proof card condition to cards in collection.
