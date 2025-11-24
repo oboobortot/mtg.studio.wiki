@@ -27,5 +27,6 @@
 * Fixed About dialog's details to show the correct version instead of "version.dll". Now it shows 3.226.
 * Fixed a small rare bug when the Country is not selected in Reports | Deck Registration Sheet.
 * Fixed some settings not being save during restarts.
+* Fixed country flags to be displayed in the Deck Registration Sheet.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
