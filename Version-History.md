@@ -30,5 +30,4 @@
 * Fixed some settings not being saved during restarts.
 * Fixed country flags to be displayed in the Deck Registration Sheet.
 
-
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
