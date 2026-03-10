@@ -5,5 +5,7 @@
 
 **Changes in database:**
 * Added Final Fantasy Scene Box cards.
+* Added Marvel Spider Man's Art Series cards.
+* Added Wizards Play Network 2026 cards.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
