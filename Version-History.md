@@ -9,5 +9,6 @@
 * Added Wizards Play Network 2026 cards.
 * Added Year of the Horse 2026 cards.
 * Added Avatar: the Last Airbender Art Series cards.
+* Added Avatar: The Last Airbender Eternal tokens.
 
 For any previous changes check: [Previous Versions](https://github.com/gaddlord/mtg.studio/wiki/Previous-Versions)
