@@ -4,6 +4,7 @@
 * Added File | Print Proxies feature allowing printing proxies of the cards.
 
 **Changes in database:**
+* Added Lorwyn Eclipsed cards and tokens.
 * Added Final Fantasy Scene Box cards.
 * Added Marvel Spider Man's Art Series cards.
 * Added Wizards Play Network 2026 cards.
