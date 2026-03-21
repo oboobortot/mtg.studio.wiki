@@ -22,7 +22,7 @@ TMT - Teenage Mutant Ninja Turtles (2026-03-06)
 
 TMC - Teenage Mutant Ninja Turtles Eternal (2026-03-06)
  - Borderless Pixel Cards
- - Borderless Pizza Bundle Pormo Cards
+ - Borderless Pizza Bundle Promo Cards
  - Front Cards
  - Tokens
  - Turtle Team-Up Deck Cards
