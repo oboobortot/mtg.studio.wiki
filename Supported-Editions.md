@@ -1,11 +1,87 @@
 # Currently we support:
 
+TMT - Teenage Mutant Ninja Turtles (2026-03-06)
+ - Borderless Scene Cards
+ - Borderless Silhouette Cards
+ - Default Frame Basic Lands
+ - Eternal
+ - Eternal Token
+ - Extended Art Cards
+ - Front Cards
+ - Full Art Pizza Basic Lands
+ - Full Art Rooftop Basic Lands
+ - Headliner Cards
+ - Japan Showcase Cards
+ - Japan Showcase Fracture Foil Cards
+ - Promo Cards
+ - Sewer Frame Cards
+ - Source Material
+ - Surge Foil Full Art Pizza Basic Lands
+ - Surge Foil Full Art Rooftop Basic Lands
+ - Token
+
+TMC - Teenage Mutant Ninja Turtles Eternal (2026-03-06)
+ - Borderless Pixel Cards
+ - Borderless Pizza Bundle Pormo Cards
+ - Front Cards
+ - Tokens
+ - Turtle Team-Up Deck Cards
+
+PL26 - Year of the Horse (2026-02-17)
+
+ECL - Lorwyn Eclipsed (2026-01-23)
+ - Alchemy
+ - Borderless Cards
+ - Extended Art Cards
+ - Fracture Foil Cards
+ - Full Art Basic Lands
+ - Headliner
+ - Japanese Showcase Cards
+ - Planeswalker Stamped Promo Cards
+ - Promos
+ - Reversible Shocklands
+ - Showcase Cards
+ - Tokens
+
+ECC - Lorwyn Eclipsed Commander (2026-01-23)
+ - Extended Art Cards
+ - Tokens
+
+TLA - Avatar: The Last Airbender (2025-11-21)
+ - Art Series
+ - Borderless Battle Pose Cards
+ - Borderless Double-Faced Sagas
+ - Borderless Field Notes
+ - Borderless Neon Ink Battle Pose Cards
+ - Borderless Raised Foil Avatar Aang
+ - Borderless Scene Cards: Book 1
+ - Borderless Scene Cards: Book 2
+ - Borderless Scene Cards: Book 3
+ - Bundle Promo
+ - Buy-A-Box Promo
+ - Datestamped Promos
+ - Elemental Frame Cards
+ - Eternal Art Series
+ - Extended Art Cards
+ - Full-Art Avatar's Journey Lands
+ - Full-art Appa Lands
+ - Jumpstart Front Cards
+ - Tokens
+
+TLE - Avatar: The Last Airbender Eternal (2025-11-21)
+ - Beginner Box Front Cards
+ - Commander Bundle Cards
+ - Tokens
+ - Tutorial Cards
+
 MAR - Marvel Universe (2025-09-26)
  - Marvel Legends Series Inserts
+ - Marvel Super Heroes Source Material
  - Through the Omenpaths Bonus Sheet
 
 SPM - Marvel's Spider-Man (2025-09-26)
  - Alternate Art Borderless Cards
+ - Art Series
  - Borderless Classic Comic Cards
  - Borderless Panel Cards
  - Borderless Scene Cards
@@ -23,6 +99,9 @@ SPM - Marvel's Spider-Man (2025-09-26)
 AA3 - Arena Anthology 3 (2025-09-23)
 
 AA4 - Arena Anthology 4 (2025-09-23)
+
+OM1 - Through the Omenpaths (2025-09-23)
+ - Card Variations
 
 PH23 - 2023 Heroes of the Realm (2025-08-24)
 
@@ -55,6 +134,8 @@ EOC - Edge of Eternities Commander (2025-08-01)
  - Extended Art
  - Tokens
 
+PBIG - The Big Score Promos (2025-08-01)
+
 FIC - Final Fantasy Commander (2025-06-23)
  - Borderless Commanders
  - Borderless Sagas
@@ -77,13 +158,15 @@ FIN - Final Fantasy (2025-06-13) (MTGO Support)
  - Alternate Art Cids
  - Alternative Art Towns
  - Art Series
+ - Asia WPN Promo Tokens
  - Borderless Alternative Arts
  - Chocobo Track Bundle Foils
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Neon Ink & Serialized Chocobo
  - Promos
  - Regional Promos
+ - Scene Box
  - Standard Showdown
  - Starter Kit
  - Surce Foil Borderless Alternate Art
@@ -102,7 +185,7 @@ TDM - Tarkir: Dragonstorm (2025-04-11) (MTGO Support)
  - Alternate Art
  - Borderless Alternative Art Cards
  - Borderless Clan Showcases
- - Datestamped Promo
+ - Datestamped Promos
  - Draconic Showcases
  - Dragon's Eye Lands
  - Ghostfire Showcases
@@ -122,7 +205,7 @@ DFT - Aetherdrift (2025-02-14) (MTGO Support)
  - Art Series
  - Borderless Cards
  - Borderless First Place Foils
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Finish Line Bundle
  - First Place Foils
@@ -140,6 +223,10 @@ DRC - Aetherdrift Commander (2025-02-14)
  - Extended Art
  - Tokens
 
+PL25 - Year of the Snake (2025-02-14)
+
+PJSC - Japan Standard Cup (2025-02-09)
+
 INR - Innistrad Remastered (2025-01-24) (MTGO Support)
  - Art Series
  - Borderless Cards
@@ -150,6 +237,10 @@ INR - Innistrad Remastered (2025-01-24) (MTGO Support)
  - Showcase Cards
  - Tokens
 
+PSPL - Spotlight Series (2025-01-03)
+ - 2025 Spotlight Promos
+ - 2026 Spotlight Promos
+
 PIO - Pioneer Masters (2024-12-10)
  - Bonus Sheet
 
@@ -158,7 +249,7 @@ FDN - Foundations (2024-11-15) (MTGO Support)
  - Beginner Box
  - Borderless Cards
  - Commander
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Fracture Foils
  - Front Cards
@@ -176,7 +267,7 @@ DSK - Duskmourn: House of Horror (2024-09-27) (MTGO Support)
  - Alchemy Cards
  - Art Series
  - Borderless Cards
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Double Exposures Cards
  - Extended Art
  - Fracture Foil Cards
@@ -202,7 +293,7 @@ BLB - Bloomburrow (2024-08-02) (MTGO Support)
  - Alchemy Cards
  - Art Series
  - Borderless Cards
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Deck Lands
  - Extended Art
  - Planeswalker Stamped Promo Cards
@@ -219,6 +310,8 @@ BLC - Bloomburrow Commander (2024-08-02)
  - Promos
  - Raised Foils
  - Tokens
+
+PCBB - Cowboy Bebop (2024-08-02)
 
 ACR - Assassin's Creed (2024-07-05) (MTGO Support)
  - Art Series
@@ -238,7 +331,7 @@ MH3 - Modern Horizons 3 (2024-06-14)
  - '97 Classic Prints
  - Art Series
  - Borderless Cards
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Etched Foil
  - Extended Art
  - Promos
@@ -258,7 +351,7 @@ OTJ - Outlaws of Thunder Junction (2024-04-19) (MTGO Support)
  - Alchemy Cards
  - Art Series
  - Borderless Cards
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Other Cards
  - Planeswalker Stamped Promo Cards
@@ -289,6 +382,13 @@ PIP - Fallout (2024-03-08)
  - Surge Foils
  - Tokens
 
+PUNK - Black Lotus Unknown Planechase (2024-02-24)
+ - Lounge Amsterdam 2024
+ - Lounge Chicago 2024
+ - Lounge Chicago 2025
+ - Lounge Vegas 2024
+ - Other Cards
+
 CLU - Ravnica: Clue Edition (2024-02-23) (MTGO Support)
  - Front Cards
  - Other Cards
@@ -299,7 +399,7 @@ MKM - Murders at Karlov Manor (2024-02-09) (MTGO Support)
  - Alchemy Cards
  - Art Series
  - Borderless Cards
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Dossier Showcases
  - Extended Art
  - Invisible Ink Showcases
@@ -316,6 +416,8 @@ MKC - Murders at Karlov Manor Commander (2024-02-09)
  - Extended Art
  - Tokens
 
+PL24 - Year of the Dragon (2024-02-08)
+
 RVR - Ravnica Remastered (2024-01-12)
  - Borderless Anime Cards
  - Borderless Cards
@@ -329,7 +431,7 @@ LCI - The Lost Caverns of Ixalan (2023-11-17) (MTGO Support)
  - Art Series
  - Borderless Cards
  - Bundle Basics
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Neon Ink
  - Planeswalker Stamped Promo Cards
@@ -343,6 +445,7 @@ LCC - The Lost Caverns of Ixalan Commander (2023-11-17) (MTGO Support)
 
 REX - Jurassic World Collection (2023-11-17) (MTGO Support)
  - Embossed Foil
+ - Reversivle Lands
  - Tokens
 
 SPG - Special Guests (2023-11-17)
@@ -362,7 +465,7 @@ WOE - Wilds of Eldraine (2023-09-08)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Japanese Promo Tokens
  - Jumpstart Cards
@@ -401,7 +504,7 @@ LTR - The Lord of the Rings: Tales of Middle-earth (2023-06-23) (MTGO Support)
  - Alternate Art Borderless Cards
  - Art Series
  - Buy a Box
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Front Cards
  - Jumpstart Cards
@@ -442,7 +545,7 @@ MOM - March of the Machine (2023-04-21) (MTGO Support)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Jumpstart Cards
  - Planeswalker Stamped Promo Cards
@@ -482,6 +585,21 @@ SLP - Secret Lair Showdown (2023-02-17)
  - 2024-11
  - 2025-01
 
+UNK - Unknown Event (2023-02-15)
+ - GenCon 2023
+ - GenCon 2024
+ - GenCon 2025
+ - MagicCon Amsterdam 2024
+ - MagicCon Atlanta 2025
+ - MagicCon Barcelona 2023
+ - MagicCon Chicago 2024
+ - MagicCon Chicago 2025
+ - MagicCon Mineappolis 2023
+ - MagicCon Philadelphia 2023
+ - MagicCon Vegas 2023
+ - MagicCon Vegas 2024
+ - MagicCon Vegas 2025
+
 ONE - Phyrexia: All Will Be One (2023-02-10) (MTGO Support)
  - Alchemy Cards
  - Alternate Art Borderless Cards
@@ -489,7 +607,7 @@ ONE - Phyrexia: All Will Be One (2023-02-10) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Compleat Foils
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Jumpstart Cards
  - Jumpstart Front Cards
@@ -537,7 +655,7 @@ BRO - The Brothers' War (2022-11-18) (MTGO Support)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Jumpstart Cards
  - Jumpstart Front Cards
@@ -586,7 +704,7 @@ DMU - Dominaria United (2022-09-09) (MTGO Support)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Japanese Promo Tokens
  - Jumpstart Cards
@@ -637,11 +755,12 @@ CLB - Commander Legends: Battle for Baldur's Gate (2022-06-10) (MTGO Support)
  - Borderless Planeswalkers
  - Buy a Box
  - Commander Decks
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Etched Foil-Only
  - Extended Art
  - Minigames
  - Other Cards
+ - Oversized Cards
  - Promos
  - Showcase Cards
  - Tokens
@@ -655,7 +774,7 @@ SNC - Streets of New Capenna (2022-04-29)
  - Borderless Planeswalkers
  - Boxtoppers
  - Buy a Box
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Etched Foil-Only
  - Extended Art
  - Gilded Foil Cards
@@ -678,6 +797,8 @@ NCC - Streets of New Capenna Commander (2022-04-29) (MTGO Support)
 
 GDY - Game Day Promos (2022-04-08)
 
+Q07 - Challenger Decks 2022 (2022-04-01)
+
 YNEO - Alchemy: Kamigawa (2022-03-17)
 
 PL22 - Year of the Tiger (2022-02-25)
@@ -688,7 +809,7 @@ NEO - Kamigawa: Neon Dynasty (2022-02-18) (MTGO Support)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Etched Foil-Only
  - Extended Art
  - Minigames
@@ -774,9 +895,10 @@ AFR - Adventures in the Forgotten Realms (2021-07-23) (MTGO Support)
  - Art Series
  - Borderless Planeswalkers
  - Buy a Box
- - Datestamped Promo Cards
+ - Datestamped Promos
  - Extended Art
  - Minigames
+ - Oversized Cards
  - Planeswalker Stamped Promo Cards
  - Promos
  - Showcase Cards
@@ -1263,7 +1385,7 @@ MH1 - Modern Horizons (2019-07-14) (MTGO Support)
  - Tokens
 
 M20 - Core Set 2020 (2019-07-12) (MTGO Support)
- - Card Variation
+ - Card Variations
  - M20 Promo Packs
  - Promos
  - Tokens
@@ -1290,12 +1412,13 @@ RNA - Ravnica Allegiance (2019-01-25) (MTGO Support)
 RMED - Ravnica Allegiance Mythic Edition (2019-01-24)
  - Tokens
 
-PF20 - MagicFest (2019-01-01)
+PF26 - MagicFest (2019-01-01)
  - 2019
  - 2020
  - 2023
  - 2024
  - 2025
+ - 2026
 
 UMA - Ultimate Masters (2018-12-07) (MTGO Support)
  - Tokens
@@ -1436,7 +1559,7 @@ MM3 - Modern Masters 2017 Edition (2017-03-17) (MTGO Support)
  - Tokens
 
 AER - Aether Revolt (2017-01-20) (MTGO Support)
- - Card Variation
+ - Card Variations
  - Promos
  - Tokens
 
@@ -1454,7 +1577,7 @@ MPS - Kaladesh Inventions (2016-10-01) (MTGO Support)
  - Aether Revolt Inventions
 
 KLD - Kaladesh (2016-09-30) (MTGO Support)
- - Card Variation
+ - Card Variations
  - Promos
  - Tokens
 
@@ -1476,7 +1599,7 @@ EMA - Eternal Masters (2016-06-10) (MTGO Support)
  - Tokens
 
 SOI - Shadows over Innistrad (2016-04-08) (MTGO Support)
- - Card Variation
+ - Card Variations
  - Promos
  - Tokens
 
@@ -1486,7 +1609,7 @@ DDQ - Blessed VS Cursed (2016-02-26)
  - Tokens
 
 OGW - Oath of the Gatewatch (2016-01-22) (MTGO Support)
- - Card Variation
+ - Card Variations
  - Promos
  - Tokens
 
@@ -1837,6 +1960,7 @@ PW23 - Wizards Play Network (2008-01-01)
  - Promos 2023
  - Promos 2024
  - Promos 2025
+ - Promos 2026
 
 DD1 - Elves VS Goblins (2007-11-16) (MTGO Support)
  - Tokens
@@ -2075,6 +2199,7 @@ OVNT - Vintage Championship (2003-01-01)
  - 2020
  - 2021
  - 2022
+ - 2023
 
 PJJT - Japan Junior Tournament (2003-01-01)
  - 2003
