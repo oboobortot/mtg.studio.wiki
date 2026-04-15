@@ -1,4 +1,4 @@
-Version 3.228 (December 3, 2025)
+# Version 3.228 (December 3, 2025)
 
 **Changes in application:**
 * Added File | Print Proxies feature allowing printing proxies of the cards.
