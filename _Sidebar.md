@@ -1,5 +1,4 @@
 * [👋 Welcome to MTG Studio](Home)
-* [😍 Download](Download)
 * [🖥️ Screenshots](Screenshots)
 * [🎬 Tutorials](Tutorials)
 * [🛣️ Roadmap](Roadmap)
