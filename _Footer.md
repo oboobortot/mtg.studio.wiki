@@ -1,1 +1,1 @@
-© 2003 - 2026 PalmROOT, Inc. All rights reserved.
+© 2003 - 2026. All rights reserved.
