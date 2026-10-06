@@ -1,4 +1,4 @@
-# Version 3.231 (October 6, 2027)
+# Version 3.231 (October 7, 2026)
 
 **Changes in application:**
 * Added six formats to deck legality checks and reports: Oathbreaker, Historic, Alchemy, Explorer, Timeless and Historic Brawl.
