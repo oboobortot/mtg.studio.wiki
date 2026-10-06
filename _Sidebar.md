@@ -1,6 +1,5 @@
 * [👋 Welcome to MTG Studio](Home)
 * [🎬 Tutorials](Tutorials)
-* [🛣️ Roadmap](Roadmap)
 * [✨ Version History](Version-History)
 * [Previous Versions](Previous-Versions)
 * [❓ FAQ](FAQ)
