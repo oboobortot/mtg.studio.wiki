@@ -37,7 +37,7 @@ Rules panel contains card rules, flavor text, card notes and explanations on how
 
 * **Card Pool**
 
-Card Pool contains the full list of call cards ever published. Read the full list of [[Supported Editions]].
+Card Pool contains the full list of call cards ever published.
 
 [Card Pool in details](Card-Pool)
 

@@ -45,7 +45,7 @@ Legality - shows whether the card is legal Standard, Modern, Extended, Legacy an
 |}
 
 == Edition ==
-Edition/set abbreviation. Each edition has a one to three letters/digits abbreviation. All abbreviations are listed at [[Supported Editions]].
+Edition/set abbreviation. Each edition has a one to three letters/digits abbreviation.
 
 == Edition Name ==
 The full edition/set name in which the card was printed.
