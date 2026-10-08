@@ -3,7 +3,6 @@
 * [Previous Versions](Previous-Versions)
 * [❓ FAQ](FAQ)
 * [📁 Directory Structure](Directory-Structure)
-* [Unlock](Unlock)
 * [Shortcuts](Shortcuts)
 * [🤖 Command Line Usage](Command-Line-Usage)
 * [Magic Software](Magic-Software)
