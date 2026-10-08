@@ -2,7 +2,6 @@
 * [✨ Version History](Version-History)
 * [Previous Versions](Previous-Versions)
 * [❓ FAQ](FAQ)
-* [❤️ Community Page](https://www.facebook.com/mtg.mtgstudio)
 * [📁 Directory Structure](Directory-Structure)
 * [Unlock](Unlock)
 * [Shortcuts](Shortcuts)
