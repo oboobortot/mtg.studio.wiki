@@ -5,9 +5,9 @@ MTG Studio is Magic: the Gathering deck editor and collection builder with integ
 | ![timmy](https://github.com/user-attachments/assets/226eb162-56e1-413e-b139-516ff946394a) | ![johnny](https://github.com/user-attachments/assets/8c5026e3-90f2-4d4b-8af2-9978c6217712) | ![spike](https://github.com/user-attachments/assets/850d9a9f-c190-462d-9443-243015e5aba8) |
 |---|---|---|
 
-Latest version: 3.224 (October, 2025)
+Latest version: 3.232 (October, 2026)
 
-[![Download a fully functional free application](https://github.com/user-attachments/assets/0064086b-b424-486d-83bc-1a401d5a01a8)](https://s3.amazonaws.com/mtg.studio/stable/MTG_Studio_3.224.exe)
+[![Download a fully functional free application](https://github.com/user-attachments/assets/0064086b-b424-486d-83bc-1a401d5a01a8)](https://s3.amazonaws.com/mtg.studio/stable/MTG_Studio_3.232.exe)
 
 ## Collect
 * MTG Studio has most complete Magic database in the world currently having 99 100 cards organized in 500+ sets ever released.
