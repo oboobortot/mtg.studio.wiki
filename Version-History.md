@@ -5,10 +5,15 @@
 * Added a health check when your collection opens, with an automatic backup and an offer to restore it if the collection file is damaged.
 * Added Price, Price Low and Price High columns to the CSV collection export.
 * Added set symbols for The Big Score Promos and MagicFest 2026.
+* Added set symbols for Reality Fracture, Reality Fracture Commander, The Zeta Set, The Hobbit, The Hobbit Eternal, Marvel's Spider-Man Eternal and Foundations Commander, and for Secrets of Strixhaven and Marvel Super Heroes.
+* Fixed the "Record index out of range" error that appeared once the card database grew past 116,000 cards.
 * Rebuilt the deck statistics charts (colors, rarity, card types, mana curve, mana production and power analyzer) on a new charting engine.
 
 **Changes in database:**
 * Added Secrets of Strixhaven, Secrets of Strixhaven Commander, Secrets of Strixhaven Mystical Archive, Marvel Super Heroes and Marvel Super Heroes Commander (about 2,700 new cards).
+* Added Reality Fracture, Reality Fracture Commander, The Zeta Set, The Hobbit, The Hobbit Eternal, Marvel's Spider-Man Eternal, Foundations Commander and Modern Horizons 2 Timeshifts (about 1,900 new cards).
+* Added the release notes, cycles, similar cards and trivia for the new sets, and profile links for new and recent artists.
+* Reality Fracture and The Hobbit are now legal in Standard, Pioneer and Modern, and the banned and restricted lists match the current official ones.
 * Added the official banned and restricted lists for the six new formats, plus the sets legal in each.
 * Fixed the Pauper banned list being ignored, so cards like Cranial Plating, Frantic Search and Grapeshot no longer show as Pauper legal.
 * Fixed Art Series cards and tokens showing as legal in constructed formats, and about 1,580 Art Series cards with doubled names such as "Chillerpillar/Chillerpillar".
