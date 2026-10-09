@@ -1,6 +1,5 @@
 * [👋 Welcome to MTG Studio](Home)
 * [✨ Version History](Version-History)
-* [Previous Versions](Previous-Versions)
 * [❓ FAQ](FAQ)
 * [📁 Directory Structure](Directory-Structure)
 * [Shortcuts](Shortcuts)
