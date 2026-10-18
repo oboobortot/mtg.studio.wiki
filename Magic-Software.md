@@ -4,12 +4,14 @@ For years I have been collecting concurrent to MTG Studio magic software and I a
 Here is an unordered list of what I have found so far.
 
 # 🌼 Still Active
+* Casual Players Alliance - http://www.casualplayers.org (forum)
 * Cockatrice - https://cockatrice.github.io
 * Deck Stats - https://deckstats.net
 * Deckbox - https://deckbox.org
 * Decklist - https://www.decklist.org
 * Delver Lens - https://www.delverlab.com
 * Generic Collectible Card Game - http://gccg.sourceforge.net
+* LisiSoft Magic software list - https://winapps.lisisoft.com/windows-apps/mtg.html
 * Magarena - https://www.slightlymagic.net/forum/viewforum.php?f=82
 * Magic Album - https://www.slightlymagic.net/forum/viewforum.php?f=32
 * Magic Collection Manager - http://sourceforge.net/projects/magiccollection
@@ -113,4 +115,5 @@ Here is an unordered list of what I have found so far.
 * [MTGO Traders](http://www.mtgotraders.com)
 * [Gamer's Inn](https://www.gamersinn.com) - (out of business)
 * [Hot Sauce Games](https://www.hotsaucegames.com)
+* [Star City Games](https://starcitygames.com/)
 * [adventuresOn](https://adventureson.tcgplayerpro.com)
