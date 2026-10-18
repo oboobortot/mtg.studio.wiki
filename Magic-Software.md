@@ -144,3 +144,7 @@ Here is an unordered list of what I have found so far.
 * [Hot Sauce Games](https://www.hotsaucegames.com)
 * [Star City Games](https://starcitygames.com/)
 * [adventuresOn](https://adventureson.tcgplayerpro.com)
+
+# 🔗 See also
+* [The Magic Software List](https://www.mtgsalvation.com/forums/magic-fundamentals/other-magic-products/third-party-products/562200-the-magic-software-list) - MTG Salvation forum thread
+* [Magic: The Gathering card inventory software](https://boardgamegeek.com/thread/517367/magic-gathering-card-inventory-software) - BoardGameGeek thread
