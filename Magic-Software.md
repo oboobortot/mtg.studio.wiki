@@ -52,6 +52,7 @@ Here is an unordered list of what I have found so far.
 * XMage - https://www.slightlymagic.net/forum/viewforum.php?f=70
 
 # 💀 Discontinued or Abandonware
+* Acolyte - http://sourceforge.net/projects/acolytemtg/ (abandonware, last update 2014)
 * Apprentice - http://www.magic-league.com/download/apprentice.php (discontinued)
 * Arcanist CCG - http://vhati.spymac.net/ArcanistCCG (discontinued)
 * Blue Wizard - http://home.hetnet.nl/~fam-wehrens/bluewizard (discontinued)
@@ -69,10 +70,12 @@ Here is an unordered list of what I have found so far.
 * DeckBot - http://www.deckbotarena.net/DeckBot (discontinued)
 * Firemox - http://www.firemox.org (discontinued)
 * Fun Card Maker - (discontinued)
+* Grimoire - http://sourceforge.net/projects/grimoire/ (abandonware, last update 2013)
 * HQ Card Generator - http://www.slightlymagic.net/hqpics/4-mtg/13-hqcg (discontinued)
 * Incantus https://bitbucket.org/incantus/incantus/wiki/ (discontinued)
 * Ivory Tower (discontinued)
 * Lord of the Deck - http://www.treefrogcreations.com/lotd (discontinued)
+* Magic AI - http://sourceforge.net/projects/magicai/ (abandonware, last update 2016)
 * Magic Assistant - https://sourceforge.net/projects/mtgbrowser/
 * Magic Convertor - http://wwwu.edu.uni-klu.ac.at/gkohlwei/personal/en/work/magicconverter.html (discontinued)
 * Magic Drafter - (discontinued)
@@ -82,6 +85,7 @@ Here is an unordered list of what I have found so far.
 * Magic Spellbook - http://www.magicspellbook.com (discontinued)
 * Magic Suitcase - http://www.magicsuitcase.org (discontinued)
 * Magic the Gathering Battlegrounds - http://mtggame.com (discontinued)
+* Magic Toolbox - http://sourceforge.net/projects/magictoolbox/ (abandonware, last update 2013)
 * Magic Workstation - http://www.magicworkstation.com (discontinued)
 * Magic: The Database Addons - http://alum.wpi.edu/~dan/mtdb.html (discontinued)
 * Magician - http://www.magician.googlepages.com/download.htm (discontinued)
@@ -92,14 +96,19 @@ Here is an unordered list of what I have found so far.
 * MTG Editor - http://www.mtglair.de/editor.html (discontinued)
 * MTG Image - http://mtgimage.com (discontinued)
 * MTG Play - http://www.nic.fi/~fuerte/mtgplay.htm (discontinued)
+* MTGPlay - http://sourceforge.net/projects/mtgplay/ (abandonware, last update 2015)
 * MTG Reports - https://mtgreports.com (discontinued)
 * MTGO Card Value - http://www.aeea.cn:81/magic/download.html (discontinued)
 * MWS Picture Assistant - http://www.slightlymagic.net/hqpics/4-mtg/11-mwspa (discontinued)
+* NetMage - http://sourceforge.net/projects/netmage/ (abandonware, last update 2013)
 * OCTGN - http://www.octgn.org (discontinued)
+* Open Card Game (openCG) - http://sourceforge.net/projects/opencg/ (abandonware, last update 2015)
 * Open Magic Data - http://sourceforge.net/projects/omd (abandonware)
 * Palm MWS - http://www.slightlymagic.net/software/pda (discontinued)
+* Prefect - http://sourceforge.net/projects/prefect/ (abandonware, last update 2013)
 * Shandalar - https://www.slightlymagic.net/forum/viewforum.php?f=76 (discontinued)
 * The Magic Analyst - http://www.gmks.com/MAGIC/Analyst.html (discontinued)
+* UberCard - http://sourceforge.net/projects/ubercard/ (abandonware, last update 2014)
 * Virtual Play Table - http://www.virtualplaytable.com (discontinued)
 * MTG Count - https://winapps.lisisoft.com/win-apps/101726-mtg-count.html (discontinued)
 
